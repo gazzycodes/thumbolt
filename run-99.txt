@@ -1,0 +1,57 @@
+Android 34, ?
+- My Keyboard 0.99, lived with
+        Success, 0.99
+  ok    it is that version
+  ok    com.uruj.keyboard is the keyboard
+        typed: Chaloge kal chaloge kal chaloge kal chaloge kal 
+  ok    it types
+  ok    keys made tall
+  ok    another theme picked
+        left: half a thought
+- the new one beside it
+        Success, 0.202
+  ok    it starts with the two steps
+  ok    it says Thumbolt
+  ok    and offers to bring everything over
+  ok    it names the old one
+  ok    0.99 can't hand anything over, and that is said
+  ok    with a way to get the last one
+        Success, 0.134
+  ok    it knows what is there
+  ok    drafts ticked
+  ok    copies ticked
+  ok    go
+  ok    everything is here
+- it takes over
+  ok    on to the two steps
+  ok    com.urujlabs.thumbolt is the keyboard
+  ok    as tall as before: 937 and 937
+  ok    and it looks the same: 98 of 100 points
+  ok    it types: Hello there 
+  ok    the menu opens
+  ok    the draft came along
+        no Copies to tap
+  FAIL  and the copy
+  ok    and what it learned
+- the name and the icon, wherever Android shows them
+  ok    in the list of keyboards
+  ok    in the keyboard picker
+  ok    on Android's page about it
+  ok    among all apps
+  ok    in About
+  ok    no old name on the page guide
+  ok    no old name on the page privacy
+  ok    no old name on the page speed
+  ok    no old name on the page typing
+  ok    no old name on the page memory
+  FAIL  no old name on the page voice
+  ok    no old name on the page board
+- the old one goes
+  ok    it says the old one can go
+  ok    Android's page for it
+  ok    it is gone
+  ok    and nothing speaks of it any more
+  ok    Thumbolt is still the keyboard
+  ok    and types: All good 
+2 PROBLEMS
+INSTRUMENTATION_CODE: 0
