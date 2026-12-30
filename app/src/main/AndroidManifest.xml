@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- No internet permission, on purpose: nothing typed can leave the phone. New copies can be handed to LinkWand, the PC app by the same maker, if it is here and the person wants that. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools">
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <!-- Asked for only when voice is first used. -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <!-- Opens the history with a finger or face. Android asks for that itself and only says whether it was right. -->
+    <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+    <uses-feature android:name="android.hardware.microphone" android:required="false" />
+    <queries>
+        <!-- This keyboard under its earlier name, to bring things over from there. -->
+        <package android:name="com.uruj.keyboard" />
+        <!-- Only to see whether the real LinkWand is on this phone. -->
+        <package android:name="com.urujlabs.linkwand" />
+        <intent><action android:name="android.speech.RecognitionService" /></intent>
+        <intent><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent>
+    </queries>
+    <application
+        android:label="@string/app_name"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:theme="@style/App"
+        android:allowBackup="false"
+        android:fullBackupContent="false"
+        android:dataExtractionRules="@xml/no_backup"
+        android:supportsRtl="true"
+        tools:targetApi="35">
+        <service
+            android:name=".ime.KeyboardService"
+            android:label="@string/app_name"
+            android:permission="android.permission.BIND_INPUT_METHOD"
+            android:directBootAware="true"
+            android:exported="true">
+            <intent-filter><action android:name="android.view.InputMethod" /></intent-filter>
+            <meta-data android:name="android.view.im" android:resource="@xml/method" />
+        </service>
+        <activity
+            android:name=".ui.MainActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:windowSoftInputMode="adjustResize"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|uiMode|keyboard|keyboardHidden">
+            <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter>
+        </activity>
+        <!-- Lets the app you pick read one problem record, only when you send it. -->
+        <provider android:name=".ime.RecordProvider" android:authorities="${applicationId}.record" android:exported="false" android:grantUriPermissions="true" />
+        <!-- Hands everything over to the same keyboard under a new name. It answers only an app signed with the same key. -->
+        <provider android:name=".ime.HandOver" android:authorities="${applicationId}.move" android:exported="true" tools:ignore="ExportedContentProvider" />
+    </application>
+</manifest>

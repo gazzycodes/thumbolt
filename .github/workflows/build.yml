@@ -1,0 +1,130 @@
+name: build
+on:
+  push: { branches: [main, "try-*"] }
+  workflow_dispatch:
+    inputs: { only: { description: "Run only the step with this in its name", default: "" }, apis: { description: "Android versions, as a list", default: "[29,31,34,35,36]" }, pair: { description: "Only the finished, signed keyboard, together with LinkWand and beside its earlier version: the branch with the files", default: "" } }
+permissions: { contents: write }
+# Builds are counted on from the ones made under the earlier name, so that every version installs over the one before.
+env: { BASE: "${{ github.event.repository.name == 'thumbolt' && 200 || 0 }}", RUN: "${{ github.run_number }}" }
+concurrency: { group: "build-${{ github.ref }}", cancel-in-progress: true }
+jobs:
+  app:
+    if: ${{ !inputs.pair }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 17 }
+      - uses: gradle/actions/setup-gradle@v4
+      - run: ./gradlew --no-daemon :app:assembleRelease -PappId=com.urujlabs.trial && cp app/build/outputs/apk/release/app-release.apk /tmp/moved.apk
+      - run: ./gradlew --no-daemon :app:assembleRelease :app:assembleReleaseAndroidTest :wand:assembleDebug -PbuildNumber=$((RUN + BASE))
+      - run: mkdir -p app/build/outputs/apk/stand && for f in wand kick; do cp tools/wand/build/outputs/apk/$f/debug/*.apk app/build/outputs/apk/stand/$f.apk; done; cp /tmp/moved.apk app/build/outputs/apk/stand/
+      - name: Nothing in it needs a newer Android than the oldest one it installs on
+        run: |
+          r=0; ./gradlew --no-daemon :app:lintRelease -PbuildNumber=$((RUN + BASE)) || r=$?
+          grep -E "(Error|Warning|Information):" app/build/reports/lint-results-release.txt | sed "s|$PWD/||" | head -40 | split -l 5 --filter 'echo "::notice::$(tr "\n" "|")"' || true; exit $r
+      - uses: actions/upload-artifact@v4
+        with: { name: apks, path: "app/build/outputs/apk/**/*.apk", retention-days: 7 }
+      - name: Put the app on its own branch
+        run: |
+          mkdir -p /tmp/o && cp app/build/outputs/apk/release/app-release.apk /tmp/o/unsigned.apk && cd /tmp/o && echo "${{ github.sha }} $((RUN + BASE))" > from.txt
+          git init -q -b ci-apk && git add . && git -c user.name=build -c user.email=build@users.noreply.github.com commit -qm "Build $((RUN + BASE))"
+          [ -n "${{ inputs.only }}${{ inputs.pair }}" ] || git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" ci-apk
+  # The keyboard as people get it, already signed, together with the real LinkWand and a pretend PC.
+  pair:
+    if: ${{ inputs.pair }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy: { fail-fast: false, matrix: { api: "${{ fromJSON(inputs.apis || '[29,31,34,35,36]') }}" } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 17 }
+      - uses: gradle/actions/setup-gradle@v4
+      - run: ./gradlew --no-daemon :pair:assembleDebug && mkdir -p pair && cp tools/pair/build/outputs/apk/debug/pair-debug.apk pair/test.apk
+      - name: Both finished apps, a false LinkWand, and the pretend PC
+        run: |
+          mkdir -p pair /tmp/pc && git clone -q --depth 1 https://github.com/gazzycodes/linkwand sk && git -C sk log -1 --format='LinkWand %h'
+          git clone -q --depth 1 -b apk https://github.com/gazzycodes/linkwand ska && cp ska/LinkWand.apk ska/Sidekick.apk pair/ && git clone -q --depth 1 -b "${{ inputs.pair }}" https://github.com/${{ github.repository }} kba && cp kba/Thumbolt.apk pair/keyboard.apk
+          keytool -genkeypair -keystore /tmp/k.jks -storepass android -keypass android -alias a -dname CN=False -keyalg RSA -validity 100 2>/dev/null
+          B=$(ls -d $ANDROID_HOME/build-tools/* | tail -1); $B/apksigner sign --ks /tmp/k.jks --ks-pass pass:android --out pair/false.apk pair/LinkWand.apk; for f in pair/*.apk; do echo "$f"; $B/apksigner verify --print-certs "$f" | grep SHA-256 | head -1; sha256sum "$f"; done
+          cargo build -q --manifest-path sk/pc/Cargo.toml -p linkwand-core --features lab --example fake_pc && nohup sk/pc/target/debug/examples/fake_pc /tmp/pc 47180 > /tmp/pc/log.txt 2>&1 & 
+          for i in $(seq 600); do curl -s -o /dev/null http://127.0.0.1:47180/ && break; sleep 1; done; curl -s -o /dev/null http://127.0.0.1:47180/
+      - run: echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules && sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ matrix.api }}
+          target: ${{ matrix.api < 30 && 'default' || 'google_apis' }}
+          arch: x86_64
+          profile: pixel_6
+          cores: 4
+          ram-size: 4096M
+          disable-animations: false
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -no-snapshot
+          script: ./tools/ci/pair.sh ${{ matrix.api }}
+      - name: Put pictures and report on a branch
+        if: always()
+        run: |
+          mkdir -p ci-out && cd ci-out && for f in $(find . -name '*.png'); do convert "$f" -resize 540x "$f.jpg" 2>/dev/null && mv "$f.jpg" "${f%.png}.jpg" && rm "$f"; done
+          git init -q -b w && git add . && git -c user.name=build -c user.email=build@users.noreply.github.com commit -qm "Together, Android ${{ matrix.api }}, build $((RUN + BASE))" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" w:refs/heads/ci-pair-${{ matrix.api }}
+  # The finished keyboard beside My Keyboard, its earlier name: everything moves over, and the old one goes.
+  move:
+    if: ${{ inputs.pair }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy: { fail-fast: false, matrix: { api: "${{ fromJSON(inputs.apis || '[26,28,29,31,33,34,35,36]') }}" } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 17 }
+      - uses: gradle/actions/setup-gradle@v4
+      - run: ./gradlew --no-daemon :pair:assembleDebug && mkdir -p pair && cp tools/pair/build/outputs/apk/debug/pair-debug.apk pair/test.apk
+      - name: The finished keyboard, and two of its earlier versions
+        run: |
+          git clone -q --depth 1 -b "${{ inputs.pair }}" https://github.com/${{ github.repository }} kba && cp kba/Thumbolt.apk pair/keyboard.apk && cp kba/old134.apk kba/old99.apk pair/; sha256sum pair/*.apk
+      - run: echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules && sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ matrix.api }}
+          target: ${{ matrix.api == 29 && 'default' || 'google_apis' }}
+          arch: ${{ matrix.api < 28 && 'x86' || 'x86_64' }}
+          profile: pixel_6
+          cores: 4
+          ram-size: 4096M
+          disable-animations: false
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -no-snapshot
+          script: ./tools/ci/move.sh ${{ matrix.api }}
+      - name: Put pictures and report on a branch
+        if: always()
+        run: |
+          mkdir -p ci-out && cd ci-out && for f in $(find . -name '*.png'); do convert "$f" -resize 540x "$f.jpg" 2>/dev/null && mv "$f.jpg" "${f%.png}.jpg" && rm "$f"; done
+          git init -q -b w && git add . && git -c user.name=build -c user.email=build@users.noreply.github.com commit -qm "Moved, Android ${{ matrix.api }}, build $((RUN + BASE))" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" w:refs/heads/ci-move-${{ matrix.api }}
+  phone:
+    if: ${{ !inputs.pair }}
+    needs: app
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy: { fail-fast: false, matrix: { api: "${{ fromJSON(inputs.apis || '[26,28,29,30,31,33,34,35,36]') }}", again: "${{ fromJSON(inputs.only && '[1,2,3]' || '[1,2]') }}" } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: apks, path: app/build/outputs/apk }
+      - run: echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules && sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - uses: reactivecircus/android-emulator-runner@v2
+        env: { ONLY: "${{ inputs.only }}", PART: "${{ !inputs.only && matrix.again || '' }}" }
+        with:
+          api-level: ${{ matrix.api }}
+          target: ${{ matrix.api == 29 && 'default' || 'google_apis' }}
+          arch: ${{ matrix.api < 28 && 'x86' || 'x86_64' }}
+          profile: pixel_6
+          cores: 4
+          ram-size: 4096M
+          disable-animations: false
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -no-snapshot
+          script: ./tools/ci/emulator.sh ${{ matrix.api }}
+      - name: Put pictures and report on a branch
+        if: always()
+        run: |
+          mkdir -p ci-out && cd ci-out && for f in $(find . -name '*.png'); do convert "$f" -resize 540x "$f.jpg" 2>/dev/null && mv "$f.jpg" "${f%.png}.jpg" && rm "$f"; done
+          git init -q -b ci-out-${{ matrix.api }} && git add . && git -c user.name=build -c user.email=build@users.noreply.github.com commit -qm "Android ${{ matrix.api }}, build $((RUN + BASE))" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" ci-out-${{ matrix.api }}:refs/heads/ci-out-${{ inputs.only && format('quick-{0}', strategy.job-index) || format('{0}-{1}', matrix.api, matrix.again) }}

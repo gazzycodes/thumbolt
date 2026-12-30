@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application android:label="Test fields">
+        <activity android:name="com.urujlabs.thumbolt.FieldActivity" android:exported="true" android:launchMode="singleTask" android:windowSoftInputMode="stateAlwaysVisible|adjustResize" android:theme="@android:style/Theme.Material.Light.NoActionBar" />
+        <activity android:name="com.urujlabs.thumbolt.OtherActivity" android:exported="true" android:theme="@android:style/Theme.Material.Light.NoActionBar" />
+        <!-- A small password manager, to see whether its suggestions reach the row above the keys. -->
+        <service android:name="com.urujlabs.thumbolt.Filler" android:exported="true" android:permission="android.permission.BIND_AUTOFILL_SERVICE"><intent-filter><action android:name="android.service.autofill.AutofillService" /></intent-filter><meta-data android:name="android.autofill" android:resource="@xml/filler" /></service>
+    </application>
+</manifest>

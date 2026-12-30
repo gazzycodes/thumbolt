@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Stands in for LinkWand, or for Sidekick, in tests: it takes copies the same way and remembers them. Never given to anyone. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <queries><package android:name="com.urujlabs.thumbolt" /></queries>
+    <application android:label="Stand-in">
+        <provider android:name="com.urujlabs.stand.Bridge" android:authorities="${applicationId}.bridge" android:exported="true" />
+    </application>
+</manifest>

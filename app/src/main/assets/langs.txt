@@ -1,0 +1,262 @@
+ady	CYRILLIC	а б в г гу гъ гъу д дж дз дзу е ё ж жъ жъу жь з и й к ку къ къу кӏ кӏу л лъ лӏ м н о п пӏ пӏу р с т тӏ тӏу у ф х хъ хъу хь ц цу цӏ ч чъ чӏ ш шъ шъу шӏ шӏу щ ъ ы ь э ю я ӏ ӏу	гь кӏь	
+af	LATIN	a b c d e f g h i j k l m n o p q r s t u v w x y z	á à â å ä ã æ ç é è ê ë í ì î ï ó ò ô ö ú ù û ü ý	
+agq	LATIN	a à â ǎ ā b c d e è ê ě ē ɛ ɛ̀ ɛ̂ ɛ̌ ɛ̄ f g h i ì î ǐ ī ɨ ɨ̀ ɨ̂ ɨ̌ ɨ̄ k l m n ŋ o ò ô ǒ ō ɔ ɔ̀ ɔ̂ ɔ̌ ɔ̄ p s t u ù û ǔ ū ʉ ʉ̀ ʉ̂ ʉ̌ ʉ̄ v w y z ʔ	q r x	
+ak	LATIN	a b d e ɛ f g h i k l m n o ɔ p r s t u w y	á ä ã c é ë í j ó ö q ü v z	
+ar	ARABIC	ً ٌ ٍ َ ُ ِ ّ ْ ٰ ء أ ؤ إ ئ ا آ ب ة ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك ل م ن ه و ى ي	ـ ‌ ‍ پ چ ژ ڜ ڢ ڤ ڥ ٯ ڧ ڨ ک گ ی	، ؛ ؟
+as	BENGALI	় অ আ ই ঈ উ ঊ ঋ এ ঐ ও ঔ ং ঁ ঃ ক খ গ ঘ ঙ চ ছ জ ঝ ঞ ট ঠ ড ড় ঢ ঢ় ণ ত থ দ ধ ন প ফ ব ভ ম য য় ৰ ল ৱ শ ষ স হ ক্ষ া ি ী ু ূ ৃ ে ৈ ো ৌ ্	‌ ‍ ৎ র	।
+asa	LATIN	a b c d e f g h i j k l m n o p r s t u v w y z	q x	
+ast	LATIN	a á b c d e é f g h ḥ i í l ḷ m n ñ o ó p q r s t u ú ü v x y z	ª à ă â å ä ã ā æ ç è ĕ ê ë ē ì ĭ î ï ī j k º ò ŏ ô ö ø ō œ ù ŭ û ū w ÿ	
+az	LATIN	a b c ç d e ə f g ğ h x ı i İ j k q l m n o ö p r s ş t u ü v y z	w	
+az-Cyrl	CYRILLIC	а ә б в г ғ д е ж з и й ј к ҝ л м н о ө п р с т у ү ф х һ ч ҹ ш ы	ц щ ъ ь э ю я	
+az-Latn	LATIN	a b c ç d e ə f g ğ h x ı i İ j k q l m n o ö p r s ş t u ü v y z	w	
+ba	CYRILLIC	а ә б в г ғ д ҙ е ё ж з и й к ҡ л м н ң о ө п р с ҫ т у ү ф х һ ц ч ш щ ъ ы ь э ю я		
+bal-Latn	LATIN	á a b ch d dh é e f g gh h i j k kh l m n ó o p r rh s sh t th u w y z zh	ń	
+bas	LATIN	a á à â ǎ ā a᷆ a᷇ b ɓ c d e é è ê ě ē e᷆ e᷇ ɛ ɛ́ ɛ̀ ɛ̂ ɛ̌ ɛ̄ ɛ᷆ ɛ᷇ f g h i í ì î ǐ ī i᷆ i᷇ j k l m n ń ǹ ŋ o ó ò ô ǒ ō o᷆ o᷇ ɔ ɔ́ ɔ̀ ɔ̂ ɔ̌ ɔ̄ ɔ᷆ ɔ᷇ p r s t u ú ù û ǔ ū u᷆ u᷇ v w y z	q x	
+be	CYRILLIC	а б в г д дж дз е ё ж з і й к л м н о п р с т у ў ф х ц ч ш ы ь э ю я	а́ е́ ё́ і́ о́ у́ ы́ э́ ю́ я́	
+be-tarask	CYRILLIC	а б в г д дж дз е ё ж з і й к л м н о п р с т у ў ф х ц ч ш ы ь э ю я	а́ е́ ё́ і́ о́ у́ ы́ э́ ю́ я́	
+bem	LATIN	a b c e f g i j k l m n o p s sh t u w y	d h q r v x z	
+bez	LATIN	a b c d e f g h i j k l m n o p q r s t u v w y z	x	
+bg	CYRILLIC	а б в г д е ж з и й к л м н о п р с т у ф х ц ч ш щ ъ ь ю я	а̀ ѐ ё ѝ о̀ у̀ ъ̀ ы ѣ э ю̀ я̀ ѫ	
+bgc	DEVANAGARI	ँ ः अ आ इ ई उ ऊ ऋ ए ऐ ओ औ क ख ग घ ङ च छ ज झ ञ ट ठ ड ढ ण त थ द ध न प फ ब भ म य र ल व श ष स ह ा ि ी ु ू ृ ॅ े ै ो ौ ्	ं	
+bho	DEVANAGARI	़ ँ ं ः क ख ग घ च छ ज झ ञ ट ठ ड ढ ण त थ द ध न प फ ब भ म य र ल व श ष स ह ा ि ी ु ू ृ ॅ े ै ो ौ ्	अ आ इ ई उ ऊ ऋ ए ऐ ओ औ	
+blo	LATIN	a á à â ǝ ǝ́ ǝ̀ ǝ̂ b c ɖ e é è ê ɛ ɛ́ ɛ̀ ɛ̂ f g gb h i í ì î ɩ ɩ́ ɩ̀ ɩ̂ j k kp l m ḿ m̀ n ń ǹ ny ŋ ŋ́ ŋ̀ ŋm o ó ò ô ɔ ɔ́ ɔ̀ ɔ̂ p r s sh t u ú ù û ʊ ʊ́ ʊ̀ ʊ̂ w y	ă ǎ å ä ã ā a̰ æ ǝ̃ ǝ̄ ǝ̰ ɓ ć ç d ɗ ĕ ě ë ẽ ē ḛ ə̌ ɛ̌ ɛ̃ ɛ̄ ɛ̰ ƒ ɣ hw ĭ ǐ ï ĩ ī ḭ ĳ ɩ̃ ɩ̄ ɩ̰ m̌ m̄ ň ñ n̄ ŋw ŏ ǒ ö õ ø ō o̰ œ ɔ̌ ɔ̃ ɔ̄ ɔ̰ q ř š ſ ß ŭ ǔ ü ū ṵ ̃ũ ʊ̌ ʊ̃ ʊ̄ ʊ̰ v ʋ x xw ÿ ƴ z ʒ ̃ʼ	
+bm	LATIN	a b c d e ɛ f g h i j k l m n ɲ ŋ o ɔ p r s t u w y z	q v x	
+bn	BENGALI	় অ আ ই ঈ উ ঊ ঋ ৠ ঌ ৡ এ ঐ ও ঔ ং ঃ ঁ ক ক্ষ খ গ ঘ ঙ চ ছ জ ঝ ঞ ট ঠ ড ড় ঢ ঢ় ণ ত ৎ থ দ ধ ন প ফ ব ভ ম য য় র ল শ ষ স হ ঽ া ি ী ু ূ ৃ ৄ ৢ ৣ ে ৈ ো ৌ ্ ৗ	‌ ‍ ৰ ৱ	। ॥
+br	LATIN	a b cʼh ch d e ê f g h i j k l m n ñ o p r s t u ù v w x y z	á à ă â å ä ã ā æ c ç é è ĕ ë ē í ì ĭ î ï ī ó ò ŏ ô ö ø ō œ q ú ŭ û ü ū ÿ	
+brx	DEVANAGARI	़ ँ ं अ आ इ ई उ ऊ ऍ ए ऐ ऑ ओ औ क ख ग घ च छ ज झ ञ ट ठ ड ड़ ढ ण त थ द ध न प फ ब भ म य र ल ळ व श ष स ह ा ि ी ु ू ृ ॅ े ै ॉ ो ौ ्	‌ ‍	
+bs	LATIN	a b c č ć d dž đ e f g h i j k l lj m n nj o p r s š t u v z ž	q w x y	
+bs-Cyrl	CYRILLIC	а б в г д ђ е ж з и ј к л љ м н њ о п р с т ћ у ф х ц ч џ ш		
+bs-Latn	LATIN	a b c č ć d dž đ e f g h i j k l lj m n nj o p r s š t u v z ž	q w x y	
+bua	CYRILLIC	а б в г д е ё ж з и й к л м н о ө п р с т у ү ф х һ ц ч ш щ ъ ы ь э ю я	а́ е́ и́ о́ у́ ы́ э́ ю́ я́	
+ca	LATIN	a à b c ç d e é è f g h i í ï j k l m n o ó ò p q r s t u ú ü v w x y z	á ă â å ä ã ā æ ĕ ê ë ē ì ĭ î ī ŀ ñ º ŏ ô ö ø ō œ ù ŭ û ū ÿ	
+ca-ES-valencia	LATIN	a à b c ç d e é è f g h i í ï j k l m n o ó ò p q r s t u ú ü v w x y z	á ă â å ä ã ā æ ĕ ê ë ē ì ĭ î ī ŀ ñ º ŏ ô ö ø ō œ ù ŭ û ū ÿ	
+ce	CYRILLIC	а аь б в г гӏ д е ё ж з и ий й к кк ккх кх кь кӏ л м н о ов оь п пп пӏ р рхӏ с сс т тт тӏ у ув уь уьй ф х хь хӏ ц цӏ ч чӏ ш щ ъ ы ь э ю юь я яь		
+ceb	LATIN	a b d e g h i k l m n o p r s t u w y	c f j ñ q v x z	
+cgg	LATIN	a b c d e f g h i j k l m n o p q r s t u v w x y z		
+ckb	ARABIC	ئ ا ب پ ت ج چ ح خ د ر ز ڕ ژ س ش ع غ ف ڤ ق ک گ ل ڵ م ن ه ە و ۆ ی ێ	ً ٌ ٍ َ ُ ِ ّ ْ ء آ أ ؤ إ ة ث ذ ص ض ط ظ ك ھ ى ي	، ؛ ؟
+cs	LATIN	a á b c č d ď e é ě f g h ch i í j k l m n ň o ó p q r ř s š t ť u ú ů v w x y ý z ž	à ă â å ä ã ā æ ç è ĕ ê ë ē ì ĭ î ï ī ľ ł ñ ò ŏ ô ö ø ō œ ŕ ù ŭ û ü ū ÿ	
+cv	CYRILLIC	а ӑ б в г д е ӗ ё ж з и й к л м н о п р с ҫ т у ӳ ф х ц ч ш щ ъ ы ь э ю я	а́ е́ и́ о́ у́ ы́ э́ ю́ я́	
+cy	LATIN	a á à â ä b c ch d dd e é è ê ë f ff g ng h i í ì î ï j l ll m n o ó ò ô ö p ph r rh s t th u ú ù û ü w ẃ ẁ ŵ ẅ y ý ỳ ŷ ÿ	ă å ã ā æ ç ĕ ē ĭ ī k ñ ŏ ø ō œ q ŭ ū v x z	
+da	LATIN	a b c d e f g h i j k l m n o p q r s t u v w x y z æ ø å	á à â ç é è ê ë í î ï ñ ó ô œ ú ù û ÿ ü ä ǿ ö	
+dav	LATIN	a b c d e f g h i j k l m n o p r s t u v w y z	q x	
+de	LATIN	a ä b c d e f g h i j k l m n o ö p q r s ß t u ü v w x y z	á à ă â å ã ā æ ç é è ĕ ê ë ē ğ í ì ĭ î ï İ ī ı ñ ó ò ŏ ô ø ō œ ş ú ù ŭ û ū ÿ	
+dje	LATIN	a ã b c d e ẽ f g h i j k l m n ɲ ŋ o õ p q r s š t u w x y z ž	v	
+doi	DEVANAGARI	॑ ॒ ़ ँ ं ः ॐ अ आ इ ई उ ऊ ऋ ॠ ऌ ॡ ए ऐ ओ औ क क्ष ख ग घ ङ च छ ज झ ञ ट ठ ड ड़ ढ ढ़ ण त थ द ध न प फ ब भ म य र ल ळ व श ष स ह ऽ ा ि ी ु ू ृ ॄ ॢ ॣ े ै ो ौ ्	‌ ‍ ऍ ऑ ॅ	
+dsb	LATIN	a b c č ć d e ě f g h ch i j k ł l m n ń o ó p q r ŕ s š ś t u v w x y z ž ź	á à ă â å ä ã ą ā æ ç ď đ é è ĕ ê ë ė ę ē ğ í ì ĭ î ï İ ī ı ĺ ľ ň ñ ò ŏ ô ö ő ø ō œ ř ş ß ť ú ù ŭ û ů ü ű ū ý ÿ ż	
+dua	LATIN	a á b ɓ c d ɗ e é ɛ ɛ́ f g i í j k l m n ny ŋ o ó ɔ ɔ́ p r s t u ú ū w y	h q v x z	
+dyo	LATIN	a á b c d e é f g h i í j k l m n ñ ŋ o ó p q r s t u ú v w x y	z	
+ebu	LATIN	a b c d e f g h i ĩ j k l m n o p q r s t u ũ v w x y z		
+ee	LATIN	a á à ã b d ɖ e é è ẽ ɛ ɛ́ ɛ̀ ɛ̃ f ƒ g ɣ h x i í ì ĩ k l m n ŋ o ó ò õ ɔ ɔ́ ɔ̀ ɔ̃ p r s t u ú ù ũ v ʋ w y z	ă â å ä ā æ c ç ĕ ê ë ĭ î ï j ñ ŏ ô ö ø œ q ŭ û ü ÿ	
+el	GREEK	α ά β γ δ ε έ ζ η ή θ ι ί ϊ ΐ κ λ μ ν ξ ο ό π ρ σ ς τ υ ύ ϋ ΰ φ χ ψ ω ώ	ἀ ἄ ἂ ἆ ἁ ἅ ἃ ἇ ὰ ᾶ ἐ ἔ ἒ ἑ ἕ ἓ ὲ ἠ ἤ ἢ ἦ ἡ ἥ ἣ ἧ ὴ ῆ ἰ ἴ ἲ ἶ ἱ ἵ ἳ ἷ ὶ ῖ ῒ ῗ ὄ ὂ ὃ ὸ ὐ ὔ ὒ ὖ ὑ ὕ ὓ ὗ ὺ ῦ ῢ ῧ ὤ ὢ ὦ ὥ ὣ ὧ ὼ ῶ	
+el-polyton	GREEK	α ἀ ἄ ἂ ἆ ἁ ἅ ἃ ἇ ά ὰ ᾶ β γ δ ε ἐ ἔ ἒ ἑ ἕ ἓ έ ὲ ζ η ἠ ἤ ἢ ἦ ἡ ἥ ἣ ἧ ή ὴ ῆ θ ι ἰ ἴ ἲ ἶ ἱ ἵ ἳ ἷ ί ὶ ῖ ϊ ΐ ῒ ῗ κ λ μ ν ξ ο ὄ ὂ ὃ ό ὸ π ρ σ ς τ υ ὐ ὔ ὒ ὖ ὑ ὕ ὓ ὗ ύ ὺ ῦ ϋ ΰ ῢ ῧ φ χ ψ ω ὤ ὢ ὦ ὥ ὣ ὧ ώ ὼ ῶ		
+en	LATIN	a b c d e f g h i j k l m n o p q r s t u v w x y z	á à ă â å ä ã ā æ ç é è ĕ ê ë ē í ì ĭ î ï ī ñ ó ò ŏ ô ö ø ō œ ú ù ŭ û ü ū ÿ	
+eo	LATIN	a b c ĉ d e f g ĝ h ĥ i j ĵ k l m n o p r s ŝ t u ŭ v z	q w x y	
+es	LATIN	a á b c d e é f g h i í j k l m n ñ o ó p q r s t u ú ü v w x y z	ª à ă â å ä ã ā æ ç è ĕ ê ë ē ì ĭ î ï ī º ò ŏ ô ö ø ō œ ù ŭ û ū ý ÿ	
+et	LATIN	a b c d e f g h i j k l m n o p q r s š z ž t u v w õ ä ö ü x y	á à â å ã ā æ ç é è ê ë ē í ì î ï ī ñ ó ò ŏ ô ø ō œ ú ù û ū	
+eu	LATIN	a b c ç d e f g h i j k l m n ñ o p q r s t u v w x y z	á à ă â å ä ã ā æ é è ĕ ê ë ē í ì ĭ î ï ī ó ò ŏ ô ö ø ō œ ú ù ŭ û ü ū ÿ	
+ewo	LATIN	a á à â ǎ b d dz e é è ê ě ə ə́ ə̀ ə̂ ə̌ ɛ ɛ́ ɛ̀ ɛ̂ ɛ̌ f g h i í ì î ǐ k kp l m n ń ǹ ng nk ŋ o ó ò ô ǒ ɔ ɔ́ ɔ̀ ɔ̂ ɔ̌ p r s t ts u ú ù û ǔ v w y z	c j q x	
+fa	ARABIC	ً ٍ ٌ ّ ٔ آ ا ء أ ؤ ئ ب پ ت ث ج چ ح خ د ذ ر ز ژ س ش ص ض ط ظ ع غ ف ق ک گ ل م ن و ه ة ی	ـ ‌ ‍ َ ِ ُ ْ ٖ ٰ إ ك ى ي	، ٫ ٬ ؛ ؟
+ff	LATIN	a b ɓ c d ɗ e f g h i j k l m n ñ ŋ o p r s t u w y ƴ	q v x z	
+ff-Latn	LATIN	a b ɓ c d ɗ e f g h i j k l m n ñ ŋ o p r s t u w y ƴ	q v x z	
+fi	LATIN	a b c d e f g h i j k l m n o p q r s š t u v w x y z ž å ä ö	á à ă â ã ą ā ć č ċ ç ď ð đ é è ê ě ë ė ę ē ğ ǧ ģ ǥ ȟ ħ í î ï İ į ī ı ǩ ķ ĺ ľ ļ ł ń ň ñ ņ ŋ ó ò ô ő õ œ ŕ ř ś ŝ ş ș ß ť ţ ț ŧ ú ù û ů ű ų ū ý ÿ ü ź ż ʒ ǯ þ æ ø	
+fil	LATIN	a b c d e f g h i j k l m n ñ ng o p q r s t u v w x y z	á à â é è ê í ì î ó ò ô ú ù û	
+fo	LATIN	a á b d ð e f g h i í j k l m n o ó p r s t u ú v y ý æ ø	c q w x z	
+fr	LATIN	a à â æ b c ç d e é è ê ë f g h i î ï j k l m n o ô œ p q r s t u ù û ü v w x y ÿ z	á å ä ã ā ć ē í ì ī ĳ ñ ó ò ö õ ø ř š ſ ß ú ǔ	
+fur	LATIN	a à â b c ç d e è ê f g h i ì î j k l m n o ò ô p q r s t u ù û v w x y z	å č é ë ğ ï ñ ó š ü	
+fy	LATIN	a á à â ä b c d e é è ê ë f g h i í ï y ý ij íj́ j k l m n o ó ô ö p r s t u ú û ü v w z	æ ò ù	
+ga	LATIN	a á b c d e é f g h i í l m n o ó p r s t u ú	å ḃ ċ ḋ ḟ ġ j k ṁ ṗ q ṡ ṫ v w x y z	
+gaa	LATIN	a b d e ɛ f g h i j k l m n ŋ o ɔ p r s t u v w y z	á ã é í ĩ ó ũ	
+gd	LATIN	a à b c d e è f g h i ì l m n o ò p r s t u ù	á ă â å ä ã ā æ ċ ç ḋ é ĕ ê ë ē ḟ ġ í ĭ î ï ī ı j k ł ṁ ñ ó ŏ ô ö ø ō œ ṗ q ṡ ş ș ṫ ú ŭ û ü ū v w x y ÿ z	
+gl	LATIN	a á b c d e é f g h i í ï j k l m n ñ o ó p q r s t u ú ü v w x y z	ª à ă â å ä ã ā æ ɑ ç è ĕ ê ë ē ì ĭ î ī º ò ŏ ô ö õ ø ō œ ù ŭ û ū	
+gsw	LATIN	a ä b c d e f g h i j k l m n o ö p q r s t u ü v w x y z	á à ă â å ā æ ç é è ĕ ê ë ē í ì ĭ î ï ī ñ ó ò ŏ ô ø ō œ ú ù ŭ û ū ÿ	
+gu	GUJARATI	઼ ૐ ં ઁ ઃ અ આ ઇ ઈ ઉ ઊ ઋ ૠ ઍ એ ઐ ઑ ઓ ઔ ક ખ ગ ઘ ઙ ચ છ જ ઝ ઞ ટ ઠ ડ ઢ ણ ત થ દ ધ ન પ ફ બ ભ મ ય ર લ વ શ ષ સ હ ળ ઽ ા િ ી ુ ૂ ૃ ૄ ૅ ે ૈ ૉ ો ૌ ્	‌ ‍	
+guz	LATIN	a b c d e f g h i j k l m n o p r s t u v w y z	q x	
+gv	LATIN	a b c ç d e f g h i j k l m n o p q r s t u v w x y z		
+ha	LATIN	a b ɓ c d ɗ e f g h i j k ƙ l m n o r s sh t ts u w y ƴ z ʼ	á à â é è ê í ì î ó ò ô p q r̃ ú ù û v x	
+haw	LATIN	a ā e ē i ī o ō u ū h k l m n p w ʻ	b c d f g j q r s t v x y z	
+he	HEBREW	א ב ג ד ה ו ז ח ט י כ ך ל מ ם נ ן ס ע פ ף צ ץ ק ר ש ת	ֽ ׄ ְ ֱ ֲ ֳ ִ ֵ ֶ ַ ָ ֹ ֻ ׂ ׁ ּ ֿ	׳ ״ ־
+hi	DEVANAGARI	़ ॐ ं ँ ः अ आ इ ई उ ऊ ऋ ऌ ऍ ए ऐ ऑ ओ औ क ख ग घ ङ च छ ज झ ञ ट ठ ड ढ ण त थ द ध न प फ ब भ म य र ल ळ व श ष स ह ऽ ा ि ी ु ू ृ ॅ े ै ॉ ो ौ ्	‌ ‍ ॄ	। ॥ ॰
+hi-Latn	LATIN	a b c d e f g h i j k l m n o p q r s t u v w x y z	ā ḍ ĕ ē ḥ ī ḷ l̥ ṁ m̐ ñ ṅ ṇ ŏ ō ṛ r̥ r̥̄ ś ṣ ṭ ū	
+hr	LATIN	a b c č ć d dž đ e f g h i j k l lj m n nj o p r s š t u v z ž	q w x y	
+hsb	LATIN	a b c č ć d dź e ě f g h ch i j k ł l m n ń o ó p q r ř s š t u v w x y z ž	á à ă â å ä ã ą ā æ ç ď đ é è ĕ ê ë ė ę ē ğ í ì ĭ î ï İ ī ı ĺ ľ ň ñ ò ŏ ô ö ő ø ō œ ŕ ś ş ß ť ú ù ŭ û ů ü ű ū ý ÿ ż ź	
+hu	LATIN	a á b c cs ccs d dz ddz dzs ddzs e é f g gy ggy h i í j k l ly lly m n ny nny o ó ö ő p r s sz ssz t ty tty u ú ü ű v z zs zzs	à ă â å ä ã ā æ ç è ĕ ê ë ē ì ĭ î ï ī ñ ò ŏ ô ø ō œ q ù ŭ û ū w x y ÿ	⟨ ⟩
+hy	ARMENIAN	ա բ գ դ ե զ է ը թ ժ ի լ խ ծ կ հ ձ ղ ճ մ յ ն շ ո չ պ ջ ռ ս վ տ ր ց ւ փ ք օ ֆ	և	֊ ՝ ՜ ՞ ՚ ՛ ՟
+ia	LATIN	a b c d e f g h i j k l m n o p q r s t u v w x y z	á à ă â å ä ã ā æ ç é è ĕ ê ë ē í ì ĭ î ï ī ñ ó ò ŏ ô ö ø ō œ ú ù ŭ û ü ū ÿ	
+id	LATIN	a b c d e f g h i j k l m n o p q r s t u v w x y z	á à ă â å ä ã ā æ ç é è ĕ ê ë ē í ì ĭ î ï ī ñ ó ò ŏ ô ö ø ō œ ú ù ŭ û ü ū ÿ	
+ie	LATIN	a á b c d e é f g h i í j k l m n o ó p q r s t u ú v w x y z	à ă â å ä ã ā æ ç è ĕ ê ë ē ì ĭ î ï ī lʼ ñ nʼ ò ŏ ô ö ø ō œ ù ŭ û ü ū ý ÿ	
+ig	LATIN	a b ch d e f g gb gh gw h i ị j k kp kw l m n ṅ nw ny o ọ p r s sh t u ụ v w y z	á à ā c é è ē í ì ī ị́ ị̀ ḿ m̀ ń ǹ ó ò ō ọ́ ọ̀ q ú ù ū ụ́ ụ̀ x	
+is	LATIN	a á b d ð e é f g h i í j k l m n o ó p r s t u ú v x y ý þ æ ö	c q w z	
+it	LATIN	a à b c d e é è f g h i ì j k l m n o ò p q r s t u ù v w x y z	ª á â å ä ã æ ç ê ë í î ï ñ º ó ô ö õ ø œ ß ú û ü ÿ	
+jgo	LATIN	a á â ǎ b c d ɛ ɛ́ ɛ̀ ɛ̂ ɛ̌ ɛ̄ f g h i í î ǐ j k l m ḿ m̀ m̄ n ń ǹ n̄ ŋ ŋ́ ŋ̀ ŋ̄ ɔ ɔ́ ɔ̂ ɔ̌ p pf s sh t ts u ú û ǔ ʉ ʉ́ ʉ̂ ʉ̌ ʉ̈ v w ẅ y z ꞌ	e o q r x	
+jmc	LATIN	a b c d e f g h i j k l m n o p r s t u v w y z	q x	
+jv	LATIN	a â å b c d e é è ê g h i ì j k l m n o ò p r s t u ù w y	f q v x z	
+ka	GEORGIAN	ა ბ გ დ ე ვ ზ თ ი კ ლ მ ნ ო პ ჟ რ ს ტ უ ფ ქ ღ ყ შ ჩ ც ძ წ ჭ ხ ჯ ჰ	ⴀ ⴁ ⴂ ⴃ ⴄ ⴅ ⴆ ჱ ⴡ ⴇ ⴈ ⴉ ⴊ ⴋ ⴌ ჲ ⴢ ⴍ ⴎ ⴏ ⴐ ⴑ ⴒ ჳ ⴣ ⴓ ⴔ ⴕ ⴖ ⴗ ⴘ ⴙ ⴚ ⴛ ⴜ ⴝ ⴞ ჴ ⴤ ⴟ ⴠ ჵ ⴥ ჶ ჷ ჸ ჹ ჺ	჻
+kab	LATIN	a b c č d ḍ e ɛ f g ǧ ɣ h ḥ i j k l m n p q r ṛ s ṣ t ṭ u w x y z ẓ	o v	
+kam	LATIN	a b c d e f g h i ĩ j k l m n o p q r s t u ũ v w y z		
+kbd	CYRILLIC	а б в г гу гъ гъу д дж дз е ё ж жь з и й к ку кхъ кхъу къ къу кӏ кӏу л лъ лӏ м н о п пӏ р с т тӏ у ф фӏ х ху хъ хъу хь ц цӏ ч ш щ щӏ ъ ы ь э ю я ӏ ӏу	гь кӏь	
+kde	LATIN	a b c d e f g h i j k l m n o p q r s t u v w x y z		
+kea	LATIN	a b d dj e f g h i j k l lh m n ñ nh o p r s t tx u v x y z	ª á à ă â å ä ã ā æ c ç é è ĕ ê ë ẽ ē í ì ĭ î ï ĩ ī n̈ º ó ò ŏ ô ö õ ø ō œ q rr ᵘ ú ù ŭ û ü ũ ū w ÿ	
+kek	LATIN	a aa bʼ ch ch’ e ee h i ii j k k’ l m n o oo p q q’ r s t t’ tz tz’ u uu w x y	á ä c d é ë f g í ï ñ ó ö ú ü v z	
+kgp	LATIN	a á ã e é ẽ f g h i ĩ j k m n o ó p r s t u ũ v y ỹ	ª à ă â å ä ā æ b c ç d ᵉ è ĕ ê ë ē ᵍ ʰ í ì ĭ î ï ī l ⁿ ñ º ò ŏ ô ö õ ø ō œ q ú ù ŭ û ü ū w x ÿ z	
+khq	LATIN	a ã b c d e ẽ f g h i j k l m n ɲ ŋ o õ p q r s š t u w x y z ž	v	
+ki	LATIN	a b c d e g h i ĩ j k m n o r t u ũ w y	f l p q s v x z	
+kk	CYRILLIC	а ә б в г ғ д е ё ж з и й к қ л м н ң о ө п р с т у ұ ү ф х һ ц ч ш щ ъ ы і ь э ю я		
+kk-Arab	ARABIC	ء ا ە ب پ ت ج چ ح د ر ز س ش ع ف ق ك گ ڭ ل م ن ھ و ۇ ۆ ۋ ى ي		، ؛ ؟
+kk-Cyrl	CYRILLIC	а ә б в г ғ д е ё ж з и й к қ л м н ң о ө п р с т у ұ ү ф х һ ц ч ш щ ъ ы і ь э ю я		
+kkj	LATIN	a á à â a̧ b ɓ c d ɗ ɗy e é è ê ɛ ɛ́ ɛ̀ ɛ̂ ɛ̧ f g gb gw h i í ì î i̧ j k kp kw l m mb n nd nj ny ŋ ŋg ŋgb ŋgw o ó ò ô ɔ ɔ́ ɔ̀ ɔ̂ ɔ̧ p r s t u ú ù û u̧ v w y	q x z	
+kl	LATIN	a b c d e f g h i j k l m n o p q r s t u v w x y z æ ø å	á â ã é ê ẽ í î ĩ ô õ ĸ ú û ũ	
+kln	LATIN	a b c d e g h i j k l m n o p r s t u w y	f q v x z	
+kn	KANNADA	಼ ಅ ಆ ಇ ಈ ಉ ಊ ಋ ೠ ಌ ೡ ಎ ಏ ಐ ಒ ಓ ಔ ಂ ಃ ಕ ಖ ಗ ಘ ಙ ಚ ಛ ಜ ಝ ಞ ಟ ಠ ಡ ಢ ಣ ತ ಥ ದ ಧ ನ ಪ ಫ ಬ ಭ ಮ ಯ ರ ಱ ಲ ವ ಶ ಷ ಸ ಹ ಳ ಽ ಾ ಿ ೀ ು ೂ ೃ ೄ ೆ ೇ ೈ ೊ ೋ ೌ ್ ೕ ೖ	‌ ‍ ೞ	
+ko	HANGUL			＿ － 〜 ・ ， 、 ； ： ！ ？ ． 。 ＇ ＂ （ ） ［ ］ ｛ ｝ 〈 〉 《 》 「 」 『 』 【 】 〔 〕 ＠ ＊ ／ ＼ ＆ ＃ ％ 〃
+kok	DEVANAGARI	़ ॐ ं ँ ः अ आ इ ई उ ऊ ऋ ऌ ऍ ए ऐ ऑ ओ औ क क़ ख ख़ ग ग़ घ ङ च छ ज ज़ झ ञ ट ठ ड ड़ ढ ढ़ ण त थ द ध न प फ फ़ ब भ म य य़ र ल व श ष स ह ळ ऽ ा ि ी ु ू ृ ॅ े ै ॉ ो ौ ्	‌ ‍ ॄ	
+kok-Deva	DEVANAGARI	़ ॐ ं ँ ः अ आ इ ई उ ऊ ऋ ऌ ऍ ए ऐ ऑ ओ औ क क़ ख ख़ ग ग़ घ ङ च छ ज ज़ झ ञ ट ठ ड ड़ ढ ढ़ ण त थ द ध न प फ फ़ ब भ म य य़ र ल व श ष स ह ळ ऽ ा ि ी ु ू ृ ॅ े ै ॉ ो ौ ्	‌ ‍ ॄ	
+kok-Latn	LATIN	a ã b c ç d e ê ẽ f g h i ĩ j k l m n ñ o ô õ ø p q r s t u v w x y z	á à ă â å ä ā æ é è ĕ ë ē í ì ĭ î ï ī ó ò ŏ ö ō œ ú ù ŭ û ü ū ÿ	
+ks	ARABIC	ء آ أ ٲ ؤ ا ب پ ت ث ٹ ج چ ح خ د ذ ڈ ر ز ڑ ژ س ش ص ض ط ظ ع غ ف ق ک گ ل م ن ں ھ ہ و ۄ ۆ ی ؠ ے	َ ُ ِ ٔ ٕ ٟ ٖ ٗ ئ	
+ks-Arab	ARABIC	ء آ أ ٲ ؤ ا ب پ ت ث ٹ ج چ ح خ د ذ ڈ ر ز ڑ ژ س ش ص ض ط ظ ع غ ف ق ک گ ل م ن ں ھ ہ و ۄ ۆ ی ؠ ے	َ ُ ِ ٔ ٕ ٟ ٖ ٗ ئ	
+ks-Deva	DEVANAGARI	़ ँ ं अ आ इ ई उ ऊ ए ऑ ओ क ख ग च च़ छ छ़ ज ट ठ ड त थ द न प फ ब म य र ल व श स ह ा ि ी ु ू ृ ॄ ॅ े ै ॉ ो ौ ्	‌ ‍	
+ksb	LATIN	a b c d e f g h i j k l m n o p s t u v w y z	q r x	
+ksf	LATIN	a á b c d e é ǝ ǝ́ ɛ ɛ́ f g h i í j k l m n ŋ o ó ɔ ɔ́ p r s t u ú v w y z	q x	
+ksh	LATIN	a å ä æ b c d e ë ė f g h i j k l m n o ö œ p q r s ß t u ů ü v w x y z	á à ă â ã ā ç é è ĕ ê ē ğ í ì ĭ î ï ī ĳ ı ł ñ ó ò ŏ ô ø ō ú ù ŭ û ū ÿ	⸗
+ku	LATIN	a b c ç d e ê f g h i î j k l m n o p q r s ş t u û v w x y z	á à ă â å ä ã ā æ è ĕ ë ē é ì ĭ ï ī í ñ ó ò ŏ ô ø ō œ ß ŭ ū ú ù ÿ	
+ku-Latn	LATIN	a b c ç d e ê f g h i î j k l m n o p q r s ş t u û v w x y z	á à ă â å ä ã ā æ è ĕ ë ē é ì ĭ ï ī í ñ ó ò ŏ ô ø ō œ ß ŭ ū ú ù ÿ	
+kw	LATIN	a b c d e f g h i j k l m n o p q r s t u v w x y z		
+kxv	LATIN	a ā aa āā b c d ḍ e ē g h i ī j k l ḷ m n ñ ṅ ṇ o ō p r ṛ s t ṭ u ū v y		
+kxv-Deva	DEVANAGARI	ँ ं ः अ अऽ आ आऽ इ ई उ ऊ ए एऽ ओ ओऽ क ग ङ च ज ञ ट ड ड़ ण त द न प ब म य र ल ळ व स ह ऽ ा ि ी ु ू े ो ्		
+kxv-Latn	LATIN	a ā aa āā b c d ḍ e ē g h i ī j k l ḷ m n ñ ṅ ṇ o ō p r ṛ s t ṭ u ū v y		
+kxv-Orya	ORIYA	଼ ଁ ଂ ଃ ଅ ଆ ଇ ଈ ଉ ଊ ଏ କ ଗ ଙ ଚ ଜ ଞ ଟ ଡ ଣ ତ ଦ ନ ପ ବ ମ ୟ ର ଲ ଳ ୱ ସ ହ ା ି ୀ ୁ ୂ େ ୍		
+kxv-Telu	TELUGU	ఁ ం ః అ ఆ ఇ ఈ ఉ ఊ ఎ ఏ ఒ ఓ క గ చ జ ఞ ట డ డ఼ ణ త ద న ప బ మ య ర ల వ స హ ా ి ీ ు ూ ె ే ొ ో ్		
+ky	CYRILLIC	а б г д е ё ж з и й к л м н ң о ө п р с т у ү х ч ш ъ ы э ю я	в ф ц щ ь	
+lag	LATIN	a á b c d e é f g h i í ɨ j k l m n o ó p q r s t u ú ʉ v w x y z		
+lb	LATIN	a ä b c d e é ë f g h i j k l m n o p q r s t u v w x y z	á à ă â å ã ā æ ç è ĕ ê ē ğ í ì ĭ î ï İ ī ı ñ ó ò ŏ ô ö ø ō œ ş ß ú ù ŭ û ü ū ÿ	
+lg	LATIN	a b c d e f g i j k l m n ny ŋ o p r s t u v w y z	h q x	
+lij	LATIN	a à â ä æ b c ç d e é è ê ë f g h i ì î ï j k l m n ñ o ó ò ô ö p q r s t u ù û ü v w x y z	õ ō œ ř	
+lkt	LATIN	a á aŋ b č čh čʼ e é g ǧ h ȟ i í iŋ k kh kȟ kʼ l m n ŋ o ó p ph pȟ pʼ s š t th tȟ tʼ u ú uŋ w y z ž ʼ	c d f ȟʼ j q r sʼ šʼ v x	
+lld	LATIN	a á à â b c ć d e é è ê ë f g h i í î j k l m n o ó ô ö p q r s t u ú ü v w x y z	ă å ä ã ą ā ĉ č ċ ç ð ě ė ē ğ ì ï ī ń ň ñ ò ŏ ő õ ō ŕ ř ś ŝ ş ß ù û ů ű ū ý ÿ ź ž ż	
+lmo	LATIN	a b c d e f g h i j k l m n o p q r s t u v w x y z	á à ă â å ä ã ā æ ç é è ĕ ê ë ē í ì ĭ î ï ī ñ ó ò ŏ ô ö ø ō œ ú ù ŭ û ü ū ÿ	
+ln	LATIN	a á â ǎ b c d e é ê ě ɛ ɛ́ ɛ̂ ɛ̌ f g gb h i í î ǐ k l m mb mp n nd ng nk ns nt ny nz o ó ô ǒ ɔ ɔ́ ɔ̂ ɔ̌ p r s t u ú v w y z	j q x	
+lrc	ARABIC	ٙ ٛ آ أ ؤ ئ ا ب پ ت ث ج چ ح خ د ذ ر ز ژ س ش ص ض ط ظ ع غ ف ڤ ق ک گ ل م ن ھ ە و ۉ ۊ ی ؽ	‌ ‍ ً ٌ ٍ َ ُ ِ ّ ْ ٔ إ ة ك ه ى ي	، ٫ ٬ ؛ ؟
+lt	LATIN	a ą b c č d e ę ė f g h i į y j k l m n o p r s š t u ų ū v z ž	á à ã ą́ ą̃ ch dz dž é è ẽ ę́ ę̃ ė́ ė̃ í i̇́ ì i̇̀ ĩ i̇̃ į́ į̇́ į̃ į̇̃ j̃ j̇̃ l̃ m̃ ñ ó ò õ q r̃ ú ù ũ ų́ ų̃ ū́ ū̃ w x	
+lu	LATIN	a á à b c d e é è ɛ ɛ́ ɛ̀ f h i í ì j k l m n ng ny o ó ò ɔ ɔ́ ɔ̀ p ph q s shi t u ú ù v w y z	g r x	
+luo	LATIN	a b c d e f g h i j k l m n o p r s t u v w y	q x z	
+luy	LATIN	a b c d e f g h i j k l m n o p q r s t u v w x y z		
+lv	LATIN	a ā b c č d e ē f g ģ h i ī j k ķ l ļ m n ņ o p r s š t u ū v z ž	y ō q ŗ w x	
+mai	DEVANAGARI	़ ं ः क क्ष ख ग घ च छ ज ज्ञ झ ञ ट ठ ड डं ढ ण त त्र थ द ध न प फ ब भ म य र ल व श श्र ष स ह ा ि ी ु ू े ै ो ौ	अ अं अः आ इ ई उ ऊ ऋ ऌ ॡ ए ऐ ओ औ	
+mas	LATIN	a á à â ā b c d e é è ê ē ɛ g h i í ì î ī ɨ j k l m n ny ŋ o ó ò ô ō ɔ p r rr s sh t u ú ù û ū ʉ ʉ́ w wu y yi	f q v x z	
+mer	LATIN	a b c d e f g h i ĩ j k l m n o p q r s t u ũ v w x y z		
+mfe	LATIN	a b c d e f g h i j k l m n o p r s t u v w x y z		
+mg	LATIN	a à b d e è f g h i ì j k l m n o ò ô p r s t v y ỳ z	á â ã c é ê ë î ï n̂ n̈ ñ ó ö q u w x ý ÿ	
+mgh	LATIN	a b c d e f g h i j k l m n o p r s t u v w y z	q x	
+mgo	LATIN	a à b ch d e è ə ə̀ f g gh i ì j k m n ŋ o ò ɔ ɔ̀ p r s t u ù w y z ʼ	c h l q v x	
+mi	LATIN	a ā e ē h i ī k m n ng o ō p r t u ū w wh	b c d f g j l q s v x y z	
+mk	CYRILLIC	а б в г д ѓ е ж з ѕ и ј к л љ м н њ о п р с т ќ у ф х ц ч џ ш	ѐ ѝ	
+ml	MALAYALAM	അ അഃ അം ആ ഇ ഈ ഉ ഊ ഋ എ ഏ ഐ ഒ ഓ ഔ ക ഖ ഗ ഘ ങ ച ഛ ജ ഝ ഞ ട ഠ ഡ ഢ ണ ത ഥ ദ ധ ന പ ഫ ബ ഭ മ യ ര ല വ ശ ഷ സ ഹ ള ഴ റ	‌ ‍ ഃ ൠ ഌ ൡ ൿ ൺ ൻ ം ർ ൽ ൾ ാ ി ീ ു ൂ ൃ െ േ ൈ ൊ ോ ൗ ്	
+mn	CYRILLIC	а б в г д е ё ж з и й к л м н о ө п р с т у ү ф х ц ч ш щ ъ ы ь э ю я	ә җ ӊ һ	
+mni	BENGALI	় ঁ ং ঃ অ আ ই ঈ উ ঊ ঋ এ ঐ ও ঔ ক খ গ ঘ ঙ চ ছ জ ঝ ঞ ট ঠ ড ড় ঢ ঢ় ণ ত থ দ ধ ন প ফ ব ভ ম য য় র ল ৱ শ ষ স হ া ি ী ু ূ ৃ ে ৈ ো ৌ ্	‌ ‍	
+mni-Beng	BENGALI	় ঁ ং ঃ অ আ ই ঈ উ ঊ ঋ এ ঐ ও ঔ ক খ গ ঘ ঙ চ ছ জ ঝ ঞ ট ঠ ড ড় ঢ ঢ় ণ ত থ দ ধ ন প ফ ব ভ ম য য় র ল ৱ শ ষ স হ া ি ী ু ূ ৃ ে ৈ ো ৌ ্	‌ ‍	
+mr	DEVANAGARI	ॐ ं ः अ आ इ ई उ ऊ ऋ ऌ ए ऐ ऑ ओ औ क ख ग घ ङ च छ ज झ ञ ट ठ ड ढ ण त थ द ध न प फ ब भ म य र ल व श ष स ह ळ क्ष ज्ञ ऽ ा ि ी ु ू ृ ॅ े ै ॉ ो ौ ्	‌ ‍ ़ ँ ऍ ऱ ॄ	
+ms	LATIN	a b c d e f g h i j k l m n o p q r s t u v w x y z		
+mt	LATIN	a à b ċ d e è f ġ g għ h ħ i ì j k l m n o ò p q r s t u ù v w x ż z	c y	
+mua	LATIN	a ã b ɓ c d ɗ e ë ǝ f g h i ĩ j k l m n ŋ o õ p r s t u v ṽ w y z	q x	
+mzn	ARABIC	ً ٌ ٍ ّ ٔ ء آ أ ؤ ئ ا ب پ ة ت ث ج چ ح خ د ذ ر ز ژ س ش ص ض ط ظ ع غ ف ق ک گ ل م ن ه و ی	‌ ‍ َ ُ ِ ْ ٖ ٰ إ ك ى ي	، ٫ ٬ ؛ ؟
+naq	LATIN	a â b c d e f g h i î k m n o ô p q r s t u û w x y z ǀ ǁ ǂ ǃ	j l v	
+nb	LATIN	a à b c d e é f g h i j k l m n o ó ò ô p q r s t u v w x y z æ ø å	á ǎ ã č ç đ è ê í ń ñ ŋ š ŧ ú ü ž ä ö	
+nd	LATIN	a b c d e f g h i j k l m n o p q s t u v w x y z	r	
+nds	LATIN	a å ä b c d e f g h i j k l m n o ö p q r s t u ü v w x y z	á à ă â ā æ ç é è ĕ ê ë ę ē í ì ĭ î ï ī ñ ó ò ŏ ô ø ō œ ú ù ŭ û ū ÿ	
+ne	DEVANAGARI	़ ँ ं ः ॐ अ आ इ ई उ ऊ ऋ ऌ ऍ ए ऐ ऑ ओ औ क ख ग घ ङ च छ ज झ ञ ट ठ ड ढ ण त थ द ध न प फ ब भ म य र ल ळ व श ष स ह ऽ ा ि ी ु ू ृ ॅ े ै ॉ ो ौ ्	‌ ‍ ॄ	।
+nl	LATIN	a á ä b c d e é ë f g h i í ï ij íj́ j k l m n o ó ö p q r s t u ú ü v w x y z	à â å ã æ ç è ê î ñ ô ø œ ù û ý ÿ	
+nmg	LATIN	a á â ǎ ä ā b ɓ c d e é ê ě ē ǝ ǝ́ ǝ̂ ǝ̌ ǝ̄ ɛ ɛ́ ɛ̂ ɛ̌ ɛ̄ f g h i í î ǐ ï ī j k l m n ń ŋ o ó ô ǒ ö ō ɔ ɔ́ ɔ̂ ɔ̌ ɔ̄ p r ŕ s t u ú û ǔ ū v w y	q x z	
+nn	LATIN	a à å æ b c d e é è ê f g h i j k l m n o ó ò ô ø p q r s t u v w x y z	á ǎ ä ã č ç đ í ń ñ ŋ ö š ŧ ú ü ž	
+nnh	LATIN	a á à â ǎ b c d e é è ê ě ɛ ɛ́ ɛ̀ ɛ̂ ɛ̌ f g h i í ì j k l m ḿ n ń ŋ o ó ò ô ǒ ɔ ɔ́ ɔ̀ ɔ̂ ɔ̌ p pf s sh t ts u ú ù û ǔ ʉ ʉ́ ʉ̀ ʉ̂ ʉ̌ v w ẅ y ÿ z ʼ	q r x	
+no	LATIN	a à b c d e é f g h i j k l m n o ó ò ô p q r s t u v w x y z æ ø å	á ǎ ã č ç đ è ê í ń ñ ŋ š ŧ ú ü ž ä ö	
+nso	LATIN	a b d e ê f g h i j k l m n o ô p r s š t u w x y	c q v z	
+nus	LATIN	a ä a̱ b c d e ë e̱ ɛ ɛ̈ ɛ̱ ɛ̱̈ f g ɣ h i ï i̱ j k l m n ŋ o ö o̱ ɔ ɔ̈ ɔ̱ p q r s t u v w x y z		
+nyn	LATIN	a b c d e f g h i j k l m n o p q r s t u v w x y z		
+oc	LATIN	a á à b c ç d e é è f g h i í ï j k l m n o ó ò p q r s t u ú ü v w x y z	ă â å ä ã ā æ ĕ ê ë ē ì ĭ î ī ñ ŏ ô ö ø ō œ ù ŭ û ū ÿ	
+om	LATIN	a b c d e f g h i j k l m n o p q r s t u v w x y z		
+or	ORIYA	଼ ଅ ଆ ଇ ଈ ଉ ଊ ଋ ଏ ଐ ଓ ଔ ଁ ଂ ଃ କ ଖ ଗ ଘ ଙ ଚ ଛ ଜ ଝ ଞ ଟ ଠ ଡ ଡ଼ ଢ ଢ଼ ଣ ତ ଥ ଦ ଧ ନ ପ ଫ ବ ଭ ମ ଯ ୟ ର ଲ ଳ ଵ ୱ ଶ ଷ ସ ହ କ୍ଷ ା ି ୀ ୁ ୂ ୃ େ ୈ ୋ ୌ ୍	‌ ‍	।
+os	CYRILLIC	а ӕ б в г гъ д дж дз е ё ж з и й к къ л м н о п пъ р с т тъ у ф х хъ ц цъ ч чъ ш щ ъ ы ь э ю я		
+pa	GURMUKHI	ੱ ੰ ਂ ਼ ੴ ੳ ਉ ਊ ਓ ਅ ਆ ਐ ਔ ੲ ਇ ਈ ਏ ਸ ਸ਼ ਹ ਕ ਖ ਖ਼ ਗ ਗ਼ ਘ ਙ ਚ ਛ ਜ ਜ਼ ਝ ਞ ਟ ਠ ਡ ਢ ਣ ਤ ਥ ਦ ਧ ਨ ਪ ਫ ਫ਼ ਬ ਭ ਮ ਯ ਰ ਲ ਲ਼ ਵ ੜ ੍ ਾ ਿ ੀ ੁ ੂ ੇ ੈ ੋ ੌ	‌ ‍ ਃ	
+pa-Arab	ARABIC	ُ ء آ ؤ ئ ا ب پ ت ث ٹ ج چ ح خ د ذ ڈ ر ز ڑ ژ س ش ص ض ط ظ ع غ ف ق ک گ ل م ن ں ه ھ ہ و ی ے	أ ٻ ة ٺ ټ ٽ	
+pa-Guru	GURMUKHI	ੱ ੰ ਂ ਼ ੴ ੳ ਉ ਊ ਓ ਅ ਆ ਐ ਔ ੲ ਇ ਈ ਏ ਸ ਸ਼ ਹ ਕ ਖ ਖ਼ ਗ ਗ਼ ਘ ਙ ਚ ਛ ਜ ਜ਼ ਝ ਞ ਟ ਠ ਡ ਢ ਣ ਤ ਥ ਦ ਧ ਨ ਪ ਫ ਫ਼ ਬ ਭ ਮ ਯ ਰ ਲ ਲ਼ ਵ ੜ ੍ ਾ ਿ ੀ ੁ ੂ ੇ ੈ ੋ ੌ	‌ ‍ ਃ	
+pcm	LATIN	a á b ch d e é ẹ ẹ́ f g gb h i í j k kp l m n o ó ọ ọ́ p r s sh t u ú v w y z zh	à c è ẹ̀ ì ò ọ̀ q ù x	
+pl	LATIN	a ą b c ć d e ę f g h i j k l ł m n ń o ó p r s ś t u w y z ź ż	à â å ä æ ç é è ê ë î ï ô ö œ q ß ù û ü v x ÿ	
+pms	LATIN	a à b c cc ch d e é è ë eu f g gg gh i ì j l m n o ò p q r s ss t u ù v z	h w	
+prg	LATIN	a ā b c d ḑ e ē f g ģ h i ī j k ķ l m n ņ o ō p q r ŗ s š t ț u ū v w x y z ž		
+ps	ARABIC	َ ِ ُ ً ٍ ٌ ّ ْ ٔ ٰ آ ا أ ء ب پ ت ټ ث ج ځ چ څ ح خ د ډ ذ ر ړ ز ژ ږ س ش ښ ص ض ط ظ ع غ ف ق ک ګ گ ل م ن ڼ ه ة و ؤ ی ي ې ۍ ئ	‌ ‍ ے	، ۔
+pt	LATIN	a á à â ã b c ç d e é ê f g h i í j k l m n o ó ô õ p q r s t u ú v w x y z	ª ă å ä ā æ è ĕ ë ē ì ĭ î ï ī ñ º ò ŏ ö ø ō œ ù ŭ û ü ū ÿ	
+qu	LATIN	a ch chʼ h i k kʼ l ll m n ñ p pʼ q qʼ s t tʼ u w y	á à ă â å ä ã ā æ b c ç chh d e é è ĕ ê ë ē f g í ì ĭ î ï ī j o ó ò ŏ ô ö ø ō œ ph qh r ú ù ŭ û ü ū v x ÿ z	
+quc	LATIN	a aa bʼ ch chʼ e ee i ii j k kʼ l m n o oo p q qʼ r s t tz tzʼ tʼ u uu w x y ʼ	c d f g h ñ z	
+raj	DEVANAGARI	ँ ं ः अ क ख ग घ ङ च छ ज झ ञ ट ठ ड ढ ण त थ द ध न प फ ब भ म य र ल व श ष स ह ा ि ी ु ू ृ ॅ े ै ो ौ ्	आ इ ई उ ऊ ऋ ए ऐ ओ औ	
+rm	LATIN	a à b c d e é è f g h i ì j k l m n o ò p q r s t u ù v w x y z	á ă â å ä ā æ ç ĕ ê ë ē í ĭ î ï ī ñ ó ŏ ô ö ø ō œ ú ŭ û ü ū ÿ	
+rn	LATIN	a b c d e f g h i j k l m n o p q r s t u v w x y z		
+ro	LATIN	a ă â b c d e f g h i î j k l m n o p q r s ș t ț u v w x y z	á à å ä ç é è ê ë ñ ö ş ţ ü	
+rof	LATIN	a b c d e f g h i j k l m n o p r s t u v w y z	q x	
+ru	CYRILLIC	а б в г д е ё ж з и й к л м н о п р с т у ф х ц ч ш щ ъ ы ь э ю я	а́ е́ и́ о́ у́ ы́ э́ ю́ я́	
+rw	LATIN	a b c d e f g h i j k l m n o p q r s t u v w x y z		
+rwk	LATIN	a b c d e f g h i j k l m n o p r s t u v w y z	q x	
+sa	DEVANAGARI	॑ ॒ ़ ँ ं ः ॐ अ आ इ ई उ ऊ ऋ ॠ ऌ ॡ ए ऐ ओ औ क ख ग घ ङ च छ ज झ ञ ट ठ ड ढ ण त थ द ध न प फ ब भ म य र ल ळ व श ष स ह ऽ ा ि ी ु ू ृ ॄ ॢ ॣ े ै ो ौ ्	‌ ‍ ऍ ऑ ॅ ॉ	
+sah	CYRILLIC	а б г ҕ д дь и й к л м н нь ҥ о ө п р с т у ү х һ ч ы э	в е ё ж з ф ц ш щ ъ ь ю я	
+saq	LATIN	a b c d e g h i j k l m n o p r s t u v w y	f q x z	
+sbp	LATIN	a b c d e f g h i j k l m n o p s t u v w y	q r x z	
+sc	LATIN	a à b c d e è f g h i ì j l m n o ò p r s t u ù v z	ª á â å ä ã æ ç é ê ë í î ï k ñ º ó ô ö õ ø œ q ß ú û ü w x y ÿ	
+scn	LATIN	a à â b c d ḍ e è ê f g h i ì î j l m n o ò ô p q r s t u ù û v z	ç đ é ë ə ḥ k š w x y	
+sd	ARABIC	ء آ ا ب ٻ پ ڀ ت ث ٺ ٽ ٿ ج جھ ڃ ڄ چ ڇ ح خ د ذ ڊ ڌ ڍ ڏ ر ز ڙ س ش ص ض ط ظ ع غ ف ڦ ق ک ڪ گ گھ ڱ ڳ ل م ن ڻ ه ھ و ي	َ ُ ِ ئ	، ؛ ؟ ٭
+sd-Arab	ARABIC	ء آ ا ب ٻ پ ڀ ت ث ٺ ٽ ٿ ج جھ ڃ ڄ چ ڇ ح خ د ذ ڊ ڌ ڍ ڏ ر ز ڙ س ش ص ض ط ظ ع غ ف ڦ ق ک ڪ گ گھ ڱ ڳ ل م ن ڻ ه ھ و ي	َ ُ ِ ئ	، ؛ ؟ ٭
+sd-Deva	DEVANAGARI	़ ं अ आ इ ई उ ऊ ए ऐ ओ औ क ख ग ॻ घ ङ च छ ज ॼ झ ञ ट ठ ड ॾ ढ ण त थ द ध न प फ ब ॿ भ म य र ल व श ष स ह ा ि ी ु ू ृ ॄ ॅ े ै ॉ ो ौ ्	‌ ‍	
+se	LATIN	a á b c č d đ e f g h i j k l m n ŋ o p r s š t ŧ u v z ž	à ç é è í ń ñ ó ò q ú w x y ü ø æ å ä ã ö	
+seh	LATIN	a á à â ã b c ç d e é ê f g h i í j k l m n o ó ò ô õ p q r s t u ú v w x y z		
+ses	LATIN	a ã b c d e ẽ f g h i j k l m n ɲ ŋ o õ p q r s š t u w x y z ž	v	
+sg	LATIN	a â ä b d e ê ë f g h i î ï j k l m n o ô ö p r s t u ù û ü v w y z	c q x	
+shi-Latn	LATIN	a b c d ḍ e ɛ f g gʷ ɣ h ḥ i j k kʷ l m n q r ṛ s ṣ t ṭ u w x y z	o p v	
+sk	LATIN	a á ä b c č d ď dz dž e é f g h ch i í j k l ĺ ľ m n ň o ó ô p q r ŕ s š t ť u ú v w x y ý z ž	à ă â å ā æ ç è ĕ ê ë ē ì ĭ î ï ī ñ ò ŏ ö ő ø ō œ ř ù ŭ û ü ű ū ÿ	
+sl	LATIN	a b c č d e f g h i j k l m n o p r s š t u v z ž	á à ă â å ä ā æ ç ć đ é è ĕ ê ë ē í ì ĭ î ï ī ñ ó ò ŏ ô ö ø ō œ q ú ù ŭ û ü ū w x y ÿ	
+smn	LATIN	a â b c č d đ e f g h i j k l m n ŋ o p r s š t u v y z ž ä á	à ç é è í ñ ń ó ò q ú ü w x æ ø å ã ö	
+sn	LATIN	a b c d e f g h i j k l m n o p r s t u v w y z	q x	
+so	LATIN	b c d f g h j k l m n q r s t w x y	a e i o p u v z	
+sq	LATIN	a b c ç d dh e ë f g gj h i j k l ll m n nj o p q r rr s sh t th u v x xh y z zh	w	
+sr	CYRILLIC	а б в г д ђ е ж з и ј к л љ м н њ о п р с т ћ у ф х ц ч џ ш	а̂ е̂ и̂ о̂ у̂	
+sr-Cyrl	CYRILLIC	а б в г д ђ е ж з и ј к л љ м н њ о п р с т ћ у ф х ц ч џ ш	а̂ е̂ и̂ о̂ у̂	
+sr-Latn	LATIN	a b c č ć d dž đ e f g h i j k l lj m n nj o p r s š t u v z ž	å q w x y	
+st	LATIN	a b d e f g h i j k l m n o p q r s t u w y	c v x z	
+su	LATIN	a b c d e é f g h i j k l m n o p q r s t u v w x y z	á à ă â å ä ã ā æ ç è ĕ ê ë ē í ì ĭ î ï ī ñ ó ò ŏ ô ö ø ō œ ú ù ŭ û ü ū ÿ	
+su-Latn	LATIN	a b c d e é f g h i j k l m n o p q r s t u v w x y z	á à ă â å ä ã ā æ ç è ĕ ê ë ē í ì ĭ î ï ī ñ ó ò ŏ ô ö ø ō œ ú ù ŭ û ü ū ÿ	
+sv	LATIN	a à b c d e é f g h i j k l m n o p q r s t u v w x y z å ä ö	á â ã ā ç è ê ë í î ï ī ñ ó ú û ÿ ü æ ø ô	
+sw	LATIN	a b ch d e f g h i j k l m n o p r s t u v w y z	c q x	
+szl	LATIN	a ã b c ć d e f g h i j k l ł m n ń o ŏ ô õ ō p r s ś t u w y z ź ż	à ă â å ä ą ā æ č ç ď é è ĕ ê ě ë ę ē í ì ĭ î ï ī ľ ň ñ ó ò ö ø œ q ŕ ř š ß ť ú ù ŭ û ů ü ū v x ý ÿ ž	
+ta	TAMIL	அ ஆ இ ஈ உ ஊ எ ஏ ஐ ஒ ஓ ஔ ஃ க ங ச ஞ ட ண த ந ப ம ய ர ல வ ழ ள ற ன ஜ ஷ ஸ ஹ ா ி ீ ு ூ ெ ே ை ொ ோ ௌ ்	‌ ‍	
+te	TELUGU	అ ఆ ఇ ఈ ఉ ఊ ఋ ౠ ఌ ౡ ఎ ఏ ఐ ఒ ఓ ఔ ఁ ం ః క ఖ గ ఘ ఙ చ ఛ జ ఝ ఞ ట ఠ డ ఢ ణ త థ ద ధ న ప ఫ బ భ మ య ర ఱ ల వ శ ష స హ ళ ా ి ీ ు ూ ృ ౄ ె ే ై ొ ో ౌ ్ ౕ ౖ	‌ ‍	
+teo	LATIN	a b c d e g h i j k l m n o p r s t u v w x y	f q z	
+tg	CYRILLIC	а б в г ғ д е ё ж з и ӣ й к қ л м н о п р с т у ӯ ф х ҳ ч ҷ ш ъ э ю я	ц щ ы ь	
+th	THAI	ฯ ๆ ๎ ์ ็ ่ ้ ๊ ๋ ก ข ฃ ค ฅ ฆ ง จ ฉ ช ซ ฌ ญ ฎ ฏ ฐ ฑ ฒ ณ ด ต ถ ท ธ น บ ป ผ ฝ พ ฟ ภ ม ย ร ฤ ล ฦ ว ศ ษ ส ห ฬ อ ฮ ํ ะ ั า ๅ ำ ิ ี ึ ื ุ ู เ แ โ ใ ไ ฺ		
+tk	LATIN	a b ç d e ä f g h i j ž k l m n ň o ö p r s ş t u ü w y ý z	c q v x	
+tn	LATIN	a b d e ê f g h i j k l m n o ô p r s š t u w y	c q v x z	
+to	LATIN	a á ā e é ē f h i í ī k l m n ng o ó ō p s t u ú ū v ʻ	à ă â å ä æ b c ç d è ĕ ê ë g ì ĭ î ï j ñ ò ŏ ô ö ø œ q r ù ŭ û ü w x y ÿ z	
+tok	LATIN	a e i j k l m n o p s t u w	b c d f g h q r v x y z	
+tr	LATIN	a b c ç d e f g ğ h ı i İ j k l m n o ö p r s ş t u ü v y z	á à ă â å ä ã ā æ é è ĕ ê ë ē í ì ĭ î ï ī ñ ó ò ŏ ô ø ō œ q ß ú ù ŭ û ū w x ÿ	
+tt	CYRILLIC	а ә б в г д е ё ж җ з и й к л м н ң о ө п р с т у ү ф х һ ц ч ш щ ъ ы ь э ю я	ғ қ	
+twq	LATIN	a ã b c d e ẽ f g h i j k l m n ɲ ŋ o õ p q r s š t u w x y z ž	v	
+tyv	CYRILLIC	а б в г д е ё ж з и й к л м н ң о ө п р с т у ү ф х ц ч ш щ ъ ы ь э ю я		
+tzm	LATIN	a b c d ḍ e ɛ f g gʷ ɣ h ḥ i j k kʷ l m n q r ṛ s ṣ t ṭ u w x y z	o p v	
+ug	ARABIC	ئا ئه ئو ئۇ ئۆ ئۈ ئې ئى ا ە ب پ ت ج چ خ د ر ز ژ س ش غ ف ق ك گ ڭ ل م ن ھ و ۇ ۆ ۈ ۋ ې ى ي	ئ	
+uk	CYRILLIC	а б в г ґ д е є ж з и і ї й к л м н о п р с т у ф х ц ч ш щ ь ю я ʼ	а́ е́ ё є́ и́ і́ ї́ о́ у́ ъ ы э ю́ я́	
+ur	ARABIC	ا ب پ ت ٹ ث ج چ ح خ د ڈ ذ ر ڑ ز ژ س ش ص ض ط ظ ع غ ف ق ک گ ل م ن و ہ ھ ء ی ے	‌ ‍ ً ٌ ٍ َ ُ ِ ّ ْ ٔ ٖ ٗ ٘ ٰ أ آ ں ؤ ۂ ۃ ئ ٻ ة ٺ ټ ٽ ه ي	، ؍ ٫ ٬ ؛ ؟ ۔
+uz	LATIN	a b d e f g h i j k l m n o p q r s t u v x y z oʻ gʻ sh ch ʼ	á à ă â å ä ã ā æ c ç é è ĕ ê ë ē í ì ĭ î ï ī ñ ó ò ŏ ô ö ø ō œ ú ù ŭ û ü ū w ÿ	
+uz-Arab	ARABIC	ً ٌ ٍ َ ُ ِ ّ ْ ٔ ٰ ء آ أ ؤ ئ ا ب پ ة ت ث ج چ ح خ د ذ ر ز ژ س ش ص ض ط ظ ع غ ف ق ک گ ل م ن ه و ۇ ۉ ی	‌ ‍ ټ ځ څ ډ ړ ږ ښ ګ ڼ ي ۍ ې	
+uz-Cyrl	CYRILLIC	а б в г ғ д е ё ж з и й к қ л м н о п р с т у ў ф х ҳ ч ш ъ э ю я	ц щ ы ь	
+uz-Latn	LATIN	a b d e f g h i j k l m n o p q r s t u v x y z oʻ gʻ sh ch ʼ	á à ă â å ä ã ā æ c ç é è ĕ ê ë ē í ì ĭ î ï ī ñ ó ò ŏ ô ö ø ō œ ú ù ŭ û ü ū w ÿ	
+vai-Latn	LATIN	a á ã b ɓ c d ɗ e é ẽ ɛ ɛ́ ɛ̃ f g h i í ĩ j k l m n ŋ o ó õ ɔ ɔ́ ɔ̃ p q r s t u ú ũ v w x y z		
+vec	LATIN	a à b c d e é è f g h i ì j l m n o ó ò p r s t u ù v x z	ª á ć ç ḑ ʣ ǵ í k ł º q ş ţ ʦ ú w y z̧	〈 〉
+vi	LATIN	a à ả ã á ạ ă ằ ẳ ẵ ắ ặ â ầ ẩ ẫ ấ ậ b c d đ e è ẻ ẽ é ẹ ê ề ể ễ ế ệ g h i ì ỉ ĩ í ị k l m n o ò ỏ õ ó ọ ô ồ ổ ỗ ố ộ ơ ờ ở ỡ ớ ợ p q r s t u ù ủ ũ ú ụ ư ừ ử ữ ứ ự v x y ỳ ỷ ỹ ý ỵ	f j w z	
+vmw	LATIN	a c e f h i j k kh l m n o p ph r s t th tt tth u v w x y z	b d g q	
+vun	LATIN	a b c d e f g h i j k l m n o p r s t u v w y z	q x	
+wae	LATIN	a á ä ã b c č d e é f g h i í j k l m n o ó ö õ p q r s š t u ú ü ũ v w x y z	à ă â å ā æ ç è ĕ ê ë ē ì ĭ î ï ī ñ ò ŏ ô ø ō œ ß ù ŭ û ū ÿ	
+wo	LATIN	a à b c d e é ë f g i j k l m n ñ ŋ o ó p q r s t u w x y	ã h v z	
+xh	LATIN	a b c d e f g h i j k l m n o p q r s t u v w x y z	á à ă â å ä ã ā æ ç é è ĕ ê ë ē í ì ĭ î ï ī ñ ó ò ŏ ô ö ø ō œ ú ù ŭ û ü ū ÿ	
+xnr	DEVANAGARI	‌ ‍ ़ ँ ं ः ॐ अ आ इ ई उ ऊ ऍ ए ऐ ऑ ओ औ क ख ग घ ङ च छ ज झ ञ ट ठ ड ढ ण त थ द ध न प फ ब भ म य र ल ळ व श स ह ऽ ा ि ी ु ू ृ ॅ े ै ॉ ो ौ ्	ॄ	॰
+xog	LATIN	a b c d e f g h i j k l m n o p q r s t u v w x y z		
+yav	LATIN	a á à â ǎ ā b c d e é è ɛ ɛ́ ɛ̀ f h i í ì î ī k l m mb n ny ŋ ŋg o ó ò ô ǒ ō ɔ ɔ́ ɔ̀ p s t u ú ù û ǔ ū v w y	g j q r x z	
+yi	HEBREW	א אַ אָ ב בֿ ג ד דזש ה ו וּ וו וי ז זש ח ט טש י יִ יי ײַ כּ כ ך ל מ ם נ ן ס ע פּ פֿ ף צ ץ ק ר ש שׂ תּ ת		׳ ״ ־
+yo	LATIN	a á à b d e é è ẹ ẹ́ ẹ̀ f g gb h i í ì j k l m ḿ m̀ m̄ n ń ǹ n̄ o ó ò ọ ọ́ ọ̀ p r s ṣ t u ú ù w y	c q v x z	
+yrl	LATIN	a ã b d e ẽ g i ĩ k m n p r s t u ũ w x y	ª á à ă â å ä ā æ c ç é è ĕ ê ë ē f h í ì ĭ î ï ī j l ñ o º ó ò ŏ ô ö õ ø ō œ q ú ù ŭ û ü ū v ÿ ỹ z	
+za	LATIN	a b c d e f g h i j k l m n o p q r s t u v w x y z		
+zu	LATIN	a b bh c ch d dl dy e f g gc gq gx h hh hl i j k kh kl kp l m n nc ngc ngq ngx nhl nk nkc nkq nkx nq ntsh nx ny o p ph q qh r rh s sh t th tl ts tsh u v w x xh y z	á à ă â å ä ã ā æ ç é è ĕ ê ë ē í ì ĭ î ï ī ñ ó ò ŏ ô ö ø ō œ ú ù ŭ û ü ū ÿ	

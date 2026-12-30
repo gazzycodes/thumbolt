@@ -1,0 +1,17 @@
+Words and how common they are
+wordfreq by Robyn Speer, data under CC BY-SA 4.0, drawing on Google Books Ngrams, the Leeds Internet Corpus, Wikipedia, ParaCrawl, OPUS OpenSubtitles, Twitter word statistics and the SUBTLEX lists by Marc Brysbaert and others. Changed for this app: common misspellings and rare words left out, Indian languages also spelled in Latin letters. The changed lists are shared under the same licence.
+
+English spelling and names
+SCOWL and its Hunspell dictionaries by Kevin Atkinson.
+
+Letters, days, months and places
+Unicode CLDR, under the Unicode License.
+
+Emoji names
+emojibase by Miles Johnson, under the MIT licence.
+
+Icons
+Lucide, under the ISC licence.
+
+Kotlin
+By JetBrains, under the Apache License 2.0.

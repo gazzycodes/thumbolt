@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A small app of its own that uses the finished keyboard and the finished LinkWand from outside, as a person would. Never part of either. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- To reach the pretend PC. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <queries><package android:name="com.urujlabs.linkwand" /><package android:name="com.uruj.keyboard" /><package android:name="com.urujlabs.thumbolt" /></queries>
+    <instrumentation android:name="com.urujlabs.thumbolt.PairTest" android:targetPackage="com.urujlabs.thumbolt.pairtest" />
+    <application android:label="Test fields" android:usesCleartextTraffic="true">
+        <activity android:name="com.urujlabs.thumbolt.FieldActivity" android:exported="true" android:launchMode="singleTask" android:windowSoftInputMode="stateAlwaysVisible|adjustResize" android:theme="@android:style/Theme.Material.Light.NoActionBar" />
+        <activity android:name="com.urujlabs.thumbolt.OtherActivity" android:exported="true" android:launchMode="singleTask" android:theme="@android:style/Theme.Material.Light.NoActionBar" />
+    </application>
+</manifest>
