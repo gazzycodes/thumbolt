@@ -63,4 +63,25 @@ class MoveTest {
         a.open(com.urujlabs.thumbolt.ui.MovePage(a, "com.old.keyboard")); shoot("ticks"); assertTrue(text(), "What it learned" in text() && "Bring it over" in text()); val on = all(a.window.decorView).filterIsInstance<com.urujlabs.thumbolt.ime.Toggle>().associate { "${it.contentDescription}" to it.on }; assertEquals(mapOf("Settings and themes" to true, "What it learned" to true, "Copies" to false, "Drafts" to false, "History" to false), on)
         all(a.window.decorView).first { it is android.widget.TextView && "Bring it over" in it.text && it.isShown }.let { var v: android.view.View? = it; while (v != null && !v.hasOnClickListeners()) v = v.parent as? android.view.View; v!!.performClick() }; shoot("done"); assertTrue(text(), "Everything is here" in text())
     }
+    /** The results of the speed test and what is kept per app carry the keyboard's own name. Both must read right under the new one. */
+    @Test fun itsOwnNameGoesAlong() {
+        val was = org.json.JSONObject().put("settings", org.json.JSONObject().put("speed", """[{"k":"Old Keys","w":61},{"k":"Another","w":50}]""").put("apps", """{"com.old.keyboard":{"height":"1.1"},"com.chat":{"height":"0.9"}}""").put("height", "1.0")).toString()
+        val o = org.json.JSONObject(com.urujlabs.thumbolt.core.Moving.renamed(was, "com.old.keyboard", "com.new.keyboard", "Old Keys", "New Keys")).getJSONObject("settings")
+        val r = org.json.JSONArray(o.getString("speed")); assertEquals(listOf("New Keys", "Another"), (0 until r.length()).map { r.getJSONObject(it).getString("k") })
+        val a = org.json.JSONObject(o.getString("apps")); assertFalse(a.has("com.old.keyboard")); assertEquals("1.1", a.getJSONObject("com.new.keyboard").getString("height")); assertEquals("0.9", a.getJSONObject("com.chat").getString("height")); assertEquals("1.0", o.getString("height"))
+        val broken = org.json.JSONObject().put("settings", org.json.JSONObject().put("speed", "not a list").put("apps", "{")).toString(); assertEquals("not a list", org.json.JSONObject(com.urujlabs.thumbolt.core.Moving.renamed(broken, "a", "b", "A", "B")).getJSONObject("settings").getString("speed"))
+    }
+    /** An earlier version from before the move existed says nothing at all. The page has to say what to do then, and work as soon as it can. */
+    @Test fun tooOldToHandOver() {
+        lived(); HandOver.same = { _, _ -> false }
+        run {
+            val a = Robolectric.buildActivity(com.urujlabs.thumbolt.ui.MainActivity::class.java).setup().get(); fun rest() { for (i in 1..6) { Thread.sleep(300); Shots.idle() } }
+            fun all(v: android.view.View): List<android.view.View> { return listOf(v) + if (v is android.view.ViewGroup) (0 until v.childCount).flatMap { all(v.getChildAt(it)) } else emptyList() }
+            fun text() = all(a.window.decorView).filterIsInstance<android.widget.TextView>().joinToString("/") { it.text }
+            fun press(w: String) { var v: android.view.View? = all(a.window.decorView).first { it is android.widget.TextView && w in it.text && it.isShown }; while (v != null && !v.hasOnClickListeners()) v = v.parent as? android.view.View; v!!.performClick(); rest() }
+            a.open(com.urujlabs.thumbolt.ui.MovePage(a, "com.old.keyboard")); rest(); Shots.shoot(a.window.decorView, 1080, 2400, "page-move-old"); assertTrue(text(), "needs an update first" in text()); assertFalse(text(), "Bring it over" in text())
+            press("Get its last version"); val went = org.robolectric.Shadows.shadowOf(a).nextStartedActivity; assertEquals("https://github.com/gazzycodes/thumbolt/raw/apk/My-Keyboard.apk", went.dataString)
+            HandOver.same = { _, _ -> true }; press("Try again"); assertTrue(text(), "Bring it over" in text())
+        }
+    }
 }
