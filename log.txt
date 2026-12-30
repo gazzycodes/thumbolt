@@ -1,0 +1,500 @@
+12-30 22:50:58.876   553  1184 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.uruj.keyboard, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@fd38054, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-30 22:50:58.888   553  2040 D ContentCapturePerUserService: Notified activity assist data for activity: Token{8ae85ec ActivityRecord{fd46455 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity t13}} without a session Id
+12-30 22:51:09.937  5828  5846 I E2E     :         left: half a thought
+12-30 22:51:14.297  5828  5846 I E2E     : - the new one beside it
+12-30 22:51:14.340   553   623 I PackageDexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/~~6lV3tuJwNWuD-LglwKehnA==/com.urujlabs.thumbolt-E8r_9F5pw8xHNAAeakcVCA==/base.apk pkg=com.urujlabs.thumbolt isa=x86_64 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/~~6lV3tuJwNWuD-LglwKehnA==/com.urujlabs.thumbolt-E8r_9F5pw8xHNAAeakcVCA==/oat classLoaderContext=PCL[]{}
+12-30 22:51:14.341   476   476 V installd: DexInv: --- BEGIN '/data/app/~~6lV3tuJwNWuD-LglwKehnA==/com.urujlabs.thumbolt-E8r_9F5pw8xHNAAeakcVCA==/base.apk' ---
+12-30 22:51:14.341   476   476 V installd: Running /apex/com.android.art/bin/dex2oat64 in=base.apk out=/data/app/~~6lV3tuJwNWuD-LglwKehnA==/com.urujlabs.thumbolt-E8r_9F5pw8xHNAAeakcVCA==/oat/x86_64/base.odex
+12-30 22:51:14.349  6781  6781 W dex2oat64: /apex/com.android.art/bin/dex2oat64 --zip-fd=8 --zip-location=base.apk --oat-fd=9 --oat-location=/data/app/~~6lV3tuJwNWuD-LglwKehnA==/com.urujlabs.thumbolt-E8r_9F5pw8xHNAAeakcVCA==/oat/x86_64/base.odex --input-vdex-fd=-1 --output-vdex-fd=10 --swap-fd=11 --classpath-dir=/data/app/~~6lV3tuJwNWuD-LglwKehnA==/com.urujlabs.thumbolt-E8r_9F5pw8xHNAAeakcVCA== --class-loader-context=PCL[]{} --compact-dex-level=none --instruction-set=x86_64 --instruction-set-features=default --instruction-set-variant=x86_64 --compiler-filter=speed-profile --compilation-reason=install --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info --runtime-arg -Xtarget-sdk-version:35 --runtime-arg -Xhidden-api-policy:enabled --runtime-arg -Xms64m --runtime-arg -Xmx512m
+12-30 22:51:14.350  6781  6781 I dex2oat64: /apex/com.android.art/bin/dex2oat64 --input-vdex-fd=-1 --output-vdex-fd=10 --classpath-dir=/data/app/~~6lV3tuJwNWuD-LglwKehnA==/com.urujlabs.thumbolt-E8r_9F5pw8xHNAAeakcVCA== --class-loader-context=PCL[]{} --compact-dex-level=none --compiler-filter=speed-profile --compilation-reason=install --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info
+12-30 22:51:14.435   476   476 V installd: DexInv: --- END '/data/app/~~6lV3tuJwNWuD-LglwKehnA==/com.urujlabs.thumbolt-E8r_9F5pw8xHNAAeakcVCA==/base.apk' (success) ---
+12-30 22:51:14.436   553   623 V BackupManagerService: [UserID:0] restoreAtInstall pkg=com.urujlabs.thumbolt token=3 restoreSet=0
+12-30 22:51:14.449  1631  1631 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.urujlabs.thumbolt. Reason: package android.intent.action.PACKAGE_ADDED
+12-30 22:51:14.451   553  2016 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+12-30 22:51:14.451  1633  1633 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) }
+12-30 22:51:14.451   818   818 D MediaPlayerList: Name of package changed: com.urujlabs.thumbolt
+12-30 22:51:14.457   553   600 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-30 22:51:14.457   553   600 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-30 22:51:14.457   553   600 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-30 22:51:14.457   553   600 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-30 22:51:14.471  1045  1045 D ImsResolver: maybeAddedImsService, packageName: com.urujlabs.thumbolt
+12-30 22:51:14.491   553   620 E VerityUtils: Failed to measure fs-verity, errno 1: /data/app/~~6lV3tuJwNWuD-LglwKehnA==/com.urujlabs.thumbolt-E8r_9F5pw8xHNAAeakcVCA==/base.apk
+12-30 22:51:14.544  5210  6840 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-30 22:51:14.544  5210  6839 I FontLog : Package com.urujlabs.thumbolt has no metadata [CONTEXT service_id=132 ]
+12-30 22:51:14.545  5210  6840 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-30 22:51:14.716  5828  5846 I E2E     :         Success, 0.202
+12-30 22:51:14.726   553  2031 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 2000
+12-30 22:51:14.730   823   893 D StartingSurfaceDrawer: addSplashScreen com.urujlabs.thumbolt theme=7f050000 task=15 suggestType=3
+12-30 22:51:14.741   553   601 I ActivityManager: Start proc 6873:com.urujlabs.thumbolt/u0a147 for pre-top-activity {com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}
+12-30 22:51:14.792  6873  6873 V GraphicsEnvironment: ANGLE Developer option for 'com.urujlabs.thumbolt' set to: 'default'
+12-30 22:51:15.645   553   589 I ActivityTaskManager: Displayed com.urujlabs.thumbolt/.ui.MainActivity: +870ms
+12-30 22:51:15.957   553  2031 W InputManager-JNI: Input channel object '369a0ee Splash Screen com.urujlabs.thumbolt (client)' was disposed without first being removed with the input manager!
+12-30 22:51:17.183  5828  5846 I E2E     :   ok    it starts with the two steps
+12-30 22:51:17.185  5828  5846 I E2E     :   ok    it says Thumbolt
+12-30 22:51:17.583  5828  5846 I E2E     :   ok    and offers to bring everything over
+12-30 22:51:17.585  5828  5846 I E2E     :   ok    it names the old one
+12-30 22:51:18.585  5828  5846 I E2E     :   ok    it knows what is there
+12-30 22:51:19.481  5828  5846 I E2E     :   ok    drafts ticked
+12-30 22:51:20.375  5828  5846 I E2E     :   ok    copies ticked
+12-30 22:51:21.665  5828  5846 I E2E     :   ok    go
+12-30 22:51:21.675  5828  5846 I E2E     :   ok    everything is here
+12-30 22:51:22.058  5828  5846 I E2E     : - it takes over
+12-30 22:51:22.544  5828  5846 I E2E     :   ok    on to the two steps
+12-30 22:51:24.163   553   754 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2274) mMaxBounds=Rect(0, 0 - 1080, 2400) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.10 fontWeightAdjustment=0} unchanged for IME proc com.urujlabs.thumbolt
+12-30 22:51:24.163   553   754 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2274) mMaxBounds=Rect(0, 0 - 1080, 2400) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.10 fontWeightAdjustment=0} unchanged for IME proc com.urujlabs.thumbolt
+12-30 22:51:24.163   553   754 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2274) mMaxBounds=Rect(0, 0 - 1080, 2400) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.10 fontWeightAdjustment=0} unchanged for IME proc com.urujlabs.thumbolt
+12-30 22:51:24.863  5828  5846 I E2E     :   ok    com.urujlabs.thumbolt is the keyboard
+12-30 22:51:24.863   553  2031 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10145
+12-30 22:51:25.095   553  2028 D ContentCapturePerUserService: Notified activity assist data for activity: Token{8ae85ec ActivityRecord{fd46455 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity t13}} without a session Id
+12-30 22:51:25.987   553  2040 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@45d6546, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-30 22:51:29.317  5828  5846 I E2E     :   ok    as tall as before: 948 and 948
+12-30 22:51:29.330  5828  5846 I E2E     :   ok    and it looks the same: 98 of 100 points
+12-30 22:51:29.330   553  2482 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10145
+12-30 22:51:29.352   553  2482 D ContentCapturePerUserService: Notified activity assist data for activity: Token{8ae85ec ActivityRecord{fd46455 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity t13}} without a session Id
+12-30 22:51:29.353   553  2482 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@45d6546, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-30 22:51:39.154  5828  5846 I E2E     :   ok    it types: Hello there 
+12-30 22:51:41.125  5828  5846 I E2E     :   ok    the menu opens
+12-30 22:51:41.144  5828  5846 I E2E     :   ok    the draft came along
+12-30 22:51:41.541   553  2023 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10145
+12-30 22:51:41.553   553  2028 D ContentCapturePerUserService: Notified activity assist data for activity: Token{8ae85ec ActivityRecord{fd46455 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity t13}} without a session Id
+12-30 22:51:41.553   553   644 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@45d6546, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-30 22:51:47.513  5828  5846 I E2E     :         no Copies to tap
+12-30 22:51:51.565  5828  5846 I E2E     :   FAIL  and the copy
+12-30 22:51:51.967   553  2023 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 2000
+12-30 22:51:53.754  5828  5846 I E2E     :   ok    and what it learned
+12-30 22:51:54.186  5828  5846 I E2E     : - the name and the icon, wherever Android shows them
+12-30 22:51:57.132  5828  5846 I E2E     :   ok    in the list of keyboards
+12-30 22:51:57.133   553  2028 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10145
+12-30 22:51:57.235   553  2028 D ContentCapturePerUserService: Notified activity assist data for activity: Token{8ae85ec ActivityRecord{fd46455 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity t13}} without a session Id
+12-30 22:51:57.263   553  1957 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@45d6546, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-30 22:51:59.487  5828  5846 I E2E     :   ok    in the keyboard picker
+12-30 22:52:00.697   553  2004 I ActivityTaskManager: START u0 {act=android.settings.APPLICATION_DETAILS_SETTINGS dat=package:com.urujlabs.thumbolt flg=0x10000000 cmp=com.android.settings/.applications.InstalledAppDetails} from uid 2000
+12-30 22:52:01.299   830   866 I Role    : com.urujlabs.thumbolt not qualified for android.app.role.HOME due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.intent.action.MAIN', mCategories='[android.intent.category.HOME]', mDataScheme='null', mDataType='null'}, mPermission='null'}
+12-30 22:52:01.309   830   866 I Role    : com.urujlabs.thumbolt not qualified for android.app.role.DIALER due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.intent.action.DIAL', mCategories='[]', mDataScheme='null', mDataType='null'}, mPermission='null'}
+12-30 22:52:01.311   830   866 I Role    : com.urujlabs.thumbolt not qualified for android.app.role.SMS due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.provider.Telephony.SMS_DELIVER', mCategories='[]', mDataScheme='null', mDataType='null'}, mPermission='android.permission.BROADCAST_SMS'}
+12-30 22:52:03.593  5828  5846 I E2E     :   ok    on Android's page about it
+12-30 22:52:03.594   553  1957 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 pkg=com.urujlabs.thumbolt cmp=com.urujlabs.thumbolt/.ui.MainActivity} from uid 10145
+12-30 22:52:11.990  5828  5846 I E2E     :   ok    among all apps
+12-30 22:52:13.911   553   754 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 2000
+12-30 22:52:16.111  5828  5846 I E2E     :   ok    in About
+12-30 22:52:16.117   553  1957 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 2000
+12-30 22:52:23.804  5828  5846 I E2E     :   ok    no old name on the page guide
+12-30 22:52:23.817   553  2028 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 2000
+12-30 22:52:29.805  5828  5846 I E2E     :   ok    no old name on the page privacy
+12-30 22:52:29.811   553  1859 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 2000
+12-30 22:52:29.823  6873  6873 D InputMethodManager: showSoftInput() view=com.urujlabs.thumbolt.ui.RaceBox{ef5c84b VFED..C.. .F....ID 0,0-996,311 aid=1073741830} flags=0 reason=SHOW_SOFT_INPUT
+12-30 22:52:29.824  6873  6873 D InputMethodManager: showSoftInput() view=com.urujlabs.thumbolt.ui.RaceBox{ef5c84b VFED..C.. .F....ID 0,0-996,311 aid=1073741830} flags=0 reason=SHOW_SOFT_INPUT
+12-30 22:52:29.824   553  2006 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@45d6546, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-30 22:52:29.915   553  2028 D ContentCapturePerUserService: Notified activity assist data for activity: Token{3b6193 ActivityRecord{8cce86d u0 com.urujlabs.thumbolt/.ui.MainActivity t15}} without a session Id
+12-30 22:52:35.433  5828  5846 I E2E     :   ok    no old name on the page speed
+12-30 22:52:35.440   553   754 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 2000
+12-30 22:52:41.665  5828  5846 I E2E     :   ok    no old name on the page typing
+12-30 22:52:41.678   553  2006 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 2000
+12-30 22:52:47.798  5828  5846 I E2E     :   ok    no old name on the page memory
+12-30 22:52:47.805   553  2006 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 2000
+12-30 22:52:53.748  5828  5846 I E2E     :   FAIL  no old name on the page voice
+12-30 22:52:53.754   553   754 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 2000
+12-30 22:52:59.417  5828  5846 I E2E     :   ok    no old name on the page board
+12-30 22:52:59.417  5828  5846 I E2E     : - the old one goes
+12-30 22:52:59.424   553  2006 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 2000
+12-30 22:53:00.938  5828  5846 I E2E     :   ok    it says the old one can go
+12-30 22:53:01.421   553  1859 I ActivityTaskManager: START u0 {act=android.settings.APPLICATION_DETAILS_SETTINGS dat=package:com.uruj.keyboard cmp=com.android.settings/.applications.InstalledAppDetails} from uid 10147
+12-30 22:53:01.897   830  2095 I Role    : com.uruj.keyboard not qualified for android.app.role.HOME due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.intent.action.MAIN', mCategories='[android.intent.category.HOME]', mDataScheme='null', mDataType='null'}, mPermission='null'}
+12-30 22:53:01.921   830  2095 I Role    : com.uruj.keyboard not qualified for android.app.role.DIALER due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.intent.action.DIAL', mCategories='[]', mDataScheme='null', mDataType='null'}, mPermission='null'}
+12-30 22:53:01.929   830  5807 I Role    : com.uruj.keyboard not qualified for android.app.role.SMS due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.provider.Telephony.SMS_DELIVER', mCategories='[]', mDataScheme='null', mDataType='null'}, mPermission='android.permission.BROADCAST_SMS'}
+12-30 22:53:02.311  5828  5846 I E2E     :   ok    Android's page for it
+12-30 22:53:04.011   553  2028 E UserRestrictionsUtils: Unknown restriction queried by uid 1000 (com.android.location.fused et al): com.uruj.keyboard
+12-30 22:53:04.016   553  2028 I ActivityTaskManager: START u0 {act=android.intent.action.UNINSTALL_PACKAGE dat=package:com.uruj.keyboard cmp=com.google.android.packageinstaller/com.android.packageinstaller.UninstallerActivity (has extras)} from uid 1000
+12-30 22:53:06.391   553   600 I ActivityManager: Force stopping com.uruj.keyboard appid=10146 user=0: deletePackageX
+12-30 22:53:06.391   553   600 I ActivityManager: Killing 5912:com.uruj.keyboard/u0a146 (adj 900): stop com.uruj.keyboard due to deletePackageX
+12-30 22:53:06.392   553   600 W ActivityTaskManager: Force removing ActivityRecord{403eae u0 com.uruj.keyboard/.ui.MainActivity t14 f}}: app died, no saved state
+12-30 22:53:06.394   553   599 W UsageStatsService: Unexpected activity event reported! (com.uruj.keyboard/com.uruj.keyboard.ui.MainActivity event : 23 instanceId : 9044144)
+12-30 22:53:06.442   553  2007 V ActivityManager: Got obituary of 5912:com.uruj.keyboard
+12-30 22:53:06.487   553   891 I WindowManager: WIN DEATH: Window{e636412 u0 com.uruj.keyboard/com.uruj.keyboard.ui.MainActivity}
+12-30 22:53:06.487   553   891 W InputManager-JNI: Input channel object 'e636412 com.uruj.keyboard/com.uruj.keyboard.ui.MainActivity (client)' was disposed without first being removed with the input manager!
+12-30 22:53:06.648  5828  5846 I E2E     :   ok    it is gone
+12-30 22:53:06.672   553   623 I ActivityManager: Force stopping com.uruj.keyboard appid=10146 user=0: pkg removed
+12-30 22:53:06.795   553   589 D CompanionDeviceManagerService: onPackageRemoved(packageName = com.uruj.keyboard, uid = 10146)
+12-30 22:53:06.798   553   678 V StorageManagerService: Package com.uruj.keyboard does not have legacy storage
+12-30 22:53:06.798  1631  1631 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.uruj.keyboard. Reason: package android.intent.action.PACKAGE_REMOVED
+12-30 22:53:06.798  1633  1633 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) }
+12-30 22:53:06.884   553   600 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-30 22:53:06.884   553   600 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-30 22:53:06.884   553   600 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-30 22:53:06.925   553   657 I RollbackManager: broadcast=ACTION_PACKAGE_FULLY_REMOVED pkg=com.uruj.keyboard
+12-30 22:53:06.928   830   886 W LightPackageInfoLiveData: Package "com.uruj.keyboard" not found
+12-30 22:53:06.989   553   553 W WifiService: Couldn't get PackageInfo for package:com.uruj.keyboard
+12-30 22:53:06.989   553   553 D WifiService: Remove settings for package:com.uruj.keyboard
+12-30 22:53:06.989   553   761 D WifiConfigManager: Remove all networks for app ApplicationInfo{a7ca5e com.uruj.keyboard}
+12-30 22:53:07.015   553   553 I GameManagerService: Disabling downscale for com.uruj.keyboard
+12-30 22:53:07.064   553   553 I Telecom : CarModeTracker: Package com.uruj.keyboard is not tracked.: SSH.oR@AMg
+12-30 22:53:07.065   553   553 W WifiService: Couldn't get PackageInfo for package:com.uruj.keyboard
+12-30 22:53:07.065   553   553 D WifiService: Remove settings for package:com.uruj.keyboard
+12-30 22:53:07.066   553   761 I PasspointManager: No app ops listener found for com.uruj.keyboard
+12-30 22:53:07.066   553   761 D WifiConfigManager: Remove all networks for app ApplicationInfo{8533ed3 com.uruj.keyboard}
+12-30 22:53:07.074   553   553 I ConditionProviders: Disallowing condition provider com.uruj.keyboard (userSet: true)
+12-30 22:53:07.197   553   761 I PasspointManager: No app ops listener found for com.uruj.keyboard
+12-30 22:53:07.253   553   599 I InputMethodManagerService: Input method uninstalled, disabling: ComponentInfo{com.uruj.keyboard/com.uruj.keyboard.ime.KeyboardService}
+12-30 22:53:07.324  5216  5377 I Icing   : doRemovePackageData com.uruj.keyboard
+12-30 22:53:07.410  1104  1104 D Launcher.Model: package removed received com.uruj.keyboard
+12-30 22:53:07.411  1104  1151 D PackageUpdatedTask: Removing app iconcom.uruj.keyboard
+12-30 22:53:07.625  5216  7768 W SQLiteLog: (28) double-quoted string literal: "com.uruj.keyboard"
+12-30 22:53:07.858  1631  3296 I MediaProvider: Begin Intent { act=android.intent.action.PACKAGE_FULLY_REMOVED dat=package:com.uruj.keyboard flg=0x5000010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService (has extras) }
+12-30 22:53:07.859  1631  3296 D MediaProvider: Deleted 0 Android/media items belonging to com.uruj.keyboard on /data/user/0/com.google.android.providers.media.module/databases/external.db
+12-30 22:53:07.859  1631  3296 I MediaProvider: End Intent { act=android.intent.action.PACKAGE_FULLY_REMOVED dat=package:com.uruj.keyboard flg=0x5000010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService (has extras) }
+12-30 22:53:08.162   553   587 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 2000
+12-30 22:53:09.955  5828  5846 I E2E     :   ok    and nothing speaks of it any more
+12-30 22:53:10.365  5828  5846 I E2E     :   ok    Thumbolt is still the keyboard
+12-30 22:53:10.366   553  1025 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10145
+12-30 22:53:10.581   553   891 D ContentCapturePerUserService: Notified activity assist data for activity: Token{8ae85ec ActivityRecord{fd46455 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity t13}} without a session Id
+12-30 22:53:10.627   553   891 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@45d6546, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-30 22:53:19.020  5828  5846 I E2E     :   ok    and types: All good 
+12-30 22:53:19.607  5828  5846 I E2E     : 2 PROBLEMS
+12-30 22:53:19.613   553  2026 I ActivityManager: Force stopping com.urujlabs.thumbolt.pairtest appid=10145 user=0: finished inst
+12-30 22:53:19.614   553  2026 I ActivityManager: Killing 5828:com.urujlabs.thumbolt.pairtest/u0a145 (adj 0): stop com.urujlabs.thumbolt.pairtest due to finished inst
+12-30 22:53:19.615   553  2026 W ActivityTaskManager: Force removing ActivityRecord{fd46455 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity t13 f}}: app died, no saved state
+12-30 22:53:19.620  5812  5812 I AndroidRuntime: VM exiting with result code 0.
+12-30 22:53:19.638   553  2026 W InputManager-JNI: Input channel object '37dc9ca com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (client)' was disposed without first being removed with the input manager!
+12-30 22:53:19.667   553   891 V ActivityManager: Got obituary of 5828:com.urujlabs.thumbolt.pairtest
+12-30 22:53:20.426   553   623 W PackageManager: Not removing non-existent package com.uruj.keyboard
+12-30 22:53:20.434   553   600 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10147 user=-1: deletePackageX
+12-30 22:53:20.435   553   600 I ActivityManager: Killing 6873:com.urujlabs.thumbolt/u0a147 (adj 0): stop com.urujlabs.thumbolt due to deletePackageX
+12-30 22:53:20.435   553   600 W ActivityTaskManager: Force removing ActivityRecord{8cce86d u0 com.urujlabs.thumbolt/.ui.MainActivity t15 f}}: app died, no saved state
+12-30 22:53:20.436   553   600 W InputManager-JNI: Input channel object 'ea41b2 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity (client)' was disposed without first being removed with the input manager!
+12-30 22:53:20.479   553  2026 V ActivityManager: Got obituary of 6873:com.urujlabs.thumbolt
+12-30 22:53:20.536   553   623 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10147 user=0: pkg removed
+12-30 22:53:20.563  1631  1631 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.urujlabs.thumbolt. Reason: package android.intent.action.PACKAGE_REMOVED
+12-30 22:53:20.568  1633  1633 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) }
+12-30 22:53:20.570   553   589 D CompanionDeviceManagerService: onPackageRemoved(packageName = com.urujlabs.thumbolt, uid = 10147)
+12-30 22:53:20.573   553   678 V StorageManagerService: Package com.urujlabs.thumbolt does not have legacy storage
+12-30 22:53:20.577   553   657 I RollbackManager: broadcast=ACTION_PACKAGE_FULLY_REMOVED pkg=com.urujlabs.thumbolt
+12-30 22:53:20.577   553   600 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-30 22:53:20.577   553   600 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-30 22:53:20.646   553   553 W WifiService: Couldn't get PackageInfo for package:com.urujlabs.thumbolt
+12-30 22:53:20.647   553   553 D WifiService: Remove settings for package:com.urujlabs.thumbolt
+12-30 22:53:20.647   553   553 I GameManagerService: Disabling downscale for com.urujlabs.thumbolt
+12-30 22:53:20.660   553   600 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-30 22:53:20.660   553   599 I InputMethodManagerService: Input method uninstalled, disabling: ComponentInfo{com.urujlabs.thumbolt/com.urujlabs.thumbolt.ime.KeyboardService}
+12-30 22:53:20.661   553   761 D WifiConfigManager: Remove all networks for app ApplicationInfo{c2d2577 com.urujlabs.thumbolt}
+12-30 22:53:20.664   553   599 I InputMethodManagerService: Current input method removed: com.urujlabs.thumbolt/.ime.KeyboardService
+12-30 22:53:20.672   553   553 I Telecom : CarModeTracker: Package com.urujlabs.thumbolt is not tracked.: SSH.oR@AMw
+12-30 22:53:20.678   553   553 W WifiService: Couldn't get PackageInfo for package:com.urujlabs.thumbolt
+12-30 22:53:20.678   553   553 D WifiService: Remove settings for package:com.urujlabs.thumbolt
+12-30 22:53:20.679   553   553 I ConditionProviders: Disallowing condition provider com.urujlabs.thumbolt (userSet: true)
+12-30 22:53:20.750  5216  5285 I Icing   : doRemovePackageData com.urujlabs.thumbolt
+12-30 22:53:20.759  5216  8078 W SQLiteLog: (28) double-quoted string literal: "com.urujlabs.thumbolt"
+12-30 22:53:20.834  1104  1104 D Launcher.Model: package removed received com.urujlabs.thumbolt
+12-30 22:53:20.835  1104  1151 D PackageUpdatedTask: Removing app iconcom.urujlabs.thumbolt
+12-30 22:53:20.838   553   761 I PasspointManager: No app ops listener found for com.urujlabs.thumbolt
+12-30 22:53:20.841   553   761 D WifiConfigManager: Remove all networks for app ApplicationInfo{673d31f com.urujlabs.thumbolt}
+12-30 22:53:20.859   553   761 I PasspointManager: No app ops listener found for com.urujlabs.thumbolt
+12-30 22:53:21.017  1631  3296 I MediaProvider: Begin Intent { act=android.intent.action.PACKAGE_FULLY_REMOVED dat=package:com.urujlabs.thumbolt flg=0x5000010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService (has extras) }
+12-30 22:53:21.017  1631  3296 D MediaProvider: Deleted 0 Android/media items belonging to com.urujlabs.thumbolt on /data/user/0/com.google.android.providers.media.module/databases/external.db
+12-30 22:53:21.017  1631  3296 I MediaProvider: End Intent { act=android.intent.action.PACKAGE_FULLY_REMOVED dat=package:com.urujlabs.thumbolt flg=0x5000010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService (has extras) }
+12-30 22:53:23.608  8146  8146 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 22:53:23.609  8146  8146 I AndroidRuntime: Using default boot image
+12-30 22:53:23.609  8146  8146 I AndroidRuntime: Leaving lock profiling enabled
+12-30 22:53:23.661  8146  8146 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-30 22:53:23.663   553  2040 I ActivityManager: Force stopping com.urujlabs.thumbolt.pairtest appid=10145 user=0: start instr
+12-30 22:53:23.669   553   601 I ActivityManager: Start proc 8161:com.urujlabs.thumbolt.pairtest/u0a145 for added application com.urujlabs.thumbolt.pairtest
+12-30 22:53:23.694  8161  8161 V GraphicsEnvironment: ANGLE Developer option for 'com.urujlabs.thumbolt.pairtest' set to: 'default'
+12-30 22:53:23.734   553  2004 E PackageManager: android.content.pm.PackageManager$NameNotFoundException: Package com.urujlabs.thumbolt unavailable
+12-30 22:53:23.919  8161  8178 I E2E     : Android 31, ?
+12-30 22:53:23.927  8161  8178 I E2E     : - My Keyboard 0.99, lived with
+12-30 22:53:23.984   553   623 I PackageDexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/~~YXm_H6PezYO9jx1fc7Wljg==/com.uruj.keyboard-HlZn_cEssopxDbSIvP4sOg==/base.apk pkg=com.uruj.keyboard isa=x86_64 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/~~YXm_H6PezYO9jx1fc7Wljg==/com.uruj.keyboard-HlZn_cEssopxDbSIvP4sOg==/oat classLoaderContext=PCL[]{}
+12-30 22:53:23.985   476   476 V installd: DexInv: --- BEGIN '/data/app/~~YXm_H6PezYO9jx1fc7Wljg==/com.uruj.keyboard-HlZn_cEssopxDbSIvP4sOg==/base.apk' ---
+12-30 22:53:23.985   476   476 V installd: Running /apex/com.android.art/bin/dex2oat64 in=base.apk out=/data/app/~~YXm_H6PezYO9jx1fc7Wljg==/com.uruj.keyboard-HlZn_cEssopxDbSIvP4sOg==/oat/x86_64/base.odex
+12-30 22:53:23.994  8202  8202 W dex2oat64: /apex/com.android.art/bin/dex2oat64 --zip-fd=8 --zip-location=base.apk --oat-fd=9 --oat-location=/data/app/~~YXm_H6PezYO9jx1fc7Wljg==/com.uruj.keyboard-HlZn_cEssopxDbSIvP4sOg==/oat/x86_64/base.odex --input-vdex-fd=-1 --output-vdex-fd=10 --swap-fd=11 --classpath-dir=/data/app/~~YXm_H6PezYO9jx1fc7Wljg==/com.uruj.keyboard-HlZn_cEssopxDbSIvP4sOg== --class-loader-context=PCL[]{} --compact-dex-level=none --instruction-set=x86_64 --instruction-set-features=default --instruction-set-variant=x86_64 --compiler-filter=speed-profile --compilation-reason=install --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info --runtime-arg -Xtarget-sdk-version:35 --runtime-arg -Xhidden-api-policy:enabled --runtime-arg -Xms64m --runtime-arg -Xmx512m
+12-30 22:53:23.994  8202  8202 I dex2oat64: /apex/com.android.art/bin/dex2oat64 --input-vdex-fd=-1 --output-vdex-fd=10 --classpath-dir=/data/app/~~YXm_H6PezYO9jx1fc7Wljg==/com.uruj.keyboard-HlZn_cEssopxDbSIvP4sOg== --class-loader-context=PCL[]{} --compact-dex-level=none --compiler-filter=speed-profile --compilation-reason=install --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info
+12-30 22:53:24.116   476   476 V installd: DexInv: --- END '/data/app/~~YXm_H6PezYO9jx1fc7Wljg==/com.uruj.keyboard-HlZn_cEssopxDbSIvP4sOg==/base.apk' (success) ---
+12-30 22:53:24.117   553   623 V BackupManagerService: [UserID:0] restoreAtInstall pkg=com.uruj.keyboard token=4 restoreSet=0
+12-30 22:53:24.122   818   818 D MediaPlayerList: Name of package changed: com.uruj.keyboard
+12-30 22:53:24.123  1631  1631 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.uruj.keyboard. Reason: package android.intent.action.PACKAGE_ADDED
+12-30 22:53:24.123   553  2031 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+12-30 22:53:24.123  1633  1633 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) }
+12-30 22:53:24.124   553   600 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-30 22:53:24.124   553   600 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-30 22:53:24.124   553   600 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-30 22:53:24.124   553   600 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-30 22:53:24.137  8161  8178 I E2E     :         Success, 0.99
+12-30 22:53:24.155  5210  8074 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.uruj.keyboard flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-30 22:53:24.155  5210  8126 I FontLog : Package com.uruj.keyboard has no metadata [CONTEXT service_id=132 ]
+12-30 22:53:24.156  5210  8074 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.uruj.keyboard flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-30 22:53:24.157  8161  8178 I E2E     :   ok    it is that version
+12-30 22:53:24.163   553   620 E VerityUtils: Failed to measure fs-verity, errno 1: /data/app/~~YXm_H6PezYO9jx1fc7Wljg==/com.uruj.keyboard-HlZn_cEssopxDbSIvP4sOg==/base.apk
+12-30 22:53:24.169  1045  1045 D ImsResolver: maybeAddedImsService, packageName: com.uruj.keyboard
+12-30 22:53:24.215   553   601 I ActivityManager: Start proc 8234:com.uruj.keyboard/u0a148 for service {com.uruj.keyboard/com.uruj.keyboard.ime.KeyboardService}
+12-30 22:53:24.233  8234  8234 W m.uruj.keyboar: Unexpected CPU variant for X86 using defaults: x86_64
+12-30 22:53:24.291  8234  8234 V GraphicsEnvironment: ANGLE Developer option for 'com.uruj.keyboard' set to: 'default'
+12-30 22:53:24.393   553  1025 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2274) mMaxBounds=Rect(0, 0 - 1080, 2400) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.10 fontWeightAdjustment=0} unchanged for IME proc com.uruj.keyboard
+12-30 22:53:24.394   553  1025 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2274) mMaxBounds=Rect(0, 0 - 1080, 2400) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.10 fontWeightAdjustment=0} unchanged for IME proc com.uruj.keyboard
+12-30 22:53:24.904  8161  8178 I E2E     :   ok    com.uruj.keyboard is the keyboard
+12-30 22:53:24.905   553   896 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10145
+12-30 22:53:24.908   823   893 D StartingSurfaceDrawer: addSplashScreen com.urujlabs.thumbolt.pairtest theme=1030241 task=17 suggestType=3
+12-30 22:53:24.932  8161  8161 I E2E     : field made, again=false
+12-30 22:53:25.618   553   589 I ActivityTaskManager: Displayed com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity: +711ms
+12-30 22:53:25.619   553   891 D ContentCapturePerUserService: Notified activity assist data for activity: Token{32e7d86 ActivityRecord{43c2e74 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity t17}} without a session Id
+12-30 22:53:26.089   553  2032 W InputManager-JNI: Input channel object '1e4ec12 Splash Screen com.urujlabs.thumbolt.pairtest (client)' was disposed without first being removed with the input manager!
+12-30 22:53:26.436  8234  8244 I m.uruj.keyboar: Background young concurrent copying GC freed 122855(4285KB) AllocSpace objects, 20(6312KB) LOS objects, 69% free, 10MB/34MB, paused 6.412ms,16us total 207.122ms
+12-30 22:53:27.012   553   891 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.uruj.keyboard, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@1ce8957, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-30 22:54:02.636  8161  8178 I E2E     :         typed: Chaloge kal chaloge kal chaloge kal chaloge kal 
+12-30 22:54:02.653  8161  8178 I E2E     :   ok    it types
+12-30 22:54:03.362   553   891 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.uruj.keyboard/.ui.MainActivity (has extras)} from uid 2000
+12-30 22:54:03.376   823   893 D StartingSurfaceDrawer: addSplashScreen com.uruj.keyboard theme=7f050000 task=18 suggestType=3
+12-30 22:54:03.866   553   589 I ActivityTaskManager: Displayed com.uruj.keyboard/.ui.MainActivity: +495ms
+12-30 22:54:04.330   553   891 W InputManager-JNI: Input channel object 'c807acf Splash Screen com.uruj.keyboard (client)' was disposed without first being removed with the input manager!
+12-30 22:54:05.875  8161  8178 I E2E     :   ok    keys made tall
+12-30 22:54:06.874   553   891 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.uruj.keyboard/.ui.MainActivity (has extras)} from uid 2000
+12-30 22:54:10.028  8161  8178 I E2E     :   ok    another theme picked
+12-30 22:54:11.427   553  2005 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10145
+12-30 22:54:11.656   553  2482 D ContentCapturePerUserService: Notified activity assist data for activity: Token{32e7d86 ActivityRecord{43c2e74 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity t17}} without a session Id
+12-30 22:54:11.695   553  2482 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.uruj.keyboard, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@1ce8957, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-30 22:54:13.072   553   896 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10145
+12-30 22:54:13.110   553  2005 D ContentCapturePerUserService: Notified activity assist data for activity: Token{32e7d86 ActivityRecord{43c2e74 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity t17}} without a session Id
+12-30 22:54:13.114   553   896 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.uruj.keyboard, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@1ce8957, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-30 22:54:24.262  8161  8178 I E2E     :         left: half a thought
+12-30 22:54:28.604  8161  8178 I E2E     : - the new one beside it
+12-30 22:54:28.650   553   623 I PackageDexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/~~H1qOfrIaQFIDdMkeJKHUoQ==/com.urujlabs.thumbolt-RMcUVghvTFO0b91S8WskFA==/base.apk pkg=com.urujlabs.thumbolt isa=x86_64 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/~~H1qOfrIaQFIDdMkeJKHUoQ==/com.urujlabs.thumbolt-RMcUVghvTFO0b91S8WskFA==/oat classLoaderContext=PCL[]{}
+12-30 22:54:28.650   476   476 V installd: DexInv: --- BEGIN '/data/app/~~H1qOfrIaQFIDdMkeJKHUoQ==/com.urujlabs.thumbolt-RMcUVghvTFO0b91S8WskFA==/base.apk' ---
+12-30 22:54:28.650   476   476 V installd: Running /apex/com.android.art/bin/dex2oat64 in=base.apk out=/data/app/~~H1qOfrIaQFIDdMkeJKHUoQ==/com.urujlabs.thumbolt-RMcUVghvTFO0b91S8WskFA==/oat/x86_64/base.odex
+12-30 22:54:28.659  8685  8685 W dex2oat64: /apex/com.android.art/bin/dex2oat64 --zip-fd=8 --zip-location=base.apk --oat-fd=9 --oat-location=/data/app/~~H1qOfrIaQFIDdMkeJKHUoQ==/com.urujlabs.thumbolt-RMcUVghvTFO0b91S8WskFA==/oat/x86_64/base.odex --input-vdex-fd=-1 --output-vdex-fd=10 --swap-fd=11 --classpath-dir=/data/app/~~H1qOfrIaQFIDdMkeJKHUoQ==/com.urujlabs.thumbolt-RMcUVghvTFO0b91S8WskFA== --class-loader-context=PCL[]{} --compact-dex-level=none --instruction-set=x86_64 --instruction-set-features=default --instruction-set-variant=x86_64 --compiler-filter=speed-profile --compilation-reason=install --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info --runtime-arg -Xtarget-sdk-version:35 --runtime-arg -Xhidden-api-policy:enabled --runtime-arg -Xms64m --runtime-arg -Xmx512m
+12-30 22:54:28.659  8685  8685 I dex2oat64: /apex/com.android.art/bin/dex2oat64 --input-vdex-fd=-1 --output-vdex-fd=10 --classpath-dir=/data/app/~~H1qOfrIaQFIDdMkeJKHUoQ==/com.urujlabs.thumbolt-RMcUVghvTFO0b91S8WskFA== --class-loader-context=PCL[]{} --compact-dex-level=none --compiler-filter=speed-profile --compilation-reason=install --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info
+12-30 22:54:28.745   476   476 V installd: DexInv: --- END '/data/app/~~H1qOfrIaQFIDdMkeJKHUoQ==/com.urujlabs.thumbolt-RMcUVghvTFO0b91S8WskFA==/base.apk' (success) ---
+12-30 22:54:28.747   553   623 V BackupManagerService: [UserID:0] restoreAtInstall pkg=com.urujlabs.thumbolt token=5 restoreSet=0
+12-30 22:54:28.752  1631  1631 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.urujlabs.thumbolt. Reason: package android.intent.action.PACKAGE_ADDED
+12-30 22:54:28.752  1633  1633 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) }
+12-30 22:54:28.757   553  2497 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+12-30 22:54:28.757   553   600 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-30 22:54:28.757   553   600 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-30 22:54:28.757   553   600 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-30 22:54:28.757   553   600 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-30 22:54:28.762   818   818 D MediaPlayerList: Name of package changed: com.urujlabs.thumbolt
+12-30 22:54:28.774  1045  1045 D ImsResolver: maybeAddedImsService, packageName: com.urujlabs.thumbolt
+12-30 22:54:28.799   553   620 E VerityUtils: Failed to measure fs-verity, errno 1: /data/app/~~H1qOfrIaQFIDdMkeJKHUoQ==/com.urujlabs.thumbolt-RMcUVghvTFO0b91S8WskFA==/base.apk
+12-30 22:54:28.868  5210  8672 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-30 22:54:28.868  5210  8671 I FontLog : Package com.urujlabs.thumbolt has no metadata [CONTEXT service_id=132 ]
+12-30 22:54:28.869  5210  8671 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-30 22:54:29.018  8161  8178 I E2E     :         Success, 0.202
+12-30 22:54:29.025   553  2040 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 2000
+12-30 22:54:29.028   823   893 D StartingSurfaceDrawer: addSplashScreen com.urujlabs.thumbolt theme=7f050000 task=19 suggestType=3
+12-30 22:54:29.047   553   601 I ActivityManager: Start proc 8730:com.urujlabs.thumbolt/u0a149 for pre-top-activity {com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}
+12-30 22:54:29.231  8730  8730 V GraphicsEnvironment: ANGLE Developer option for 'com.urujlabs.thumbolt' set to: 'default'
+12-30 22:54:29.843   553   589 I ActivityTaskManager: Displayed com.urujlabs.thumbolt/.ui.MainActivity: +816ms
+12-30 22:54:30.302   553  1184 W InputManager-JNI: Input channel object 'caaf8e8 Splash Screen com.urujlabs.thumbolt (client)' was disposed without first being removed with the input manager!
+12-30 22:54:31.375  8161  8178 I E2E     :   ok    it starts with the two steps
+12-30 22:54:31.377  8161  8178 I E2E     :   ok    it says Thumbolt
+12-30 22:54:31.779  8161  8178 I E2E     :   ok    and offers to bring everything over
+12-30 22:54:31.781  8161  8178 I E2E     :   ok    it names the old one
+12-30 22:54:32.283  8730  8764 E ActivityThread: Failed to find provider info for com.uruj.keyboard.move
+12-30 22:54:32.684  8161  8178 I E2E     :   ok    0.99 can't hand anything over, and that is said
+12-30 22:54:32.686  8161  8178 I E2E     :   ok    with a way to get the last one
+12-30 22:54:33.110   553   600 I ActivityManager: Force stopping com.uruj.keyboard appid=10148 user=-1: installPackageLI
+12-30 22:54:33.110   553   623 I PackageManager: Update package com.uruj.keyboard code path from /data/app/~~YXm_H6PezYO9jx1fc7Wljg==/com.uruj.keyboard-HlZn_cEssopxDbSIvP4sOg== to /data/app/~~4piC-1rlUc678uFWUCFVPg==/com.uruj.keyboard-gn4mhKNzP8jbo324Gd9r8A==; Retain data and using new
+12-30 22:54:33.111   553   600 I ActivityManager: Killing 8234:com.uruj.keyboard/u0a148 (adj 200): stop com.uruj.keyboard due to installPackageLI
+12-30 22:54:33.111   553   600 W ActivityTaskManager: Force removing ActivityRecord{21ccd30 u0 com.uruj.keyboard/.ui.MainActivity t18 f}}: app died, no saved state
+12-30 22:54:33.111   553   600 W InputManager-JNI: Input channel object '8390af4 com.uruj.keyboard/com.uruj.keyboard.ui.MainActivity (client)' was disposed without first being removed with the input manager!
+12-30 22:54:33.142   553   599 W UsageStatsService: Unexpected activity event reported! (com.uruj.keyboard/com.uruj.keyboard.ui.MainActivity event : 23 instanceId : 92406701)
+12-30 22:54:33.145   553   623 I PackageDexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/~~4piC-1rlUc678uFWUCFVPg==/com.uruj.keyboard-gn4mhKNzP8jbo324Gd9r8A==/base.apk pkg=com.uruj.keyboard isa=x86_64 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/~~4piC-1rlUc678uFWUCFVPg==/com.uruj.keyboard-gn4mhKNzP8jbo324Gd9r8A==/oat classLoaderContext=PCL[]{}
+12-30 22:54:33.145   476   476 V installd: DexInv: --- BEGIN '/data/app/~~4piC-1rlUc678uFWUCFVPg==/com.uruj.keyboard-gn4mhKNzP8jbo324Gd9r8A==/base.apk' ---
+12-30 22:54:33.145   476   476 V installd: Running /apex/com.android.art/bin/dex2oat64 in=base.apk out=/data/app/~~4piC-1rlUc678uFWUCFVPg==/com.uruj.keyboard-gn4mhKNzP8jbo324Gd9r8A==/oat/x86_64/base.odex
+12-30 22:54:33.146   553  2032 V ActivityManager: Got obituary of 8234:com.uruj.keyboard
+12-30 22:54:33.162  8772  8772 W dex2oat64: /apex/com.android.art/bin/dex2oat64 --zip-fd=8 --zip-location=base.apk --oat-fd=9 --oat-location=/data/app/~~4piC-1rlUc678uFWUCFVPg==/com.uruj.keyboard-gn4mhKNzP8jbo324Gd9r8A==/oat/x86_64/base.odex --input-vdex-fd=-1 --output-vdex-fd=10 --swap-fd=11 --classpath-dir=/data/app/~~4piC-1rlUc678uFWUCFVPg==/com.uruj.keyboard-gn4mhKNzP8jbo324Gd9r8A== --class-loader-context=PCL[]{} --compact-dex-level=none --instruction-set=x86_64 --instruction-set-features=default --instruction-set-variant=x86_64 --compiler-filter=speed-profile --compilation-reason=install --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info --runtime-arg -Xtarget-sdk-version:35 --runtime-arg -Xhidden-api-policy:enabled --runtime-arg -Xms64m --runtime-arg -Xmx512m
+12-30 22:54:33.162  8772  8772 I dex2oat64: /apex/com.android.art/bin/dex2oat64 --input-vdex-fd=-1 --output-vdex-fd=10 --classpath-dir=/data/app/~~4piC-1rlUc678uFWUCFVPg==/com.uruj.keyboard-gn4mhKNzP8jbo324Gd9r8A== --class-loader-context=PCL[]{} --compact-dex-level=none --compiler-filter=speed-profile --compilation-reason=install --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info
+12-30 22:54:33.264   476   476 V installd: DexInv: --- END '/data/app/~~4piC-1rlUc678uFWUCFVPg==/com.uruj.keyboard-gn4mhKNzP8jbo324Gd9r8A==/base.apk' (success) ---
+12-30 22:54:33.267   553   623 I ActivityManager: Force stopping com.uruj.keyboard appid=10148 user=0: pkg removed
+12-30 22:54:33.270   553   600 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-30 22:54:33.270   553   600 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-30 22:54:33.270   553   600 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-30 22:54:33.271  1631  1631 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.uruj.keyboard. Reason: package android.intent.action.PACKAGE_REMOVED
+12-30 22:54:33.273  1633  1633 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) }
+12-30 22:54:33.280  8161  8178 I E2E     :         Success, 0.134
+12-30 22:54:33.299   553   553 I Telecom : CarModeTracker: Package com.uruj.keyboard is not tracked.: SSH.oR@ANs
+12-30 22:54:33.301  1631  1631 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.uruj.keyboard. Reason: package android.intent.action.PACKAGE_ADDED
+12-30 22:54:33.303  1633  1633 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) }
+12-30 22:54:33.303   818   818 D MediaPlayerList: Name of package changed: com.uruj.keyboard
+12-30 22:54:33.303   553   600 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+12-30 22:54:33.304   553   600 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-30 22:54:33.304   553   600 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-30 22:54:33.304   553   600 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-30 22:54:33.304   553   600 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-30 22:54:33.316  5216  8675 W SQLiteLog: (28) double-quoted string literal: "com.uruj.keyboard"
+12-30 22:54:33.320   553   600 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-30 22:54:33.320   553   600 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-30 22:54:33.320   553   600 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-30 22:54:33.321  1633  1633 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) }
+12-30 22:54:33.336   553   620 E VerityUtils: Failed to measure fs-verity, errno 1: /data/app/~~4piC-1rlUc678uFWUCFVPg==/com.uruj.keyboard-gn4mhKNzP8jbo324Gd9r8A==/base.apk
+12-30 22:54:33.342  5210  8716 I FontLog : Package com.uruj.keyboard has no metadata [CONTEXT service_id=132 ]
+12-30 22:54:33.350   553   589 D CompanionDeviceManagerService: onPackageModified(packageName = com.uruj.keyboard)
+12-30 22:54:33.351  1045  1045 D ImsResolver: maybeAddedImsService, packageName: com.uruj.keyboard
+12-30 22:54:33.397   553   620 E VerityUtils: Failed to measure fs-verity, errno 1: /data/app/~~4piC-1rlUc678uFWUCFVPg==/com.uruj.keyboard-gn4mhKNzP8jbo324Gd9r8A==/base.apk
+12-30 22:54:35.788   553  2032 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.uruj.keyboard/.ui.MainActivity (has extras)} from uid 2000
+12-30 22:54:35.790   823   893 D StartingSurfaceDrawer: addSplashScreen com.uruj.keyboard theme=7f050000 task=20 suggestType=3
+12-30 22:54:35.797   553   601 I ActivityManager: Start proc 8804:com.uruj.keyboard/u0a148 for pre-top-activity {com.uruj.keyboard/com.uruj.keyboard.ui.MainActivity}
+12-30 22:54:35.805  8804  8804 W m.uruj.keyboar: Unexpected CPU variant for X86 using defaults: x86_64
+12-30 22:54:35.843  8804  8804 V GraphicsEnvironment: ANGLE Developer option for 'com.uruj.keyboard' set to: 'default'
+12-30 22:54:36.774   553   589 I ActivityTaskManager: Displayed com.uruj.keyboard/.ui.MainActivity: +985ms
+12-30 22:54:37.140   553  2006 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2274) mMaxBounds=Rect(0, 0 - 1080, 2400) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.10 fontWeightAdjustment=0} unchanged for IME proc com.uruj.keyboard
+12-30 22:54:37.140   553  2006 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2274) mMaxBounds=Rect(0, 0 - 1080, 2400) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.10 fontWeightAdjustment=0} unchanged for IME proc com.uruj.keyboard
+12-30 22:54:37.140   553  2006 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2274) mMaxBounds=Rect(0, 0 - 1080, 2400) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.10 fontWeightAdjustment=0} unchanged for IME proc com.uruj.keyboard
+12-30 22:54:37.225   553  2032 W InputManager-JNI: Input channel object '5762cc3 Splash Screen com.uruj.keyboard (client)' was disposed without first being removed with the input manager!
+12-30 22:54:39.781   553  2502 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 pkg=com.urujlabs.thumbolt cmp=com.urujlabs.thumbolt/.ui.MainActivity} from uid 10145
+12-30 22:54:41.784  8161  8178 I E2E     :   ok    it knows what is there
+12-30 22:54:42.676  8161  8178 I E2E     :   ok    drafts ticked
+12-30 22:54:43.562  8161  8178 I E2E     :   ok    copies ticked
+12-30 22:54:44.847  8161  8178 I E2E     :   ok    go
+12-30 22:54:44.855  8161  8178 I E2E     :   ok    everything is here
+12-30 22:54:45.243  8161  8178 I E2E     : - it takes over
+12-30 22:54:45.742  8161  8178 I E2E     :   ok    on to the two steps
+12-30 22:54:47.362   553  2502 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2274) mMaxBounds=Rect(0, 0 - 1080, 2400) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.10 fontWeightAdjustment=0} unchanged for IME proc com.urujlabs.thumbolt
+12-30 22:54:47.362   553  2502 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2274) mMaxBounds=Rect(0, 0 - 1080, 2400) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.10 fontWeightAdjustment=0} unchanged for IME proc com.urujlabs.thumbolt
+12-30 22:54:47.362   553  2502 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2274) mMaxBounds=Rect(0, 0 - 1080, 2400) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.10 fontWeightAdjustment=0} unchanged for IME proc com.urujlabs.thumbolt
+12-30 22:54:48.061  8161  8178 I E2E     :   ok    com.urujlabs.thumbolt is the keyboard
+12-30 22:54:48.061   553  2032 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10145
+12-30 22:54:48.206   553  2032 D ContentCapturePerUserService: Notified activity assist data for activity: Token{32e7d86 ActivityRecord{43c2e74 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity t17}} without a session Id
+12-30 22:54:48.339   553  2006 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@7866ddd, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-30 22:54:52.506  8161  8178 I E2E     :   ok    as tall as before: 948 and 948
+12-30 22:54:52.524  8161  8178 I E2E     :   ok    and it looks the same: 97 of 100 points
+12-30 22:54:52.524   553   898 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10145
+12-30 22:54:52.536   553  2502 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@7866ddd, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-30 22:54:52.537   553  2502 D ContentCapturePerUserService: Notified activity assist data for activity: Token{32e7d86 ActivityRecord{43c2e74 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity t17}} without a session Id
+12-30 22:55:02.332  8161  8178 I E2E     :   ok    it types: Hello there 
+12-30 22:55:04.309  8161  8178 I E2E     :   ok    the menu opens
+12-30 22:55:04.318  8161  8178 I E2E     :   ok    the draft came along
+12-30 22:55:04.713   553  2502 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10145
+12-30 22:55:04.724   553   898 D ContentCapturePerUserService: Notified activity assist data for activity: Token{32e7d86 ActivityRecord{43c2e74 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity t17}} without a session Id
+12-30 22:55:04.740   553   898 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@7866ddd, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-30 22:55:10.643  8161  8178 I E2E     :         no Copies to tap
+12-30 22:55:14.703  8161  8178 I E2E     :   FAIL  and the copy
+12-30 22:55:15.102   553  2006 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 2000
+12-30 22:55:16.936  8161  8178 I E2E     :   ok    and what it learned
+12-30 22:55:17.323  8161  8178 I E2E     : - the name and the icon, wherever Android shows them
+12-30 22:55:20.244  8161  8178 I E2E     :   ok    in the list of keyboards
+12-30 22:55:20.244   553  1184 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10145
+12-30 22:55:20.469   553  1184 D ContentCapturePerUserService: Notified activity assist data for activity: Token{32e7d86 ActivityRecord{43c2e74 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity t17}} without a session Id
+12-30 22:55:20.478   553   644 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@7866ddd, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-30 22:55:22.737  8161  8178 I E2E     :   ok    in the keyboard picker
+12-30 22:55:23.947   553  2016 I ActivityTaskManager: START u0 {act=android.settings.APPLICATION_DETAILS_SETTINGS dat=package:com.urujlabs.thumbolt flg=0x10000000 cmp=com.android.settings/.applications.InstalledAppDetails} from uid 2000
+12-30 22:55:24.353   830   865 I Role    : com.urujlabs.thumbolt not qualified for android.app.role.HOME due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.intent.action.MAIN', mCategories='[android.intent.category.HOME]', mDataScheme='null', mDataType='null'}, mPermission='null'}
+12-30 22:55:24.353   830   865 I Role    : com.urujlabs.thumbolt not qualified for android.app.role.DIALER due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.intent.action.DIAL', mCategories='[]', mDataScheme='null', mDataType='null'}, mPermission='null'}
+12-30 22:55:24.353   830   865 I Role    : com.urujlabs.thumbolt not qualified for android.app.role.SMS due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.provider.Telephony.SMS_DELIVER', mCategories='[]', mDataScheme='null', mDataType='null'}, mPermission='android.permission.BROADCAST_SMS'}
+12-30 22:55:26.845  8161  8178 I E2E     :   ok    on Android's page about it
+12-30 22:55:26.846   553  2502 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 pkg=com.urujlabs.thumbolt cmp=com.urujlabs.thumbolt/.ui.MainActivity} from uid 10145
+12-30 22:55:34.653  8161  8178 I E2E     :   ok    among all apps
+12-30 22:55:36.576   553   586 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 2000
+12-30 22:55:38.771  8161  8178 I E2E     :   ok    in About
+12-30 22:55:38.778   553  2031 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 2000
+12-30 22:55:45.575  8161  8178 I E2E     :   ok    no old name on the page guide
+12-30 22:55:45.593   553   644 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 2000
+12-30 22:55:51.702  8161  8178 I E2E     :   ok    no old name on the page privacy
+12-30 22:55:51.715   553  2344 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 2000
+12-30 22:55:51.743  8730  8730 D InputMethodManager: showSoftInput() view=com.urujlabs.thumbolt.ui.RaceBox{78e22cc VFED..C.. .F....ID 0,0-996,311 aid=1073741830} flags=0 reason=SHOW_SOFT_INPUT
+12-30 22:55:51.743  8730  8730 D InputMethodManager: showSoftInput() view=com.urujlabs.thumbolt.ui.RaceBox{78e22cc VFED..C.. .F....ID 0,0-996,311 aid=1073741830} flags=0 reason=SHOW_SOFT_INPUT
+12-30 22:55:51.747   553  2023 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@7866ddd, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-30 22:55:51.878   553  2344 D ContentCapturePerUserService: Notified activity assist data for activity: Token{12ed7f3 ActivityRecord{8a3c5ef u0 com.urujlabs.thumbolt/.ui.MainActivity t19}} without a session Id
+12-30 22:55:57.351  8161  8178 I E2E     :   ok    no old name on the page speed
+12-30 22:55:57.358   553   644 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 2000
+12-30 22:56:03.527  8161  8178 I E2E     :   ok    no old name on the page typing
+12-30 22:56:03.534   553   644 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 2000
+12-30 22:56:09.533  8161  8178 I E2E     :   ok    no old name on the page memory
+12-30 22:56:09.546   553  2025 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 2000
+12-30 22:56:15.433  8161  8178 I E2E     :   FAIL  no old name on the page voice
+12-30 22:56:15.442   553  2025 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 2000
+12-30 22:56:21.134  8161  8178 I E2E     :   ok    no old name on the page board
+12-30 22:56:21.134  8161  8178 I E2E     : - the old one goes
+12-30 22:56:21.141   553  2032 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 2000
+12-30 22:56:22.653  8161  8178 I E2E     :   ok    it says the old one can go
+12-30 22:56:23.125   553  2032 I ActivityTaskManager: START u0 {act=android.settings.APPLICATION_DETAILS_SETTINGS dat=package:com.uruj.keyboard cmp=com.android.settings/.applications.InstalledAppDetails} from uid 10149
+12-30 22:56:23.623   830   964 I Role    : com.uruj.keyboard not qualified for android.app.role.HOME due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.intent.action.MAIN', mCategories='[android.intent.category.HOME]', mDataScheme='null', mDataType='null'}, mPermission='null'}
+12-30 22:56:23.629   830  9018 I Role    : com.uruj.keyboard not qualified for android.app.role.DIALER due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.intent.action.DIAL', mCategories='[]', mDataScheme='null', mDataType='null'}, mPermission='null'}
+12-30 22:56:23.699   830  2417 I Role    : com.uruj.keyboard not qualified for android.app.role.SMS due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.provider.Telephony.SMS_DELIVER', mCategories='[]', mDataScheme='null', mDataType='null'}, mPermission='android.permission.BROADCAST_SMS'}
+12-30 22:56:24.114  8161  8178 I E2E     :   ok    Android's page for it
+12-30 22:56:25.789   553   898 E UserRestrictionsUtils: Unknown restriction queried by uid 1000 (com.android.location.fused et al): com.uruj.keyboard
+12-30 22:56:25.790   553  2006 I ActivityTaskManager: START u0 {act=android.intent.action.UNINSTALL_PACKAGE dat=package:com.uruj.keyboard cmp=com.google.android.packageinstaller/com.android.packageinstaller.UninstallerActivity (has extras)} from uid 1000
+12-30 22:56:28.094   553   600 I ActivityManager: Force stopping com.uruj.keyboard appid=10148 user=0: deletePackageX
+12-30 22:56:28.094   553   600 I ActivityManager: Killing 8804:com.uruj.keyboard/u0a148 (adj 900): stop com.uruj.keyboard due to deletePackageX
+12-30 22:56:28.105   553   600 W ActivityTaskManager: Force removing ActivityRecord{79123d4 u0 com.uruj.keyboard/.ui.MainActivity t20 f}}: app died, no saved state
+12-30 22:56:28.116   553   974 V ActivityManager: Got obituary of 8804:com.uruj.keyboard
+12-30 22:56:28.312   553   599 W UsageStatsService: Unexpected activity event reported! (com.uruj.keyboard/com.uruj.keyboard.ui.MainActivity event : 23 instanceId : 226712550)
+12-30 22:56:28.334   553   587 I WindowManager: WIN DEATH: Window{7b1efd2 u0 com.uruj.keyboard/com.uruj.keyboard.ui.MainActivity}
+12-30 22:56:28.335   553   587 W InputManager-JNI: Input channel object '7b1efd2 com.uruj.keyboard/com.uruj.keyboard.ui.MainActivity (client)' was disposed without first being removed with the input manager!
+12-30 22:56:28.470   553   623 I ActivityManager: Force stopping com.uruj.keyboard appid=10148 user=0: pkg removed
+12-30 22:56:28.470   553   623 I WindowManager:   Force removing ActivityRecord{79123d4 u0 com.uruj.keyboard/.ui.MainActivity t20 f} isExiting}
+12-30 22:56:28.470   553   623 W WindowManager: removeAppToken: Attempted to remove non-existing token: Token{d835be6 ActivityRecord{79123d4 u0 com.uruj.keyboard/.ui.MainActivity t20 f} isExiting}}
+12-30 22:56:28.554   553   600 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-30 22:56:28.554   553   600 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-30 22:56:28.554   553   600 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-30 22:56:28.555   553   657 I RollbackManager: broadcast=ACTION_PACKAGE_FULLY_REMOVED pkg=com.uruj.keyboard
+12-30 22:56:28.555   553   589 D CompanionDeviceManagerService: onPackageRemoved(packageName = com.uruj.keyboard, uid = 10148)
+12-30 22:56:28.555  1633  1633 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) }
+12-30 22:56:28.557  8161  8178 I E2E     :   ok    it is gone
+12-30 22:56:28.557   553   678 V StorageManagerService: Package com.uruj.keyboard does not have legacy storage
+12-30 22:56:28.568  1631  1631 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.uruj.keyboard. Reason: package android.intent.action.PACKAGE_REMOVED
+12-30 22:56:28.598   830   885 W LightPackageInfoLiveData: Package "com.uruj.keyboard" not found
+12-30 22:56:28.703   553   553 W WifiService: Couldn't get PackageInfo for package:com.uruj.keyboard
+12-30 22:56:28.703   553   553 D WifiService: Remove settings for package:com.uruj.keyboard
+12-30 22:56:28.703   553   553 I GameManagerService: Disabling downscale for com.uruj.keyboard
+12-30 22:56:28.704   553   761 D WifiConfigManager: Remove all networks for app ApplicationInfo{12afbce com.uruj.keyboard}
+12-30 22:56:28.711   553   553 I Telecom : CarModeTracker: Package com.uruj.keyboard is not tracked.: SSH.oR@AOE
+12-30 22:56:28.711   553   553 W WifiService: Couldn't get PackageInfo for package:com.uruj.keyboard
+12-30 22:56:28.711   553   553 D WifiService: Remove settings for package:com.uruj.keyboard
+12-30 22:56:28.713   553   553 I ConditionProviders: Disallowing condition provider com.uruj.keyboard (userSet: true)
+12-30 22:56:28.718   553   761 I PasspointManager: No app ops listener found for com.uruj.keyboard
+12-30 22:56:28.718   553   761 D WifiConfigManager: Remove all networks for app ApplicationInfo{5d8dc94 com.uruj.keyboard}
+12-30 22:56:28.725   553   761 I PasspointManager: No app ops listener found for com.uruj.keyboard
+12-30 22:56:28.732   553   599 I InputMethodManagerService: Input method uninstalled, disabling: ComponentInfo{com.uruj.keyboard/com.uruj.keyboard.ime.KeyboardService}
+12-30 22:56:28.735  1104  1104 D Launcher.Model: package removed received com.uruj.keyboard
+12-30 22:56:28.735  1104  1151 D PackageUpdatedTask: Removing app iconcom.uruj.keyboard
+12-30 22:56:28.949  5216  9421 W SQLiteLog: (28) double-quoted string literal: "com.uruj.keyboard"
+12-30 22:56:28.949  5216  5377 I Icing   : doRemovePackageData com.uruj.keyboard
+12-30 22:56:29.573  1631  3296 I MediaProvider: Begin Intent { act=android.intent.action.PACKAGE_FULLY_REMOVED dat=package:com.uruj.keyboard flg=0x5000010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService (has extras) }
+12-30 22:56:29.573  1631  3296 D MediaProvider: Deleted 0 Android/media items belonging to com.uruj.keyboard on /data/user/0/com.google.android.providers.media.module/databases/external.db
+12-30 22:56:29.573  1631  3296 I MediaProvider: End Intent { act=android.intent.action.PACKAGE_FULLY_REMOVED dat=package:com.uruj.keyboard flg=0x5000010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService (has extras) }
+12-30 22:56:30.172   553  1859 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 2000
+12-30 22:56:31.939  8161  8178 I E2E     :   ok    and nothing speaks of it any more
+12-30 22:56:32.341  8161  8178 I E2E     :   ok    Thumbolt is still the keyboard
+12-30 22:56:32.341   553  2497 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10145
+12-30 22:56:32.459   553  2497 D ContentCapturePerUserService: Notified activity assist data for activity: Token{32e7d86 ActivityRecord{43c2e74 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity t17}} without a session Id
+12-30 22:56:32.576   553  1859 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@7866ddd, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-30 22:56:40.584  8161  8178 I E2E     :   ok    and types: All good 
+12-30 22:56:41.164  8161  8178 I E2E     : 2 PROBLEMS
+12-30 22:56:41.177   553   754 I ActivityManager: Force stopping com.urujlabs.thumbolt.pairtest appid=10145 user=0: finished inst
+12-30 22:56:41.177   553   754 I ActivityManager: Killing 8161:com.urujlabs.thumbolt.pairtest/u0a145 (adj 0): stop com.urujlabs.thumbolt.pairtest due to finished inst
+12-30 22:56:41.184  8146  8146 I AndroidRuntime: VM exiting with result code 0.
+12-30 22:56:41.191   553   754 W ActivityTaskManager: Force removing ActivityRecord{43c2e74 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity t17 f}}: app died, no saved state
+12-30 22:56:41.223   553   754 W InputManager-JNI: Input channel object '8af7141 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (client)' was disposed without first being removed with the input manager!
+12-30 22:56:41.270   553   974 V ActivityManager: Got obituary of 8161:com.urujlabs.thumbolt.pairtest
+12-30 22:56:41.649   553   623 W PackageManager: Not removing non-existent package com.uruj.keyboard
+12-30 22:56:41.678   553   600 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10149 user=-1: deletePackageX
+12-30 22:56:41.678   553   600 I ActivityManager: Killing 8730:com.urujlabs.thumbolt/u0a149 (adj 0): stop com.urujlabs.thumbolt due to deletePackageX
+12-30 22:56:41.679   553   600 W ActivityTaskManager: Force removing ActivityRecord{8a3c5ef u0 com.urujlabs.thumbolt/.ui.MainActivity t19 f}}: app died, no saved state
+12-30 22:56:41.808   553   593 W InputManager-JNI: Input channel object '57393f4 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity (client)' was disposed without first being removed with the input manager!
+12-30 22:56:41.828   553  1957 V ActivityManager: Got obituary of 8730:com.urujlabs.thumbolt
+12-30 22:56:41.919   553   623 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10149 user=0: pkg removed
+12-30 22:56:41.935  1631  1631 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.urujlabs.thumbolt. Reason: package android.intent.action.PACKAGE_REMOVED
+12-30 22:56:41.935   553   589 D CompanionDeviceManagerService: onPackageRemoved(packageName = com.urujlabs.thumbolt, uid = 10149)
+12-30 22:56:41.936   553   678 V StorageManagerService: Package com.urujlabs.thumbolt does not have legacy storage
+12-30 22:56:41.937   553   600 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-30 22:56:41.937   553   600 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-30 22:56:41.937   553   600 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-30 22:56:41.937  1633  1633 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) }
+12-30 22:56:41.954   553   553 W WifiService: Couldn't get PackageInfo for package:com.urujlabs.thumbolt
+12-30 22:56:41.954   553   553 D WifiService: Remove settings for package:com.urujlabs.thumbolt
+12-30 22:56:41.954   553   553 I GameManagerService: Disabling downscale for com.urujlabs.thumbolt
+12-30 22:56:41.964   553   657 I RollbackManager: broadcast=ACTION_PACKAGE_FULLY_REMOVED pkg=com.urujlabs.thumbolt
+12-30 22:56:41.977   553   553 I Telecom : CarModeTracker: Package com.urujlabs.thumbolt is not tracked.: SSH.oR@AOQ
+12-30 22:56:41.979   553   553 I ConditionProviders: Disallowing condition provider com.urujlabs.thumbolt (userSet: true)
+12-30 22:56:41.982   553   761 D WifiConfigManager: Remove all networks for app ApplicationInfo{8e70613 com.urujlabs.thumbolt}
+12-30 22:56:41.986   553   761 I PasspointManager: No app ops listener found for com.urujlabs.thumbolt
+12-30 22:56:42.067   553   599 I InputMethodManagerService: Input method uninstalled, disabling: ComponentInfo{com.urujlabs.thumbolt/com.urujlabs.thumbolt.ime.KeyboardService}
+12-30 22:56:42.085   553   599 I InputMethodManagerService: Current input method removed: com.urujlabs.thumbolt/.ime.KeyboardService
+12-30 22:56:42.098   553   553 W WifiService: Couldn't get PackageInfo for package:com.urujlabs.thumbolt
+12-30 22:56:42.098   553   553 D WifiService: Remove settings for package:com.urujlabs.thumbolt
+12-30 22:56:42.101   553   761 D WifiConfigManager: Remove all networks for app ApplicationInfo{65ea96a com.urujlabs.thumbolt}
+12-30 22:56:42.129   553   761 I PasspointManager: No app ops listener found for com.urujlabs.thumbolt
+12-30 22:56:42.181  1104  1104 D Launcher.Model: package removed received com.urujlabs.thumbolt
+12-30 22:56:42.181  1104  1151 D PackageUpdatedTask: Removing app iconcom.urujlabs.thumbolt
+12-30 22:56:42.247  5216  8713 I Icing   : doRemovePackageData com.urujlabs.thumbolt
+12-30 22:56:42.297  5216  9598 W SQLiteLog: (28) double-quoted string literal: "com.urujlabs.thumbolt"
+12-30 22:56:42.440  1631  3296 I MediaProvider: Begin Intent { act=android.intent.action.PACKAGE_FULLY_REMOVED dat=package:com.urujlabs.thumbolt flg=0x5000010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService (has extras) }
+12-30 22:56:42.440  1631  3296 D MediaProvider: Deleted 0 Android/media items belonging to com.urujlabs.thumbolt on /data/user/0/com.google.android.providers.media.module/databases/external.db
+12-30 22:56:42.440  1631  3296 I MediaProvider: End Intent { act=android.intent.action.PACKAGE_FULLY_REMOVED dat=package:com.urujlabs.thumbolt flg=0x5000010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService (has extras) }
