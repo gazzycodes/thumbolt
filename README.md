@@ -17,8 +17,6 @@ An Android keyboard that learns where your thumbs land, fixes only what was clea
 
 [Thumbolt.apk](https://github.com/gazzycodes/thumbolt/raw/apk/Thumbolt.apk), for Android 8 and newer. Open it on the phone, install, then follow the two steps the app shows.
 
-**Coming from My Keyboard**, as Thumbolt was called before: Thumbolt is a new app for Android, so install it beside the old one and open it. It offers to bring your settings, themes and learned words over, and your drafts, copies and history if you tick them. After that the old one can go.
-
 With [LinkWand](https://github.com/gazzycodes/linkwand) on the phone and on a Windows PC, new copies can go to the PC by themselves. The keyboard hands them to that app on the phone and still has no internet permission. Private copies stay, and one switch in the menu turns it off.
 
 ## How it is put together

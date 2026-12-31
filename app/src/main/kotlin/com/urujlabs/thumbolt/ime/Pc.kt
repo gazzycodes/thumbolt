@@ -16,7 +16,7 @@ import java.util.concurrent.TimeUnit
 
 /**
  * Hands new copies to LinkWand, the phone and PC app by the same maker, when it is on this phone. It takes them to the PC.
- * Sidekick, as it was called before, lets in only this keyboard's earlier name, so it isn't asked at all. The keyboard itself still has no way to any network. Everything here happens off to
+ * Sidekick, as it was called before, does not know this keyboard, so it isn't asked at all. The keyboard itself still has no way to any network. Everything here happens off to
  * the side, because the other app may be slow, gone or switched off, and typing must never feel that.
  */
 object Pc {

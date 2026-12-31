@@ -6,7 +6,7 @@ adb wait-for-device; adb shell settings put global window_animation_scale 1; adb
 # A slow machine makes the phone's own apps time out while it starts; their boxes would cover the test.
 adb shell settings put global hide_error_dialogs 1; adb shell settings put secure anr_show_background 0; sleep 25; adb shell am broadcast -a android.intent.action.CLOSE_SYSTEM_DIALOGS >/dev/null 2>&1; adb shell input keyevent 3; sleep 5
 adb install -r -g app/build/outputs/apk/release/app-release.apk && adb install -r -g app/build/outputs/apk/androidTest/release/app-release-androidTest.apk || exit 1
-for f in wand kick moved; do adb push app/build/outputs/apk/stand/$f.apk /data/local/tmp/$f.apk; done
+for f in wand kick; do adb push app/build/outputs/apk/stand/$f.apk /data/local/tmp/$f.apk; done
 # A page with a box for the browser, served from here. The browser would greet a new user first.
 mkdir -p /tmp/page; echo "<html><body style='font-size:40px'><textarea id=t rows=5 style='width:95%;font-size:40px'></textarea></body></html>" > /tmp/page/index.html; python3 -m http.server -d /tmp/page 8123 </dev/null >/dev/null 2>&1 & page=$!; trap 'kill $page' EXIT; adb reverse tcp:8123 tcp:8123
 adb shell 'echo "chrome --disable-fre --no-default-browser-check --no-first-run" > /data/local/tmp/chrome-command-line'; adb shell am set-debug-app --persistent com.android.chrome

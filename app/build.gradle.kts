@@ -5,7 +5,7 @@ android {
     compileSdk = 35
     defaultConfig {
         // Tests also build it under another name, to see everything move from one to the other.
-        applicationId = (project.findProperty("appId") as String?) ?: "com.urujlabs.thumbolt"
+        applicationId = "com.urujlabs.thumbolt"
         minSdk = 26
         targetSdk = 35
         versionCode = (project.findProperty("buildNumber") as String?)?.toInt() ?: 1

@@ -94,10 +94,6 @@ class History(private val dir: File, private val lock: Lock, private val clock: 
     /** Of what was read, keeps only these. They are written anew, a file for each day, so what was taken out is gone from the disk too. */
     fun keep(l: List<Entry>) { worker.execute { val old = seen; val last = old.lastOrNull()?.name?.removeSuffix(".h") ?: return@execute; val made = ArrayList<File>(); key = null; out = null
         try { for ((d, day) in l.sortedBy { it.at }.groupBy { it.at / Memory.DAY }) { key = null; out = null; for (e in day) append(e, "$last+%06d.h".format(d)); out!!.setLastModified(day.last().at); made += out!! }; for (f in old) f.delete(); seen = made } catch (_: Exception) { for (f in made) f.delete(); out?.delete() }; key = null; out = null } }
-    /** Texts from this keyboard under its earlier name. Each day gets a file of its own, as old as that day, so they also go when they would have gone. */
-    fun take(l: List<Entry>) { worker.execute { key = null; out = null; var n = 0
-        for ((_, day) in l.sortedBy { it.at }.groupBy { it.at / Memory.DAY }) { val f = "%013d-moved%d.h".format(day.last().at, n++); if (File(dir, f).exists()) continue; key = null; out = null; for (e in day) append(e, f); out!!.setLastModified(day.last().at) }
-        key = null; out = null } }
     fun erase() { worker.execute { for (f in files()) f.delete(); key = null; out = null; lock.forget() } }
     fun settle() { worker.submit { }.get() }
 }

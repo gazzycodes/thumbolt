@@ -115,18 +115,20 @@ class Settings(context: Context, private val page: String? = null) {
         set(v) = set("always", JSONObject(v).toString())
 
     /** Everything the person set, without anything they typed. */
-    fun backup(): String { val o = JSONObject(); for ((k, v) in store.all) if (v != null) o.put(k, v); return JSONObject().put("app", "keyboard").put("version", 1).put("settings", o).toString(1) }
+    fun backup(): String { val o = JSONObject(); for ((k, v) in store.all) if (v != null && k !in PASSING) o.put(k, v); return JSONObject().put("app", "keyboard").put("version", 1).put("settings", o).toString(1) }
     fun restore(s: String): Boolean = try {
         val o = JSONObject(s); require(o.getString("app") == "keyboard"); val x = o.getJSONObject("settings"); val e = store.edit().clear()
-        for (k in x.keys()) when (val v = x.get(k)) {
+        for (k in x.keys()) if (k !in PASSING) when (val v = x.get(k)) {
             is Boolean -> e.putBoolean(k, v)
             is String -> e.putString(k, v)
-            is Number -> if (SPEC[k]?.kind == Setting.Kind.RANGE) e.putFloat(k, v.toFloat().coerceIn(SPEC[k]!!.min, SPEC[k]!!.max)) else e.putInt(k, v.toInt())
+            is Number -> if (SPEC[k]?.kind == Setting.Kind.RANGE) e.putFloat(k, v.toFloat().coerceIn(SPEC[k]!!.min, SPEC[k]!!.max)) else if (v is Long) e.putLong(k, v) else e.putInt(k, v.toInt())
         }
         e.commit()
     } catch (_: Exception) { false }
 
     companion object {
+        /** Kept beside the settings, but none. An erase is a signal to the running keyboard, which would forget the thumbs again. The others are from the time this app took over from an earlier name. */
+        private val PASSING = setOf("forget", "moved", "moveNot", "oldStays")
         private val PLAIN = listOf<Any>(0f, 0f, 0f, 1f, "own")
         private val S = Setting.Kind.SWITCH; private val R = Setting.Kind.RANGE; private val O = Setting.Kind.CHOICE
         private fun ch(vararg p: String) = p.map { it.substringBefore('=') to it.substringAfter('=') }

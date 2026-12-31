@@ -8,8 +8,6 @@
     <uses-permission android:name="android.permission.USE_BIOMETRIC" />
     <uses-feature android:name="android.hardware.microphone" android:required="false" />
     <queries>
-        <!-- This keyboard under its earlier name, to bring things over from there. -->
-        <package android:name="com.uruj.keyboard" />
         <!-- Only to see whether the real LinkWand is on this phone. -->
         <package android:name="com.urujlabs.linkwand" />
         <intent><action android:name="android.speech.RecognitionService" /></intent>
@@ -44,7 +42,5 @@
         </activity>
         <!-- Lets the app you pick read one problem record, only when you send it. -->
         <provider android:name=".ime.RecordProvider" android:authorities="${applicationId}.record" android:exported="false" android:grantUriPermissions="true" />
-        <!-- Hands everything over to the same keyboard under a new name. It answers only an app signed with the same key. -->
-        <provider android:name=".ime.HandOver" android:authorities="${applicationId}.move" android:exported="true" tools:ignore="ExportedContentProvider" />
     </application>
 </manifest>

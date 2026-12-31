@@ -92,10 +92,6 @@ class HomePage(a: MainActivity) : Page(a) {
         val out = ArrayList<View>(); val st = app.status()
         if (st < 2) out += box(kit.text(if (st == 0) "Two steps and you can type" else "One step left", 19, bold = true), note(if (st == 0) "Android asks you to allow every new keyboard. It warns that a keyboard can read what you type, which is true of all of them. This one has no internet permission, so it can't send what you type anywhere." else "Pick ${title} as the keyboard your phone uses."), kit.row(kit.button(if (st == 0) "1. Allow it" else "Allowed", if (st == 0) null else "check", st == 0) { app.startActivity(Intent(ACTION_INPUT_METHOD_SETTINGS)) }, kit.button("2. Switch to it", null, st == 1) { app.pickKeyboard() }, gap = 10), gap = 12).apply { setPadding(kit.dp(18), kit.dp(18), kit.dp(18), kit.dp(18)); background = kit.shape(ink.card, 24, ink.accent, 2) }
         else if (!s.flag("chosen")) out += choices()
-        val before = Fetch.earlier(app)
-        if (before != null && !s.flag("moved") && !s.flag("moveNot")) out += box(kit.text("Bring everything over", 19, bold = true), note("You had this keyboard as ${Fetch.called(app, before)}. Your settings, themes and what it learned can come along, so you don't start from nothing."), kit.row(kit.button("Bring it over", "download") { app.open(MovePage(app, before)) }, kit.button("Not now", null, false) { s.set("moveNot", true); app.again() }, gap = 10), gap = 10).apply { setPadding(kit.dp(18), kit.dp(16), kit.dp(18), kit.dp(16)) }
-        // Everything is here and this one is in use, so two keyboards of the same maker only get in each other's way.
-        if (before != null && st == 2 && s.flag("moved") && !s.flag("oldStays")) { val old = Fetch.called(app, before); out += box(kit.text("$old can go now", 19, bold = true), note("Your things are here, and this is the keyboard your phone uses. Android's page for $old has Uninstall."), kit.wrap(listOf(kit.button("Remove $old", "trash-2") { app.startActivity(Intent(android.provider.Settings.ACTION_APPLICATION_DETAILS_SETTINGS, android.net.Uri.parse("package:$before"))) }, kit.button("Keep it", null, false) { s.set("oldStays", true); app.again() })), gap = 10).apply { setPadding(kit.dp(18), kit.dp(16), kit.dp(18), kit.dp(16)) } }
         out += field("Type here to try it", many = false).apply { inputType = inputType or InputType.TYPE_TEXT_FLAG_CAP_SENTENCES or InputType.TYPE_TEXT_FLAG_MULTI_LINE; app.tryField = this }
         val look = s.currentLook(app.night)
         out += head("Yours"); out += kit.col(
@@ -119,7 +115,6 @@ class HomePage(a: MainActivity) : Page(a) {
             go("shield", "Privacy", "What is kept on this phone, and how to erase it") { app.open(PrivacyPage(app)) },
             *(if (Trial.RECORDER) arrayOf<View>(go("flag", "Problem recorder", "Only while this app is being built. Mark what was odd and send it", if (s.flagOr("recorder", true)) "On" else "Off") { app.open(RecordPage(app)) }) else emptyArray()),
             go("download", "Backup", "Save or bring back all your settings and themes") { app.open(BackupPage(app)) },
-            *(if (before != null) arrayOf<View>(go("history", "Bring everything over", "From ${Fetch.called(app, before)}, its earlier name") { app.open(MovePage(app, before)) }) else emptyArray()),
             go("info", "About", "The open data inside, and who made it") { app.open(AboutPage(app)) }, gap = 8)
         return col(*out.toTypedArray())
     }

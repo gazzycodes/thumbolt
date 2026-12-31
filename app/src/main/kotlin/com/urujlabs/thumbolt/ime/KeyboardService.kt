@@ -264,10 +264,6 @@ class KeyboardService : InputMethodService(), Host, SharedPreferences.OnSharedPr
     private var learnedAt = 0L
     private var savedAt = 0L
     private var wordsAt = 0
-    /** Everything that is only in memory so far goes to the disk, because someone is about to read it there. */
-    fun tidyUpForMove() { saveLearning(); memory.saveWords(); memory.flush(); history.settle() }
-    /** Things came over from this keyboard under its earlier name. */
-    fun arrived() { memory.load(settings.num("draftDays"), settings.num("copyDays")); touch.load(memory.read("touch")); model.load(memory.read("next")); loadPhoto(); deck?.readSettings(); deck?.restyle() }
     private fun saveLearning() {
         if (!unlocked) return; learnedAt = SystemClock.uptimeMillis(); val n = memory.own.values.sum(); if (n != wordsAt) { wordsAt = n; memory.saveWords(); Files.words.learn(memory.own) }
         if (touch.seen == savedAt) return; savedAt = touch.seen; memory.write("touch", touch.save()); memory.write("next", model.save())
