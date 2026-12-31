@@ -1,0 +1,272 @@
+Android 11 (30), 1080x2274 at 420
+- two fast thumbs
+  ok    74 letters, one every 132 ms (91 words a minute), held 70 ms
+  ok    74 letters, one every 60 ms (201 words a minute), held 110 ms
+  the test's own hand stopped for 327 ms on a key, so once more
+  ok    74 letters, one every 45 ms (268 words a minute), held 120 ms
+  ok    74 letters, one every 30 ms (402 words a minute), held 100 ms
+  the test's own hand stopped for 291 ms on a key, so once more
+  the test's own hand stopped for 326 ms on a key, so once more
+  the test's own hand stopped for 288 ms on a key, so once more
+  the test's own hand stopped for 267 ms on a key, so once more
+  the test's own hand stopped for 279 ms on a key, so once more
+  the test's own hand stopped for 305 ms on a key, so once more
+  the test's own hand stopped for 330 ms on a key, so once more
+  ok    299 random letters, one every 40 ms
+  speed, plain-dark: touch to letter handed over middle 27, 95 of 100 under 72, most 95 ms; our part middle 286, 95 of 100 under 1504, most 35419 us; 17 frames a second, each drawn in middle 243, 95 of 100 under 370, most 26259 us
+  speed, afterglow: touch to letter handed over middle 49, 95 of 100 under 103, most 194 ms; our part middle 284, 95 of 100 under 678, most 3162 us; 12 frames a second, each drawn in middle 262, 95 of 100 under 2319, most 79881 us
+  speed, night-city: touch to letter handed over middle 47, 95 of 100 under 93, most 138 ms; our part middle 300, 95 of 100 under 997, most 6507 us; 13 frames a second, each drawn in middle 361, 95 of 100 under 1566, most 10802 us
+  speed, lava: touch to letter handed over middle 52, 95 of 100 under 105, most 144 ms; our part middle 289, 95 of 100 under 975, most 76719 us; 12 frames a second, each drawn in middle 372, 95 of 100 under 6541, most 75102 us
+- a resting keyboard draws nothing
+  ok    afterglow: 0 frames in 4 s of rest
+  ok    night-city: 0 frames in 4 s of rest
+  ok    lava: 0 frames in 4 s of rest
+  ok    deep-sea: 0 frames in 4 s of rest
+  ok    plain-dark: 0 frames in 4 s of rest
+- space slides the cursor
+  ok    cursor moved to 3 of 5
+  ok    typing goes on there: coffee (6)
+- money symbols
+  ok    both are there without holding anything
+  ok    and the strip says once where they are chosen: [Choose your money symbols, Copies, Drafts, Shortcuts]
+  ok    the gear at the end of a hold opens the choice
+  ok    and types nothing
+  ok    the two changed places
+  ok    another symbol in the second place
+  ok    and nothing got lost: [$, €, £, ¥, ₹, ¢]
+  ok    back on the same page of symbols
+  ok    the keys changed at once
+  ok    holding d gives the first one
+  ok    the hint is not shown again
+  ok    and the second page has the one that moved
+  ok    letters of one's own go in whole
+- emoji go in and come out whole
+  ok    😀 is taken back in one press
+  ok    👨‍👩‍👧‍👦 is taken back in one press
+  ok    🇮🇳 is taken back in one press
+  ok    👍🏽 is taken back in one press
+  ok    ❤️ is taken back in one press
+- half-typed text waits
+  ok    kept after leaving: [i was about to say]
+  ok    + offered in the empty field: [com.urujlabs.thumbolt.test 4711//1 0 false, now com.urujlabs.thumbolt.test 4711//1]
+  ok    one tap puts it back: i was about to say
+  ok    and it stays in the list until it is sent: [i was about to say]
+  ok    a sent message is no draft: []
+- drafts: nothing gets lost
+  ok    + the list shows what is in the box this very moment: [Drafts, Clear, What you write is kept by itself, a few seconds behind your thumbs. Tap one to put it in., Still writing this, In this box right now, and already kept]
+  ok    + had the phone died in the middle of it, 89 of 105 letters were safe
+  ok    + an app that empties its box while it goes away: [A reply in a small window (2)]
+  ok    + an app that asks for other keys halfway: [Asks for other keys (1)]
+  ok    + another chat's text takes its place (swap): [This was for the first chat (0)]
+  ok    + another chat's text takes its place (swapRestart): [This was for the first chat (0)]
+  ok    + sent with the app's own button (clear), kept for an hour only: [Sent with the button of the app (4)]
+  ok    and never offered
+  ok    + sent with the app's own button (clearRestart), kept for an hour only: [Sent with the button of the app (4)]
+  ok    and never offered
+  ok    + everything marked and deleted is still there for an hour: [All of this goes by mistake (3)]
+  ok    + the app had it too, and it went on: one draft, not two: [Kept by both of us (0)]
+  ok    + then the app lost it, and the first box after coming back offers it
+  ok    one tap brings it: Kept by both of us
+  ok    still one: [Kept by both of us (0)]
+  ok    switched off for this app, nothing is kept: []
+  ok    nothing from a password box: []
+  ok    nothing from a private box: []
+  ok    nothing from a number box: []
+- drafts: sent is sent
+  ok    + sent, keyboard closed at once, box emptied later: []
+  ok    and never offered as unsent
+  ok    sent and left at once: [sent and left (4)]
+  ok    and never offered as unsent
+  ok    a box that emptied without leaving the app offers nothing, the text stays in the list: [gone while here] [2]
+  ok    + an app that kept the text itself: it stays in our list, marked: kept by the app [1]
+  ok    and the text was left as the app's own, so nothing is offered
+  ok    + offered once
+  ok    gone after a few seconds
+  ok    and not offered again, but still in the list
+  ok    + offered after coming back
+  ok    gone with the first letter
+- menu: switches stay put and show off
+  ok    the menu is scrolled by hand (309)
+  ok    Suggestions: the menu stays where it was
+  ok    Suggestions switched: Suggestions, on before
+  ok    Suggestions: the menu stays where it was
+  ok    Suggestions switched: Suggestions, off before
+  ok    after the show nothing is drawn any more
+  ok    with effects off there is no show
+- cost: every theme while typing fast
+    lava             51 frames, ours  0.47 ms each, whole frame 204.5 ms, graphics   0.0 ms; keyboard's share of a processor  84%
+    velvet           59 frames, ours  0.46 ms each, whole frame 187.2 ms, graphics   0.0 ms; keyboard's share of a processor  84%
+    afterglow        65 frames, ours  0.33 ms each, whole frame 183.5 ms, graphics   0.0 ms; keyboard's share of a processor  78%
+    hive             57 frames, ours  0.40 ms each, whole frame 182.1 ms, graphics   0.0 ms; keyboard's share of a processor  80%
+    fog              54 frames, ours  0.30 ms each, whole frame 179.4 ms, graphics   0.0 ms; keyboard's share of a processor  85%
+    no effects       51 frames, ours  0.17 ms each, whole frame 178.5 ms, graphics   0.0 ms; keyboard's share of a processor  82%
+    mainframe        52 frames, ours  0.42 ms each, whole frame 166.8 ms, graphics   0.0 ms; keyboard's share of a processor  82%
+    gold-leaf        60 frames, ours  1.23 ms each, whole frame 162.9 ms, graphics   0.0 ms; keyboard's share of a processor  85%
+    confetti         67 frames, ours  0.30 ms each, whole frame 160.9 ms, graphics   0.0 ms; keyboard's share of a processor  85%
+    rain             61 frames, ours  0.25 ms each, whole frame 160.3 ms, graphics   0.0 ms; keyboard's share of a processor  81%
+    forest           63 frames, ours  1.57 ms each, whole frame 159.1 ms, graphics   0.0 ms; keyboard's share of a processor  82%
+    chalkboard       52 frames, ours  0.94 ms each, whole frame 157.7 ms, graphics   0.0 ms; keyboard's share of a processor  84%
+    console          54 frames, ours  0.48 ms each, whole frame 156.8 ms, graphics   0.0 ms; keyboard's share of a processor  87%
+    circuit          55 frames, ours  0.87 ms each, whole frame 156.4 ms, graphics   0.0 ms; keyboard's share of a processor  80%
+    arcade           63 frames, ours  0.40 ms each, whole frame 154.2 ms, graphics   0.0 ms; keyboard's share of a processor  84%
+    night-reading    54 frames, ours  1.17 ms each, whole frame 150.7 ms, graphics   0.0 ms; keyboard's share of a processor  73%
+    big-and-clear    54 frames, ours  0.23 ms each, whole frame 148.3 ms, graphics   0.0 ms; keyboard's share of a processor  73%
+    big-and-bright   50 frames, ours  0.55 ms each, whole frame 148.1 ms, graphics   0.0 ms; keyboard's share of a processor  68%
+    typewriter       63 frames, ours  0.34 ms each, whole frame 147.3 ms, graphics   0.0 ms; keyboard's share of a processor  83%
+    hologram         70 frames, ours  0.35 ms each, whole frame 147.1 ms, graphics   0.0 ms; keyboard's share of a processor  84%
+    underline        57 frames, ours  1.69 ms each, whole frame 146.6 ms, graphics   0.0 ms; keyboard's share of a processor  74%
+    carbon-red       59 frames, ours  0.71 ms each, whole frame 146.0 ms, graphics   0.0 ms; keyboard's share of a processor  81%
+    deep-sea         62 frames, ours  0.30 ms each, whole frame 144.4 ms, graphics   0.0 ms; keyboard's share of a processor  84%
+    night-city       83 frames, ours  1.07 ms each, whole frame 144.2 ms, graphics   0.0 ms; keyboard's share of a processor  82%
+    pocket-game      60 frames, ours  0.18 ms each, whole frame 143.6 ms, graphics   0.0 ms; keyboard's share of a processor  77%
+    desert-dusk      65 frames, ours  0.22 ms each, whole frame 141.4 ms, graphics   0.0 ms; keyboard's share of a processor  83%
+    only-letters     64 frames, ours  0.16 ms each, whole frame 141.0 ms, graphics   0.0 ms; keyboard's share of a processor  77%
+    plain-dark       54 frames, ours  0.30 ms each, whole frame 140.1 ms, graphics   0.0 ms; keyboard's share of a processor  72%
+    plain-light      51 frames, ours  0.22 ms each, whole frame 138.8 ms, graphics   0.0 ms; keyboard's share of a processor  67%
+    blossom          80 frames, ours  0.63 ms each, whole frame 138.8 ms, graphics   0.0 ms; keyboard's share of a processor  79%
+    porcelain        62 frames, ours  0.19 ms each, whole frame 137.6 ms, graphics   0.0 ms; keyboard's share of a processor  83%
+    orbit            75 frames, ours  1.98 ms each, whole frame 137.1 ms, graphics   0.0 ms; keyboard's share of a processor  82%
+    toy-blocks       63 frames, ours  0.33 ms each, whole frame 135.9 ms, graphics   0.0 ms; keyboard's share of a processor  79%
+    rice-paper       62 frames, ours  0.85 ms each, whole frame 134.8 ms, graphics   0.0 ms; keyboard's share of a processor  83%
+    slate            84 frames, ours  0.18 ms each, whole frame 134.0 ms, graphics   0.0 ms; keyboard's share of a processor  83%
+    bubblegum        88 frames, ours  0.81 ms each, whole frame 130.3 ms, graphics   0.0 ms; keyboard's share of a processor  84%
+    first-snow       88 frames, ours  0.22 ms each, whole frame 127.6 ms, graphics   0.0 ms; keyboard's share of a processor  83%
+    keycaps          55 frames, ours  0.27 ms each, whole frame 122.5 ms, graphics   0.0 ms; keyboard's share of a processor  70%
+- offers: spaces, numbers and what is left to fix
+  ok    missing spaces: [Fix it all, Word How are you, Copies, Drafts]
+  ok    and one tap puts them in
+  ok    a number brings its emoji: [Emoji 💯, Copies, Drafts, Shortcuts]
+  ok    and it takes the number's place
+  ok    one tap brings the number back
+  ok    never in a number box: []
+  ok    nothing to fix, no button
+  ok    with something to fix it comes: 2 [Fix it all, Word ready, Copies]
+  ok    and does it
+- secrets stay secret
+  ok    password field is marked
+  ok    private field is marked
+  ok    no drafts of it: []
+  ok    nothing learned
+  ok    nothing on disk
+- logins from a password manager
+      1798727603951	login	0 suggestions came
+      1798727603951	login	asked what can be shown
+      1798727606582	login	0 suggestions came
+      1798727606582	login	asked what can be shown
+      1798727609319	login	0 suggestions came
+      1798727609319	login	asked what can be shown
+      1798727617755	login	0 suggestions came
+      1798727617756	login	asked what can be shown
+      1798727624489	login	0 suggestions came
+      1798727624489	login	asked what can be shown
+      1798727633529	login	0 suggestions came
+      1798727633529	login	asked what can be shown
+      1798727633709	login	1 suggestions came
+      1798727634031	login	a suggestion, 382 by 99
+  ok    + the login shows above the keys
+  ok    + one tap fills it in: 11 letters
+  ok    and the row above the keys is back
+  ok    typing goes on
+  ok    nothing of it is kept
+- web page
+  ok    text in a web page
+  ok    delete in a web page
+- slips are fixed
+  ok    slips are fixed at the space, the word still being typed is not
+  ok    and at the next space
+  ok    one delete brings the typed word back
+  ok    and it is left alone from then on
+  ok    another language is left alone
+  ok    the strip puts it back too
+  ok    a one-line field that asked for no fixing is left alone
+  the page asks for 2c0a1
+  ok    fixed in a web page: We go because the 
+  ok    and put back there: We go because fhe 
+  ok    one more slip, to tap on
+  ok    a word tapped on tells what was typed: [Put back thid, Change to his, Change to thus, Change to the, Never change this, Always turn this into] (row 266, cursor 5)
+  ok    and gives it back in place
+- missed spaces
+  ok    missed spaces go in, on Gentle
+  ok    delete joins them again
+  ok    and it is left alone from then on
+  ok    off for this app alone
+  ok    and on again
+  ok    nothing in an address: alsomake 
+- fix it all
+  ok    one tap fixes the whole message
+  strip says: [Put all back, Put back teh, Put back i, Put back definately]
+  ok    one more puts it all back
+  ok    a good message stays as it is
+  ok    in a web page too: The plan is definitely on
+- typing stays quick with everything on
+  held up at HardwareRenderer.nSyncAndDrawFrame:-2 < HardwareRenderer.syncAndDrawFrame:434 < ThreadedRenderer.draw:658 < ViewRootImpl.draw:4101 < ViewRootImpl.performDraw:3828 < ViewRootImpl.performTraversals:3099 < ViewRootImpl.doTraversal:1952 < ViewRootImpl$TraversalRunnable.run:8171 < Choreographer$CallbackRecord.run:972
+  held up at HardwareRenderer.nSyncAndDrawFrame:-2 < HardwareRenderer.syncAndDrawFrame:434 < ThreadedRenderer.draw:658 < ViewRootImpl.draw:4101 < ViewRootImpl.performDraw:3828 < ViewRootImpl.performTraversals:3099 < ViewRootImpl.doTraversal:1952 < ViewRootImpl$TraversalRunnable.run:8171 < Choreographer$CallbackRecord.run:972
+  held up at MessageQueue.nativePollOnce:-2 < MessageQueue.next:335 < Looper.loop:183 < ActivityThread.main:7656 < Method.invoke:-2 < RuntimeInit$MethodAndArgsCaller.run:592 < ZygoteInit.main:947
+  held up at HardwareRenderer.nSyncAndDrawFrame:-2 < HardwareRenderer.syncAndDrawFrame:434 < ThreadedRenderer.draw:658 < ViewRootImpl.draw:4101 < ViewRootImpl.performDraw:3828 < ViewRootImpl.performTraversals:3099 < ViewRootImpl.doTraversal:1952 < ViewRootImpl$TraversalRunnable.run:8171 < Choreographer$CallbackRecord.run:972
+  of that really working: middle 282 us, 95 of 100 under 901 us, most 9015 us
+  ok    touches, fixes included, are done well within one frame, but for two at most on a test machine whose clock is this coarse
+  slowest was touch 88, after " good and no"; next [1307, 9203, 81338, 89302, 93196]
+  ok    111 letters at 193 words a minute, every one right
+  our part of a touch: middle 284 us, 95 of 100 under 1307 us, most 93196 us
+  ok    no touch waits for a fix
+- speed test
+  ok    opened
+  ok    the keys are there at once
+  ok    nothing is offered while it counts: [Copies, Drafts, Shortcuts, Emoji]
+  ok    a clean run ends with its last letter: [{"k":"Thumbolt","w":130.95237731933594,"c":"lines\/normal\/en","a":100,"e":0}] [Tap to choose what counts, 131, words a minute, 100%, of keys right at once, 15 of 15, words right at the end, 0, letters deleted on the way]
+  ok    the keys stay
+  ok    none of it is learned
+  ok    enter goes on to the next one
+  ok    it waits for the last letter
+  ok    a space ends it, and both slips are named: [Tap to choose what counts, 145, words a minute, 99%, of keys right at once, 12 of 14, words right at the end, 0, letters deleted on the way, Wrong at the end, you, ou, y left out, mistake, mistak, e left out]
+  ok    it says what is still to come: [Tap to choose what counts, Full stop still to come. Or press space to end, 128, words a minute
+100% right, Start over]
+  ok    a rest ends it, and the full stop is named: [Tap to choose what counts, 128, words a minute, 100%, of keys right at once, 13 of 14, words right at the end, 0, letters deleted on the way, Wrong at the end, outside., outside]
+  ok    the rest is not counted as time: 128.4901123046875, while typing 128
+- the wave of voice
+  ok    the wave follows the sound
+  ok    it sinks to rest when nothing comes in (0.0)
+  ok    and then draws nothing
+  ok    stopping fades it out
+  ok    a new session starts with a clean line
+  ok    spoken parts join like one sentence
+- switches in every mix
+  ok    sideways, the keys fill their window and stay clear of the phone's bar
+  ok    sideways, the keys fill their window and stay clear of the phone's bar
+  ok    sideways, the keys fill their window and stay clear of the phone's bar
+  ok    sideways, the keys fill their window and stay clear of the phone's bar
+  ok    16 random mixes of 59 switches, sizes, hands and directions all type right
+- panels
+  ok    the emoji list is still there after a turn: emoji
+  ok    the emoji list is still there after a turn: emoji
+  ok    and closes when asked
+  ok    home opens
+  ok    emoji opens
+  ok    clipboard opens
+  ok    drafts opens
+  ok    shortcuts opens
+  ok    edit opens
+  ok    looks opens
+  ok    size opens
+  ok    guide opens
+  ok    languages opens
+  ok    correct opens
+  ok    money opens
+  ok    a box that starts over leaves a fresh menu open
+  ok    emoji found by name
+  ok    searching types nothing into the app
+- a backup comes back
+  ok    an erase empties what the thumbs taught
+  ok    taught again: 22 touches
+  ok    + taller: 998 after 874
+  ok    a backup of the version before is taken
+  ok    + as tall as before: 874
+  ok    + and nothing learned was lost: 22 of 22
+  ok    + and it types
+- sideways
+  ok    typing with the phone sideways
+- a long hard session
+  ok    127 wild touches, still standing
+  ok    no finger left behind
+memory: TOTAL   180998   165524     4096        0   180998   189143   139942    43977
+ALL GOOD

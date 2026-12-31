@@ -1,0 +1,400 @@
+12-31 14:38:54.573   526   566 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{d85d648 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}, surfaceController Surface(name=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity)/@0x2d9ed77
+12-31 14:38:54.575   526   567 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{d85d648 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}, surfaceController Surface(name=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity)/@0x2d9ed77
+12-31 14:38:54.576   526  2273 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{d85d648 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}, surfaceController Surface(name=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity)/@0x2d9ed77
+12-31 14:38:54.578   526   566 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{d85d648 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}, surfaceController Surface(name=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity)/@0x2d9ed77
+12-31 14:38:54.613   526  2273 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{9e78376 u0 InputMethod}, surfaceController Surface(name=InputMethod)/@0xcac3b10
+12-31 14:38:54.613   526  2273 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{d85d648 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}, surfaceController Surface(name=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity)/@0x2d9ed77
+12-31 14:38:54.687  5783  5783 I E2E     : field made, again=true
+12-31 14:38:54.614   526  2273 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{d85d648 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}, surfaceController Surface(name=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity)/@0x2d9ed77
+12-31 14:38:55.043   526   840 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{9e78376 u0 InputMethod}, surfaceController Surface(name=InputMethod)/@0xcac3b10
+12-31 14:38:55.276   526   566 V ActivityTaskManager: Sending to IME proc com.google.android.inputmethod.latin new config {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2274) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.275}
+12-31 14:38:55.675  5665  5699 I E2E     :   ok    16 random mixes of 59 switches, sizes, hands and directions all type right
+12-31 14:38:55.827  5665  5699 I E2E     : - panels
+12-31 14:38:55.980   526   840 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10167
+12-31 14:38:56.335   526   526 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073741975@734667599
+12-31 14:38:56.336   526  1295 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:38:56.338   526   840 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@4e51d77, hostDisplayId = 0 }
+12-31 14:38:56.423   526   840 D AutofillSession: Starting partition or augmented request for view id 1073741975@734667599: STARTED_SESSION
+12-31 14:38:56.445   526   526 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073741975@734667599
+12-31 14:38:56.447   526  1378 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:38:56.486   526  1295 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@4e51d77, hostDisplayId = 0 }
+12-31 14:38:56.496   526   526 E RemoteAugmentedAutofillService: Bad service name for flags 1048704: com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiAugmentedAutofillService
+12-31 14:38:56.496   526   526 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsResponseLocked called for:1073741975@734667599
+12-31 14:38:56.496   526   526 D AutofillInlineSuggestionsRequestSession: maybeNotifyFillUiEventLoked(): hasSuggestionToShow=false, mPreviousHasNonPinSuggestionShow=false
+12-31 14:38:56.496   526   526 D AutofillInlineSuggestionsRequestSession: Send inline response: 0
+12-31 14:38:56.497   526   564 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:38:56.497  1549  1549 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:734667599
+12-31 14:38:59.813   526   566 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2274) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.275} unchanged for IME proc com.urujlabs.thumbolt
+12-31 14:38:59.813   526   566 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2274) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.275} unchanged for IME proc com.google.android.inputmethod.latin
+12-31 14:38:59.813   526   566 I ActivityTaskManager: Config changes=20000480 {1.0 310mcc260mnc [en_US] ldltr sw411dp w866dp h387dp 420dpi nrml long land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(0, 0 - 2274, 1080) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} s.310}
+12-31 14:38:59.829   526   566 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2274) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.275} unchanged for IME proc com.urujlabs.thumbolt
+12-31 14:38:59.829   526   566 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2274) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.275} unchanged for IME proc com.google.android.inputmethod.latin
+12-31 14:38:59.830   526   566 V ActivityTaskManager: Sending to IME proc com.urujlabs.thumbolt new config {1.0 310mcc260mnc [en_US] ldltr sw411dp w866dp h387dp 420dpi nrml long land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(0, 0 - 2274, 1080) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} s.310}
+12-31 14:38:59.830   526   566 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w866dp h387dp 420dpi nrml long land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(0, 0 - 2274, 1080) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} s.310} unchanged for IME proc com.urujlabs.thumbolt
+12-31 14:38:59.842   526   566 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{9e78376 u0 InputMethod}, surfaceController Surface(name=InputMethod)/@0xfa08a9c
+12-31 14:38:59.842   526   566 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{77d7e03 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}, surfaceController Surface(name=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity)/@0x23ebca5
+12-31 14:38:59.850   526   567 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{77d7e03 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}, surfaceController Surface(name=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity)/@0x23ebca5
+12-31 14:38:59.852   526   566 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{77d7e03 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}, surfaceController Surface(name=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity)/@0x23ebca5
+12-31 14:38:59.879  5783  5783 I E2E     : field made, again=true
+12-31 14:39:00.059   526   566 V ActivityTaskManager: Sending to IME proc com.google.android.inputmethod.latin new config {1.0 310mcc260mnc [en_US] ldltr sw411dp w866dp h387dp 420dpi nrml long land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(0, 0 - 2274, 1080) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} s.310}
+12-31 14:39:00.278   526  2396 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{9e78376 u0 InputMethod}, surfaceController Surface(name=InputMethod)/@0xfa08a9c
+12-31 14:39:00.278   526  2396 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{cfdaf64 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}, surfaceController Surface(name=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity)/@0x921a80b
+12-31 14:39:00.279   526  2396 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{cfdaf64 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}, surfaceController Surface(name=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity)/@0x921a80b
+12-31 14:39:00.413   526   526 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073741975@1669841683
+12-31 14:39:00.713   526  2273 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:39:00.714   526  2396 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@4e51d77, hostDisplayId = 0 }
+12-31 14:39:00.806   526   526 E RemoteAugmentedAutofillService: Bad service name for flags 1048704: com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiAugmentedAutofillService
+12-31 14:39:00.806   526   526 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsResponseLocked called for:1073741975@1669841683
+12-31 14:39:00.806   526   526 D AutofillInlineSuggestionsRequestSession: maybeNotifyFillUiEventLoked(): hasSuggestionToShow=false, mPreviousHasNonPinSuggestionShow=false
+12-31 14:39:00.806   526   526 D AutofillInlineSuggestionsRequestSession: Send inline response: 0
+12-31 14:39:00.810  1549  1549 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:1669841683
+12-31 14:39:00.810   526   564 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:39:01.119  5783  5799 I chatty  : uid=10168(com.urujlabs.thumbolt.test) identical 1 line
+12-31 14:39:01.119  5783  5799 I chatty  : uid=10168(com.urujlabs.thumbolt.test) identical 1 line
+12-31 14:39:01.119  5783  5799 I chatty  : uid=10168(com.urujlabs.thumbolt.test) identical 1 line
+12-31 14:39:03.240  5665  5699 I E2E     :   ok    the emoji list is still there after a turn: emoji
+12-31 14:39:03.356   526   566 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w866dp h387dp 420dpi nrml long land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(0, 0 - 2274, 1080) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} s.310} unchanged for IME proc com.urujlabs.thumbolt
+12-31 14:39:03.356   526   566 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w866dp h387dp 420dpi nrml long land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(0, 0 - 2274, 1080) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} s.310} unchanged for IME proc com.google.android.inputmethod.latin
+12-31 14:39:03.356   526   566 I ActivityTaskManager: Config changes=20000480 {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2274) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.345}
+12-31 14:39:03.358   526   566 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w866dp h387dp 420dpi nrml long land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(0, 0 - 2274, 1080) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} s.310} unchanged for IME proc com.urujlabs.thumbolt
+12-31 14:39:03.358   526   566 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w866dp h387dp 420dpi nrml long land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(0, 0 - 2274, 1080) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} s.310} unchanged for IME proc com.google.android.inputmethod.latin
+12-31 14:39:03.358   526   566 V ActivityTaskManager: Sending to IME proc com.urujlabs.thumbolt new config {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2274) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.345}
+12-31 14:39:03.358   526   566 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2274) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.345} unchanged for IME proc com.urujlabs.thumbolt
+12-31 14:39:03.367   526   566 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{9e78376 u0 InputMethod}, surfaceController Surface(name=InputMethod)/@0xfa08a9c
+12-31 14:39:03.367   526   566 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{cfdaf64 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}, surfaceController Surface(name=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity)/@0x921a80b
+12-31 14:39:03.368   526   567 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{cfdaf64 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}, surfaceController Surface(name=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity)/@0x921a80b
+12-31 14:39:03.378   526   567 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{cfdaf64 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}, surfaceController Surface(name=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity)/@0x921a80b
+12-31 14:39:03.378   526   566 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{cfdaf64 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}, surfaceController Surface(name=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity)/@0x921a80b
+12-31 14:39:03.403   526   844 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{cfdaf64 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}, surfaceController Surface(name=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity)/@0x921a80b
+12-31 14:39:03.411   526   566 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{cfdaf64 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}, surfaceController Surface(name=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity)/@0x921a80b
+12-31 14:39:03.472   526  2395 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{9e78376 u0 InputMethod}, surfaceController Surface(name=InputMethod)/@0xfa08a9c
+12-31 14:39:03.485  5783  5783 I E2E     : field made, again=true
+12-31 14:39:03.589   526   526 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073741975@641948388
+12-31 14:39:03.780   526  2392 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{9e78376 u0 InputMethod}, surfaceController Surface(name=InputMethod)/@0xfa08a9c
+12-31 14:39:03.788   526   566 V ActivityTaskManager: Sending to IME proc com.google.android.inputmethod.latin new config {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2274) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.345}
+12-31 14:39:03.903   526  2397 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@4e51d77, hostDisplayId = 0 }
+12-31 14:39:03.906   526   844 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:39:03.931   526   526 E RemoteAugmentedAutofillService: Bad service name for flags 1048704: com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiAugmentedAutofillService
+12-31 14:39:03.931   526   526 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsResponseLocked called for:1073741975@641948388
+12-31 14:39:03.931   526   526 D AutofillInlineSuggestionsRequestSession: maybeNotifyFillUiEventLoked(): hasSuggestionToShow=false, mPreviousHasNonPinSuggestionShow=false
+12-31 14:39:03.931   526   526 D AutofillInlineSuggestionsRequestSession: Send inline response: 0
+12-31 14:39:03.932  1549  1549 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:641948388
+12-31 14:39:03.932   526   564 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:39:06.742  5665  5699 I E2E     :   ok    the emoji list is still there after a turn: emoji
+12-31 14:39:07.044  5665  5699 I E2E     :   ok    and closes when asked
+12-31 14:39:07.045   526  1378 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10167
+12-31 14:39:07.050   526   526 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073741981@1552633781
+12-31 14:39:07.050   526   561 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:39:07.053   526   561 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@4e51d77, hostDisplayId = 0 }
+12-31 14:39:07.078   526   526 E RemoteAugmentedAutofillService: Bad service name for flags 1048704: com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiAugmentedAutofillService
+12-31 14:39:07.078   526   526 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsResponseLocked called for:1073741981@1552633781
+12-31 14:39:07.078   526   526 D AutofillInlineSuggestionsRequestSession: maybeNotifyFillUiEventLoked(): hasSuggestionToShow=false, mPreviousHasNonPinSuggestionShow=false
+12-31 14:39:07.078   526   526 D AutofillInlineSuggestionsRequestSession: Send inline response: 0
+12-31 14:39:07.079  1549  1549 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:1552633781
+12-31 14:39:07.088   526   564 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:39:10.026  5665  5699 I E2E     :   ok    home opens
+12-31 14:39:10.827  5665  5699 I E2E     :   ok    emoji opens
+12-31 14:39:11.620  5665  5699 I E2E     :   ok    clipboard opens
+12-31 14:39:12.401  5665  5699 I E2E     :   ok    drafts opens
+12-31 14:39:13.199  5665  5699 I E2E     :   ok    shortcuts opens
+12-31 14:39:13.987  5665  5699 I E2E     :   ok    edit opens
+12-31 14:39:16.398  5665  5699 I E2E     :   ok    looks opens
+12-31 14:39:17.206  5665  5699 I E2E     :   ok    size opens
+12-31 14:39:17.982  5665  5699 I E2E     :   ok    guide opens
+12-31 14:39:18.776  5665  5699 I E2E     :   ok    languages opens
+12-31 14:39:19.553  5665  5699 I E2E     :   ok    correct opens
+12-31 14:39:20.347  5665  5699 I E2E     :   ok    money opens
+12-31 14:39:20.464  5665  5699 I E2E     :   ok    a box that starts over leaves a fresh menu open
+12-31 14:39:22.860  5665  5699 I E2E     :   ok    emoji found by name
+12-31 14:39:23.082  5665  5699 I E2E     :   ok    searching types nothing into the app
+12-31 14:39:23.083  5665  5699 I E2E     : - a backup comes back
+12-31 14:39:23.234   526  2800 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10167
+12-31 14:39:23.238   526   526 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073741982@690692128
+12-31 14:39:23.238   526  2800 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:39:23.252   526   561 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@4e51d77, hostDisplayId = 0 }
+12-31 14:39:23.263   526   526 E RemoteAugmentedAutofillService: Bad service name for flags 1048704: com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiAugmentedAutofillService
+12-31 14:39:23.263   526   526 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsResponseLocked called for:1073741982@690692128
+12-31 14:39:23.263   526   526 D AutofillInlineSuggestionsRequestSession: maybeNotifyFillUiEventLoked(): hasSuggestionToShow=false, mPreviousHasNonPinSuggestionShow=false
+12-31 14:39:23.263   526   526 D AutofillInlineSuggestionsRequestSession: Send inline response: 0
+12-31 14:39:23.264  1549  1549 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:690692128
+12-31 14:39:23.267   526   564 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:39:28.153  5665  5699 I E2E     :   ok    an erase empties what the thumbs taught
+12-31 14:39:32.164  5665  5699 I E2E     :   ok    taught again: 22 touches
+12-31 14:39:32.423  5665  5699 I E2E     :   ok    + taller: 998 after 874
+12-31 14:39:32.434  5665  5699 I E2E     :   ok    a backup of the version before is taken
+12-31 14:39:33.073  5665  5699 I E2E     :   ok    + as tall as before: 874
+12-31 14:39:33.074  5665  5699 I E2E     :   ok    + and nothing learned was lost: 22 of 22
+12-31 14:39:36.474  5665  5699 I E2E     :   ok    + and it types
+12-31 14:39:36.474  5665  5699 I E2E     : - sideways
+12-31 14:39:36.691   526   566 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2274) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.345} unchanged for IME proc com.urujlabs.thumbolt
+12-31 14:39:36.691   526   566 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2274) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.345} unchanged for IME proc com.google.android.inputmethod.latin
+12-31 14:39:36.691   526   566 I ActivityTaskManager: Config changes=20000480 {1.0 310mcc260mnc [en_US] ldltr sw411dp w866dp h387dp 420dpi nrml long land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(0, 0 - 2274, 1080) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} s.379}
+12-31 14:39:36.693   526   566 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2274) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.345} unchanged for IME proc com.urujlabs.thumbolt
+12-31 14:39:36.693   526   566 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2274) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.345} unchanged for IME proc com.google.android.inputmethod.latin
+12-31 14:39:36.694   526   566 V ActivityTaskManager: Sending to IME proc com.urujlabs.thumbolt new config {1.0 310mcc260mnc [en_US] ldltr sw411dp w866dp h387dp 420dpi nrml long land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(0, 0 - 2274, 1080) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} s.379}
+12-31 14:39:36.694   526   566 V ActivityTaskManager: Sending to IME proc com.google.android.inputmethod.latin new config {1.0 310mcc260mnc [en_US] ldltr sw411dp w866dp h387dp 420dpi nrml long land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(0, 0 - 2274, 1080) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} s.379}
+12-31 14:39:36.694   526   566 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w866dp h387dp 420dpi nrml long land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(0, 0 - 2274, 1080) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} s.379} unchanged for IME proc com.urujlabs.thumbolt
+12-31 14:39:36.694   526   566 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w866dp h387dp 420dpi nrml long land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(0, 0 - 2274, 1080) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} s.379} unchanged for IME proc com.google.android.inputmethod.latin
+12-31 14:39:36.703   526   566 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{9e78376 u0 InputMethod}, surfaceController Surface(name=InputMethod)/@0xfa08a9c
+12-31 14:39:36.703   526   566 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{690229f u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}, surfaceController Surface(name=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity)/@0xf598335
+12-31 14:39:36.724   526   567 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{690229f u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}, surfaceController Surface(name=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity)/@0xf598335
+12-31 14:39:36.726   526   567 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{690229f u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}, surfaceController Surface(name=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity)/@0xf598335
+12-31 14:39:36.727   526   566 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{690229f u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}, surfaceController Surface(name=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity)/@0xf598335
+12-31 14:39:36.740   526  1906 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{9e78376 u0 InputMethod}, surfaceController Surface(name=InputMethod)/@0xfa08a9c
+12-31 14:39:36.753  5783  5783 I E2E     : field made, again=true
+12-31 14:39:36.921   526   526 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073741982@576591918
+12-31 14:39:37.069   526  2392 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{9e78376 u0 InputMethod}, surfaceController Surface(name=InputMethod)/@0xfa08a9c
+12-31 14:39:37.232   526  2277 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:39:37.232   526  2277 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@4e51d77, hostDisplayId = 0 }
+12-31 14:39:37.248   526   526 E RemoteAugmentedAutofillService: Bad service name for flags 1048704: com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiAugmentedAutofillService
+12-31 14:39:37.248   526   526 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsResponseLocked called for:1073741982@576591918
+12-31 14:39:37.248   526   526 D AutofillInlineSuggestionsRequestSession: maybeNotifyFillUiEventLoked(): hasSuggestionToShow=false, mPreviousHasNonPinSuggestionShow=false
+12-31 14:39:37.248   526   526 D AutofillInlineSuggestionsRequestSession: Send inline response: 0
+12-31 14:39:37.249   526   564 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:39:37.249  1549  1549 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:576591918
+12-31 14:39:38.172   526  2277 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10167
+12-31 14:39:38.191   526   526 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073741984@1844963463
+12-31 14:39:38.276   526  2277 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:39:38.283   526  2277 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@4e51d77, hostDisplayId = 0 }
+12-31 14:39:38.368   526   526 E RemoteAugmentedAutofillService: Bad service name for flags 1048704: com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiAugmentedAutofillService
+12-31 14:39:38.368   526   526 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsResponseLocked called for:1073741984@1844963463
+12-31 14:39:38.368   526   526 D AutofillInlineSuggestionsRequestSession: maybeNotifyFillUiEventLoked(): hasSuggestionToShow=false, mPreviousHasNonPinSuggestionShow=false
+12-31 14:39:38.368   526   526 D AutofillInlineSuggestionsRequestSession: Send inline response: 0
+12-31 14:39:38.368   526   564 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:39:38.373  1549  1549 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:1844963463
+12-31 14:39:44.000  5665  5699 I E2E     :   ok    typing with the phone sideways
+12-31 14:39:44.090   526   566 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w866dp h387dp 420dpi nrml long land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(0, 0 - 2274, 1080) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} s.379} unchanged for IME proc com.urujlabs.thumbolt
+12-31 14:39:44.090   526   566 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w866dp h387dp 420dpi nrml long land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(0, 0 - 2274, 1080) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} s.379} unchanged for IME proc com.google.android.inputmethod.latin
+12-31 14:39:44.091   526   566 I ActivityTaskManager: Config changes=20000480 {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2274) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.413}
+12-31 14:39:44.092   526   566 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w866dp h387dp 420dpi nrml long land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(0, 0 - 2274, 1080) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} s.379} unchanged for IME proc com.urujlabs.thumbolt
+12-31 14:39:44.092   526   566 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w866dp h387dp 420dpi nrml long land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(0, 0 - 2274, 1080) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} s.379} unchanged for IME proc com.google.android.inputmethod.latin
+12-31 14:39:44.093   526   566 V ActivityTaskManager: Sending to IME proc com.urujlabs.thumbolt new config {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2274) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.413}
+12-31 14:39:44.093   526   566 V ActivityTaskManager: Sending to IME proc com.google.android.inputmethod.latin new config {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2274) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.413}
+12-31 14:39:44.093   526   566 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2274) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.413} unchanged for IME proc com.urujlabs.thumbolt
+12-31 14:39:44.093   526   566 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2274) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.413} unchanged for IME proc com.google.android.inputmethod.latin
+12-31 14:39:44.101   526   566 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{9e78376 u0 InputMethod}, surfaceController Surface(name=InputMethod)/@0xfa08a9c
+12-31 14:39:44.101   526   566 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{df7d1e9 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}, surfaceController Surface(name=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity)/@0x23f0fb7
+12-31 14:39:44.106   526   567 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{df7d1e9 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}, surfaceController Surface(name=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity)/@0x23f0fb7
+12-31 14:39:44.107   526   561 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{df7d1e9 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}, surfaceController Surface(name=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity)/@0x23f0fb7
+12-31 14:39:44.129   526   844 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{9e78376 u0 InputMethod}, surfaceController Surface(name=InputMethod)/@0xfa08a9c
+12-31 14:39:44.155  5783  5783 I E2E     : field made, again=true
+12-31 14:39:44.219   526   526 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073741984@1132681254
+12-31 14:39:44.537   526  2393 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:39:44.537   526   839 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@4e51d77, hostDisplayId = 0 }
+12-31 14:39:44.540   526   844 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{9e78376 u0 InputMethod}, surfaceController Surface(name=InputMethod)/@0xfa08a9c
+12-31 14:39:44.596   526   526 E RemoteAugmentedAutofillService: Bad service name for flags 1048704: com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiAugmentedAutofillService
+12-31 14:39:44.596   526   526 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsResponseLocked called for:1073741984@1132681254
+12-31 14:39:44.596   526   526 D AutofillInlineSuggestionsRequestSession: maybeNotifyFillUiEventLoked(): hasSuggestionToShow=false, mPreviousHasNonPinSuggestionShow=false
+12-31 14:39:44.596   526   526 D AutofillInlineSuggestionsRequestSession: Send inline response: 0
+12-31 14:39:44.597   526   564 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:39:44.606  1549  1549 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:1132681254
+12-31 14:39:45.502  5665  5699 I E2E     : - a long hard session
+12-31 14:39:45.657   526  2393 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10167
+12-31 14:39:45.676   526   526 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073741986@214313857
+12-31 14:39:45.786   526   844 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:39:45.787   526   839 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@4e51d77, hostDisplayId = 0 }
+12-31 14:39:45.848   526   526 E RemoteAugmentedAutofillService: Bad service name for flags 1048704: com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiAugmentedAutofillService
+12-31 14:39:45.848   526   526 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsResponseLocked called for:1073741986@214313857
+12-31 14:39:45.848   526   526 D AutofillInlineSuggestionsRequestSession: maybeNotifyFillUiEventLoked(): hasSuggestionToShow=false, mPreviousHasNonPinSuggestionShow=false
+12-31 14:39:45.848   526   526 D AutofillInlineSuggestionsRequestSession: Send inline response: 0
+12-31 14:39:45.848   526   564 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:39:45.849  1549  1549 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:214313857
+12-31 14:40:12.659  5665  5699 I E2E     :   ok    127 wild touches, still standing
+12-31 14:40:12.765  5665  5699 I E2E     :   ok    no finger left behind
+12-31 14:40:13.182  5665  5699 I E2E     : memory: TOTAL   180998   165524     4096        0   180998   189143   139942    43977
+12-31 14:40:13.185  5665  5699 I E2E     : ALL GOOD
+12-31 14:40:13.209   526  2395 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10167 user=0: finished inst
+12-31 14:40:13.209   526  2395 I ActivityManager: Killing 5665:com.urujlabs.thumbolt/u0a167 (adj 0): stop com.urujlabs.thumbolt due to finished inst
+12-31 14:40:13.209   526  2395 W ActivityTaskManager: Force removing ActivityRecord{ba18295 u0 com.urujlabs.thumbolt/.ui.MainActivity t10 f}}: app died, no saved state
+12-31 14:40:13.216  5649  5649 I AndroidRuntime: VM exiting with result code 0.
+12-31 14:40:13.244   526   624 W InputDispatcher: channel '9e78376 InputMethod (server)' ~ Consumer closed input channel or an error occurred.  events=0x9
+12-31 14:40:13.244   526   624 E InputDispatcher: channel '9e78376 InputMethod (server)' ~ Channel is unrecoverably broken and will be disposed!
+12-31 14:40:13.266   526  2263 I WindowManager: WIN DEATH: Window{9e78376 u0 InputMethod}
+12-31 14:40:13.266   526  2263 W InputDispatcher: Attempted to unregister already unregistered input channel '9e78376 InputMethod (server)'
+12-31 14:40:15.349   526   840 I ActivityManager: Force stopping com.urujlabs.thumbolt.test appid=10168 user=0: from pid 7788
+12-31 14:40:15.349   526   840 I ActivityManager: Killing 5783:com.urujlabs.thumbolt.test/u0a168 (adj 0): stop com.urujlabs.thumbolt.test due to from pid 7788
+12-31 14:40:15.350   526   840 W ActivityTaskManager: Force removing ActivityRecord{743bdaf u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity t9 f}}: app died, no saved state
+12-31 14:40:15.453  7792  7792 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 14:40:15.455  7792  7792 I AndroidRuntime: Using default boot image
+12-31 14:40:15.455  7792  7792 I AndroidRuntime: Leaving lock profiling enabled
+12-31 14:40:15.580  7792  7792 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 14:40:15.584   526   564 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.google.android.apps.nexuslauncher/.NexusLauncherActivity (has extras)} from uid 0
+12-31 14:40:15.584   526   563 D AutofillManagerService: Close system dialogs
+12-31 14:40:15.590  7792  7792 D AndroidRuntime: Shutting down VM
+12-31 14:40:15.591   526   563 D AutofillManagerService: Close system dialogs
+12-31 14:40:15.609  7792  7830 I AndroidRuntime: NOTE: attach of thread 'Binder:7792_1' failed
+12-31 14:40:18.046   526  1378 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity} from uid 2000
+12-31 14:40:18.095   526   573 I ActivityManager: Start proc 7886:com.urujlabs.thumbolt.test/u0a168 for pre-top-activity {com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}
+12-31 14:40:18.192  7886  7886 I E2E     : field made, again=false
+12-31 14:40:18.315   526   526 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073741824@966911180
+12-31 14:40:18.315   526   526 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsUnsupported() called.
+12-31 14:40:19.113   526   571 D ArtManagerInternalImpl: /data/misc/iorapd/com.urujlabs.thumbolt.test/0/com.urujlabs.thumbolt.FieldActivity/compiled_traces/compiled_trace.pb doesn't exist
+12-31 14:40:19.114   526   571 I ActivityTaskManager: Displayed com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity: +1s60ms
+12-31 14:40:19.153   526   526 E RemoteAugmentedAutofillService: Bad service name for flags 1048704: com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiAugmentedAutofillService
+12-31 14:40:19.153   526   526 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsResponseLocked called for:1073741824@966911180
+12-31 14:40:19.155  1549  1549 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:966911180
+12-31 14:40:19.155   526   564 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:40:19.224   526   573 I ActivityManager: Start proc 7914:com.urujlabs.thumbolt/u0a167 for service {com.urujlabs.thumbolt/com.urujlabs.thumbolt.ime.KeyboardService}
+12-31 14:40:19.491   526  1378 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2274) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.413} unchanged for IME proc com.urujlabs.thumbolt
+12-31 14:40:19.491   526  1378 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2274) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.413} unchanged for IME proc com.urujlabs.thumbolt
+12-31 14:40:23.051   453  7882 I iorapd  : Perfetto TraceBuffer saved to file: /data/misc/iorapd/com.urujlabs.thumbolt.test/0/com.urujlabs.thumbolt.FieldActivity/raw_traces/1798728023051306500.perfetto_trace.pb
+12-31 14:40:26.443  7974  7974 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 14:40:26.444  7974  7974 I AndroidRuntime: Using default boot image
+12-31 14:40:26.444  7974  7974 I AndroidRuntime: Leaving lock profiling enabled
+12-31 14:40:26.494  7974  7974 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 14:40:26.497  7974  7974 D AndroidRuntime: Shutting down VM
+12-31 14:40:29.951  7989  7989 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 14:40:29.952  7989  7989 I AndroidRuntime: Using default boot image
+12-31 14:40:29.952  7989  7989 I AndroidRuntime: Leaving lock profiling enabled
+12-31 14:40:30.002  7989  7989 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 14:40:30.007  7989  7989 D AndroidRuntime: Shutting down VM
+12-31 14:40:30.660  8005  8005 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 14:40:30.662  8005  8005 I AndroidRuntime: Using default boot image
+12-31 14:40:30.662  8005  8005 I AndroidRuntime: Leaving lock profiling enabled
+12-31 14:40:30.844  8005  8005 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 14:40:30.937  8005  8005 D AndroidRuntime: Shutting down VM
+12-31 14:40:31.574  8021  8021 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 14:40:31.576  8021  8021 I AndroidRuntime: Using default boot image
+12-31 14:40:31.576  8021  8021 I AndroidRuntime: Leaving lock profiling enabled
+12-31 14:40:31.687  8021  8021 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 14:40:31.771  8021  8021 D AndroidRuntime: Shutting down VM
+12-31 14:40:32.384  8036  8036 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 14:40:32.387  8036  8036 I AndroidRuntime: Using default boot image
+12-31 14:40:32.389  8036  8036 I AndroidRuntime: Leaving lock profiling enabled
+12-31 14:40:32.528  8036  8036 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 14:40:32.613  8036  8036 D AndroidRuntime: Shutting down VM
+12-31 14:40:33.221  8051  8051 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 14:40:33.223  8051  8051 I AndroidRuntime: Using default boot image
+12-31 14:40:33.223  8051  8051 I AndroidRuntime: Leaving lock profiling enabled
+12-31 14:40:33.340  8051  8051 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 14:40:33.487  8051  8051 D AndroidRuntime: Shutting down VM
+12-31 14:40:34.046  8066  8066 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 14:40:34.051  8066  8066 I AndroidRuntime: Using default boot image
+12-31 14:40:34.051  8066  8066 I AndroidRuntime: Leaving lock profiling enabled
+12-31 14:40:34.262  8066  8066 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 14:40:34.358  8066  8066 D AndroidRuntime: Shutting down VM
+12-31 14:40:34.987  8081  8081 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 14:40:34.994  8081  8081 I AndroidRuntime: Using default boot image
+12-31 14:40:34.994  8081  8081 I AndroidRuntime: Leaving lock profiling enabled
+12-31 14:40:35.163  8081  8081 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 14:40:35.261  8081  8081 D AndroidRuntime: Shutting down VM
+12-31 14:40:40.059   526   624 W InputDispatcher: channel 'd29fd01 InputMethod (server)' ~ Consumer closed input channel or an error occurred.  events=0x9
+12-31 14:40:40.059   526   624 E InputDispatcher: channel 'd29fd01 InputMethod (server)' ~ Channel is unrecoverably broken and will be disposed!
+12-31 14:40:40.059   526   839 I WindowManager: WIN DEATH: Window{d29fd01 u0 InputMethod}
+12-31 14:40:40.059   526   839 W InputDispatcher: Attempted to unregister already unregistered input channel 'd29fd01 InputMethod (server)'
+12-31 14:40:40.060   526  2396 I ActivityManager: Process com.urujlabs.thumbolt (pid 7914) has died: vis BFGS
+12-31 14:40:40.062   526   526 W InputMethodManagerService: Session failed to close due to remote exception
+12-31 14:40:40.062   526   526 W InputMethodManagerService: android.os.DeadObjectException
+12-31 14:40:40.062   526   526 W InputMethodManagerService: 	at android.os.BinderProxy.transactNative(Native Method)
+12-31 14:40:40.062   526   526 W InputMethodManagerService: 	at android.os.BinderProxy.transact(BinderProxy.java:540)
+12-31 14:40:40.062   526   526 W InputMethodManagerService: 	at com.android.internal.view.IInputMethodSession$Stub$Proxy.finishSession(IInputMethodSession.java:432)
+12-31 14:40:40.062   526   526 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodManagerService.finishSessionLocked(InputMethodManagerService.java:2708)
+12-31 14:40:40.062   526   526 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodManagerService.clearClientSessionLocked(InputMethodManagerService.java:2699)
+12-31 14:40:40.062   526   526 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodManagerService.clearCurMethodLocked(InputMethodManagerService.java:2726)
+12-31 14:40:40.062   526   526 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodManagerService.onServiceDisconnected(InputMethodManagerService.java:2755)
+12-31 14:40:40.062   526   526 W InputMethodManagerService: 	at android.app.LoadedApk$ServiceDispatcher.doDeath(LoadedApk.java:1973)
+12-31 14:40:40.062   526   526 W InputMethodManagerService: 	at android.app.LoadedApk$ServiceDispatcher$RunConnection.run(LoadedApk.java:1988)
+12-31 14:40:40.062   526   526 W InputMethodManagerService: 	at android.os.Handler.handleCallback(Handler.java:938)
+12-31 14:40:40.062   526   526 W InputMethodManagerService: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-31 14:40:40.062   526   526 W InputMethodManagerService: 	at android.os.Looper.loop(Looper.java:223)
+12-31 14:40:40.062   526   526 W InputMethodManagerService: 	at com.android.server.SystemServer.run(SystemServer.java:622)
+12-31 14:40:40.062   526   526 W InputMethodManagerService: 	at com.android.server.SystemServer.main(SystemServer.java:408)
+12-31 14:40:40.062   526   526 W InputMethodManagerService: 	at java.lang.reflect.Method.invoke(Native Method)
+12-31 14:40:40.062   526   526 W InputMethodManagerService: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+12-31 14:40:40.062   526   526 W InputMethodManagerService: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:925)
+12-31 14:40:40.065   526  2396 W ActivityManager: Scheduling restart of crashed service com.urujlabs.thumbolt/.ime.KeyboardService in 1000ms for connection
+12-31 14:40:41.073   526   573 I ActivityManager: Start proc 8105:com.urujlabs.thumbolt/u0a167 for service {com.urujlabs.thumbolt/com.urujlabs.thumbolt.ime.KeyboardService}
+12-31 14:40:41.153   526   840 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2274) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.413} unchanged for IME proc com.urujlabs.thumbolt
+12-31 14:40:41.153   526   840 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2274) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.413} unchanged for IME proc com.urujlabs.thumbolt
+12-31 14:40:45.089   526   624 W InputDispatcher: channel 'ed6d24a InputMethod (server)' ~ Consumer closed input channel or an error occurred.  events=0x9
+12-31 14:40:45.089   526   624 E InputDispatcher: channel 'ed6d24a InputMethod (server)' ~ Channel is unrecoverably broken and will be disposed!
+12-31 14:40:45.089   526   840 I ActivityManager: Process com.urujlabs.thumbolt (pid 8105) has died: vis BFGS
+12-31 14:40:45.089   526   839 I WindowManager: WIN DEATH: Window{ed6d24a u0 InputMethod}
+12-31 14:40:45.089   526   839 W InputDispatcher: Attempted to unregister already unregistered input channel 'ed6d24a InputMethod (server)'
+12-31 14:40:45.092   526   526 W InputMethodManagerService: Session failed to close due to remote exception
+12-31 14:40:45.092   526   526 W InputMethodManagerService: android.os.DeadObjectException
+12-31 14:40:45.092   526   526 W InputMethodManagerService: 	at android.os.BinderProxy.transactNative(Native Method)
+12-31 14:40:45.092   526   526 W InputMethodManagerService: 	at android.os.BinderProxy.transact(BinderProxy.java:540)
+12-31 14:40:45.092   526   526 W InputMethodManagerService: 	at com.android.internal.view.IInputMethodSession$Stub$Proxy.finishSession(IInputMethodSession.java:432)
+12-31 14:40:45.092   526   526 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodManagerService.finishSessionLocked(InputMethodManagerService.java:2708)
+12-31 14:40:45.092   526   526 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodManagerService.clearClientSessionLocked(InputMethodManagerService.java:2699)
+12-31 14:40:45.092   526   526 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodManagerService.clearCurMethodLocked(InputMethodManagerService.java:2726)
+12-31 14:40:45.092   526   526 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodManagerService.onServiceDisconnected(InputMethodManagerService.java:2755)
+12-31 14:40:45.092   526   526 W InputMethodManagerService: 	at android.app.LoadedApk$ServiceDispatcher.doDeath(LoadedApk.java:1973)
+12-31 14:40:45.092   526   526 W InputMethodManagerService: 	at android.app.LoadedApk$ServiceDispatcher$RunConnection.run(LoadedApk.java:1988)
+12-31 14:40:45.092   526   526 W InputMethodManagerService: 	at android.os.Handler.handleCallback(Handler.java:938)
+12-31 14:40:45.092   526   526 W InputMethodManagerService: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-31 14:40:45.092   526   526 W InputMethodManagerService: 	at android.os.Looper.loop(Looper.java:223)
+12-31 14:40:45.092   526   526 W InputMethodManagerService: 	at com.android.server.SystemServer.run(SystemServer.java:622)
+12-31 14:40:45.092   526   526 W InputMethodManagerService: 	at com.android.server.SystemServer.main(SystemServer.java:408)
+12-31 14:40:45.092   526   526 W InputMethodManagerService: 	at java.lang.reflect.Method.invoke(Native Method)
+12-31 14:40:45.092   526   526 W InputMethodManagerService: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+12-31 14:40:45.092   526   526 W InputMethodManagerService: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:925)
+12-31 14:40:45.094   526   840 W ActivityManager: Scheduling restart of crashed service com.urujlabs.thumbolt/.ime.KeyboardService in 4000ms for connection
+12-31 14:40:49.104   526   573 I ActivityManager: Start proc 8151:com.urujlabs.thumbolt/u0a167 for service {com.urujlabs.thumbolt/com.urujlabs.thumbolt.ime.KeyboardService}
+12-31 14:40:49.177   526  2396 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2274) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.413} unchanged for IME proc com.urujlabs.thumbolt
+12-31 14:40:49.177   526  2396 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2274) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.413} unchanged for IME proc com.urujlabs.thumbolt
+12-31 14:40:53.121   526   624 W InputDispatcher: channel 'b5ce47c InputMethod (server)' ~ Consumer closed input channel or an error occurred.  events=0x9
+12-31 14:40:53.121   526   624 E InputDispatcher: channel 'b5ce47c InputMethod (server)' ~ Channel is unrecoverably broken and will be disposed!
+12-31 14:40:53.122   526   840 I ActivityManager: Process com.urujlabs.thumbolt (pid 8151) has died: vis BFGS
+12-31 14:40:53.122   526   840 W ActivityManager: Scheduling restart of crashed service com.urujlabs.thumbolt/.ime.KeyboardService in 16000ms for connection
+12-31 14:40:53.125   526   526 W InputMethodManagerService: Session failed to close due to remote exception
+12-31 14:40:53.125   526   526 W InputMethodManagerService: android.os.DeadObjectException
+12-31 14:40:53.125   526   526 W InputMethodManagerService: 	at android.os.BinderProxy.transactNative(Native Method)
+12-31 14:40:53.125   526   526 W InputMethodManagerService: 	at android.os.BinderProxy.transact(BinderProxy.java:540)
+12-31 14:40:53.125   526   526 W InputMethodManagerService: 	at com.android.internal.view.IInputMethodSession$Stub$Proxy.finishSession(IInputMethodSession.java:432)
+12-31 14:40:53.125   526   526 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodManagerService.finishSessionLocked(InputMethodManagerService.java:2708)
+12-31 14:40:53.125   526   526 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodManagerService.clearClientSessionLocked(InputMethodManagerService.java:2699)
+12-31 14:40:53.125   526   526 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodManagerService.clearCurMethodLocked(InputMethodManagerService.java:2726)
+12-31 14:40:53.125   526   526 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodManagerService.onServiceDisconnected(InputMethodManagerService.java:2755)
+12-31 14:40:53.125   526   526 W InputMethodManagerService: 	at android.app.LoadedApk$ServiceDispatcher.doDeath(LoadedApk.java:1973)
+12-31 14:40:53.125   526   526 W InputMethodManagerService: 	at android.app.LoadedApk$ServiceDispatcher$RunConnection.run(LoadedApk.java:1988)
+12-31 14:40:53.125   526   526 W InputMethodManagerService: 	at android.os.Handler.handleCallback(Handler.java:938)
+12-31 14:40:53.125   526   526 W InputMethodManagerService: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-31 14:40:53.125   526   526 W InputMethodManagerService: 	at android.os.Looper.loop(Looper.java:223)
+12-31 14:40:53.125   526   526 W InputMethodManagerService: 	at com.android.server.SystemServer.run(SystemServer.java:622)
+12-31 14:40:53.125   526   526 W InputMethodManagerService: 	at com.android.server.SystemServer.main(SystemServer.java:408)
+12-31 14:40:53.125   526   526 W InputMethodManagerService: 	at java.lang.reflect.Method.invoke(Native Method)
+12-31 14:40:53.125   526   526 W InputMethodManagerService: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+12-31 14:40:53.125   526   526 W InputMethodManagerService: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:925)
+12-31 14:40:53.125   526  2263 I WindowManager: WIN DEATH: Window{b5ce47c u0 InputMethod}
+12-31 14:40:53.125   526  2263 W InputDispatcher: Attempted to unregister already unregistered input channel 'b5ce47c InputMethod (server)'
+12-31 14:40:57.219   526   572 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10167 user=-1: installPackageLI
+12-31 14:40:57.219   526   572 I ActivityManager:   Force stopping service ServiceRecord{e487da3 u0 com.urujlabs.thumbolt/.ime.KeyboardService}
+12-31 14:40:57.219   526   588 I PackageManager: Update package com.urujlabs.thumbolt code path from /data/app/~~WCu-K_Yt9Qr_bBQVQP40Mw==/com.urujlabs.thumbolt-wmLThYDpHOcXjpegKCcOyQ== to /data/app/~~QB_6dSHNw8DsMnlzWUbo3w==/com.urujlabs.thumbolt-fxaTzJEilj7DZbWQ8JomtQ==; Retain data and using new
+12-31 14:40:57.219   526   588 I PackageManager: Update package com.urujlabs.thumbolt resource path from /data/app/~~WCu-K_Yt9Qr_bBQVQP40Mw==/com.urujlabs.thumbolt-wmLThYDpHOcXjpegKCcOyQ== to /data/app/~~QB_6dSHNw8DsMnlzWUbo3w==/com.urujlabs.thumbolt-fxaTzJEilj7DZbWQ8JomtQ==; Retain data and using new
+12-31 14:40:57.236   526   588 I PackageDexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/~~QB_6dSHNw8DsMnlzWUbo3w==/com.urujlabs.thumbolt-fxaTzJEilj7DZbWQ8JomtQ==/base.apk pkg=com.urujlabs.thumbolt isa=x86_64 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/~~QB_6dSHNw8DsMnlzWUbo3w==/com.urujlabs.thumbolt-fxaTzJEilj7DZbWQ8JomtQ==/oat classLoaderContext=PCL[]{}
+12-31 14:40:57.237   452   548 V installd: DexInv: --- BEGIN '/data/app/~~QB_6dSHNw8DsMnlzWUbo3w==/com.urujlabs.thumbolt-fxaTzJEilj7DZbWQ8JomtQ==/base.apk' ---
+12-31 14:40:57.246  8207  8207 I dex2oat32: /apex/com.android.art/bin/dex2oat32 --input-vdex-fd=-1 --output-vdex-fd=9 --updatable-bcp-packages-file=/system/etc/updatable-bcp-packages.txt --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=speed-profile --classpath-dir=/data/app/~~QB_6dSHNw8DsMnlzWUbo3w==/com.urujlabs.thumbolt-fxaTzJEilj7DZbWQ8JomtQ== --class-loader-context=PCL[]{} --generate-mini-debug-info --compact-dex-level=none --compilation-reason=install
+12-31 14:40:57.428   452   548 V installd: DexInv: --- END '/data/app/~~QB_6dSHNw8DsMnlzWUbo3w==/com.urujlabs.thumbolt-fxaTzJEilj7DZbWQ8JomtQ==/base.apk' (success) ---
+12-31 14:40:57.432   526   588 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10167 user=0: pkg removed
+12-31 14:40:57.436  2037  2037 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.urujlabs.thumbolt. Reason: package android.intent.action.PACKAGE_REMOVED
+12-31 14:40:57.440  1756  1756 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) }
+12-31 14:40:57.440   526   572 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-31 14:40:57.440   526   572 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-31 14:40:57.440   526   572 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-31 14:40:57.440   526   572 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+12-31 14:40:57.440   526   572 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-31 14:40:57.440   526   572 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-31 14:40:57.440   526   572 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-31 14:40:57.442   526   572 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-31 14:40:57.442  2037  2037 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.urujlabs.thumbolt. Reason: package android.intent.action.PACKAGE_ADDED
+12-31 14:40:57.442   526   572 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-31 14:40:57.444  1756  1756 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) }
+12-31 14:40:57.444   742   742 D AvrcpMediaPlayerList: Name of package changed: com.urujlabs.thumbolt
+12-31 14:40:57.485  1756  1756 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) }
+12-31 14:40:57.487   526   572 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-31 14:40:57.487   526   572 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-31 14:40:57.487   526   572 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-31 14:40:57.487   526   572 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-31 14:40:57.506   526   571 W InputMethodManagerService: Illegal subtype state: old subtype = null, new subtype = android.view.inputmethod.InputMethodSubtype@129f21f2
+12-31 14:40:57.571  1456  8278 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-31 14:40:57.585  1456  8272 I FontsPackageChangeOp: Package com.urujlabs.thumbolt has no metadata
+12-31 14:40:57.632  1456  8278 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://QdrZ7WSs_Y_Dq7dNMPOQXfX4FWAt9Kb6VChgn8snL-Z0tDev_COaYubvEk226BlLzM3yHIpqvcR0Xq1jfWMGJA==@com.urujlabs.thumbolt/ was not found. Marking affiliation data as stale...
+12-31 14:40:57.666  1456  8280 W SQLiteLog: (28) double-quoted string literal: "com.urujlabs.thumbolt"
+12-31 14:41:04.498   526   561 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10167 user=0: from pid 8335
+12-31 14:41:04.524  1522  1522 I GoogleInputMethodService: GoogleInputMethodService.initializeKeyboardTheme():1171 Apply keyboard theme: theme_border_stylesheet_googleblue_materiallight_assets:theme_package_metadata_google_blue_light.binarypb_port
+12-31 14:41:04.530  1522  1522 I GoogleInputMethodService: GoogleInputMethodService.initializeKeyboardTheme():1171 Apply keyboard theme: theme_border_stylesheet_googleblue_materiallight_assets:theme_package_metadata_google_blue_light.binarypb_port
+12-31 14:41:04.602   526  2392 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2274) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.413} unchanged for IME proc com.google.android.inputmethod.latin
+12-31 14:41:04.668  1522  1522 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.urujlabs.thumbolt.test : Type = Text : Learning = Enable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : NoPersonalizedLearning = Disable : AutoStartVoiceInput = Disable, IncognitoMode = false
+12-31 14:41:05.245  1522  1522 I InlineSuggestionCandidateViewController: InlineSuggestionCandidateViewController.initializeAppToRightBoundaryRatio():343 Phenotype Inline app to ratio list is empty. Use default list.
