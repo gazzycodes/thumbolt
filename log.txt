@@ -1,0 +1,400 @@
+12-31 14:36:34.513  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:34.622  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:34.622  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:34.769  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:34.770  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:34.874  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:34.874  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:35.074  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:35.074  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:35.193  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:35.194  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:35.385  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:35.391  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:35.646  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:35.657  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:35.882  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:35.884  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:36.126  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:36.127  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:36.275  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:36.275  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:36.466  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:36.467  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:36.598  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:36.608  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:36.775  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:36.775  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:36.916  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:36.917  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:37.163  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:37.164  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:37.367  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:37.370  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:37.543  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:37.551  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:37.764  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:37.768  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:37.918  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:37.922  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:38.072  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:38.073  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:38.271  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:38.271  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:38.544  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:38.548  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:38.727  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:38.738  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:38.890  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:38.892  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:39.041  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:39.043  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:39.168  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:39.169  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:39.361  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:39.363  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:39.541  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:39.543  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:39.719  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:39.724  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:39.892  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:39.904  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:40.143  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:40.144  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:40.217  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:40.229  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:40.462  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:40.470  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:40.634  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:40.635  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:40.775  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:40.784  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:40.967  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:40.968  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:41.123  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:41.132  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:41.299  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:41.300  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:41.495  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:41.495  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:41.691  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:41.694  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:41.840  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:41.840  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:41.964  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:41.967  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:42.140  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:42.143  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:42.266  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:42.267  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:42.479  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:42.480  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:42.673  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:42.674  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:42.844  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:42.845  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:43.175  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:43.177  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:43.296  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:43.297  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:43.500  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:43.502  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:43.700  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:43.700  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:43.919  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:43.919  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:44.094  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:44.095  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:44.288  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:44.290  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:44.466  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:44.486  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:44.653  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:44.664  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:44.836  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:44.846  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:44.944  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:44.950  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:45.137  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:45.137  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:45.294  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:45.305  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:45.483  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:45.488  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:45.611  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:45.620  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:45.780  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:45.782  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:45.965  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:45.969  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:46.123  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:46.124  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:46.238  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:46.239  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:46.345  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:46.346  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:46.479  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:46.509  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:46.673  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:46.676  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:46.765  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:46.781  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:46.961  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:46.961  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:47.172  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:47.186  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:47.332  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:47.339  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:47.567  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:47.571  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:47.725  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:47.726  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:47.965  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:47.966  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:48.113  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:48.117  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:48.285  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:48.302  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:48.487  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:48.488  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:48.752  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:48.753  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:48.914  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:48.914  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:49.146  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:49.195  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:49.336  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:49.340  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:49.530  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:49.531  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:49.709  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:49.716  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:49.823  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:49.825  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:50.032  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:50.048  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:50.226  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:50.253  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:50.407  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:50.408  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:50.696  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:50.697  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:50.882  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:50.882  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:51.008  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:51.029  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:51.248  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:51.249  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:51.389  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:51.396  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:51.578  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:51.590  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:51.757  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:51.758  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:51.874  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:51.881  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:52.160  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:52.163  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:52.363  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:52.365  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:52.580  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:52.588  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:52.766  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:52.779  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:52.935  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:52.935  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:53.141  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:53.142  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:53.371  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:53.379  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:53.481  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:53.483  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:53.686  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:53.687  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:53.871  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:53.919  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:54.106  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:54.106  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:54.363  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:54.385  1961  2050 I chatty  : uid=1000(system) InputDispatcher identical 3 lines
+12-31 14:36:54.391  1961  2050 V InputDispatcher: Asynchronous input event injection succeeded.
+12-31 14:36:55.040  3732  3753 I E2E     :   ok    138 wild touches, still standing
+12-31 14:36:55.110  3732  3753 I E2E     :   ok    no finger left behind
+12-31 14:36:55.429  3732  3753 I E2E     : memory: TOTAL   146260   126096    11064        0   123064   110267    12796
+12-31 14:36:55.430  3732  3753 I E2E     : ALL GOOD
+12-31 14:36:55.465  1961  8710 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10116 user=0: finished inst
+12-31 14:36:55.465  1961  8710 I ActivityManager: Killing 3732:com.urujlabs.thumbolt/u0a116 (adj 0): stop com.urujlabs.thumbolt
+12-31 14:36:55.470  3718  3718 D AndroidRuntime: Shutting down VM
+12-31 14:36:55.478  1961  8710 W ActivityManager: Scheduling restart of crashed service com.urujlabs.thumbolt/.ime.KeyboardService in 1000ms
+12-31 14:36:55.478  1961  8710 W ActivityTaskManager: Force removing ActivityRecord{a5b1955 u0 com.urujlabs.thumbolt/.ui.MainActivity t7 f}: app died, no saved state
+12-31 14:36:55.490  1961  8710 I ActivityManager:   Force stopping service ServiceRecord{be1af02 u0 com.urujlabs.thumbolt/.ime.KeyboardService}
+12-31 14:36:55.612  1961  2050 W InputDispatcher: channel 'e3416ca InputMethod (server)' ~ Consumer closed input channel or an error occurred.  events=0x9
+12-31 14:36:55.612  1961  2050 E InputDispatcher: channel 'e3416ca InputMethod (server)' ~ Channel is unrecoverably broken and will be disposed!
+12-31 14:36:55.622  1961  1979 I WindowManager: WIN DEATH: Window{e3416ca u0 InputMethod}
+12-31 14:36:55.622  1961  1979 W InputDispatcher: Attempted to unregister already unregistered input channel 'e3416ca InputMethod (server)'
+12-31 14:36:55.638  1961  2218 E InputDispatcher: Window handle Window{e3416ca u0 InputMethod} has no registered input channel
+12-31 14:36:55.660  1961  8710 E InputDispatcher: Window handle Window{e3416ca u0 InputMethod} has no registered input channel
+12-31 14:36:57.876  1961  8710 I ActivityManager: Force stopping com.urujlabs.thumbolt.test appid=10117 user=0: from pid 8895
+12-31 14:36:57.877  1961  8710 I ActivityManager: Killing 3788:com.urujlabs.thumbolt.test/u0a117 (adj 0): stop com.urujlabs.thumbolt.test
+12-31 14:36:57.878  1961  8710 W ActivityTaskManager: Force removing ActivityRecord{29caf80 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity t6 f}: app died, no saved state
+12-31 14:36:57.982  1961  8710 W InputMethodManagerService: Got RemoteException sending setActive(false) notification to pid 3788 uid 10117
+12-31 14:36:58.024  8898  8898 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 14:36:58.026  8898  8898 I AndroidRuntime: Using default boot image
+12-31 14:36:58.026  8898  8898 I AndroidRuntime: Leaving lock profiling enabled
+12-31 14:36:58.107  8898  8898 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 14:36:58.124  8898  8898 D AndroidRuntime: Shutting down VM
+12-31 14:36:58.128  1961  1982 D AutofillManagerService: Close system dialogs
+12-31 14:36:58.156  1961  1983 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.android.launcher3/.Launcher (has extras)} from uid 0
+12-31 14:37:00.298  1961  2065 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity} from uid 2000
+12-31 14:37:00.403  1961  1992 I ActivityManager: Start proc 8917:com.urujlabs.thumbolt.test/u0a117 for activity {com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}
+12-31 14:37:00.619  1961  8900 W ActivityTaskManager: getTaskSnapshot: taskId=6 not found
+12-31 14:37:00.650  8917  8917 W RenderThread: type=1400 audit(0.0:55): avc: denied { write } for name="property_service" dev="tmpfs" ino=7989 scontext=u:r:untrusted_app:s0:c117,c256,c512,c768 tcontext=u:object_r:property_socket:s0 tclass=sock_file permissive=0 app=com.urujlabs.thumbolt.test
+12-31 14:37:00.744  8917  8917 I E2E     : field made, again=false
+12-31 14:37:01.297  1961  1992 I ActivityManager: Start proc 8945:com.urujlabs.thumbolt/u0a116 for service {com.urujlabs.thumbolt/com.urujlabs.thumbolt.ime.KeyboardService}
+12-31 14:37:01.328  1961  1990 I ActivityTaskManager: Displayed com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity: +975ms
+12-31 14:37:01.449  8945  8945 I chatty  : uid=10116(com.urujlabs.thumbolt) identical 1 line
+12-31 14:37:01.710  8945  8945 W RenderThread: type=1400 audit(0.0:56): avc: denied { write } for name="property_service" dev="tmpfs" ino=7989 scontext=u:r:untrusted_app:s0:c116,c256,c512,c768 tcontext=u:object_r:property_socket:s0 tclass=sock_file permissive=0 app=com.urujlabs.thumbolt
+12-31 14:37:08.606  9019  9019 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 14:37:08.607  9019  9019 I AndroidRuntime: Using default boot image
+12-31 14:37:08.607  9019  9019 I AndroidRuntime: Leaving lock profiling enabled
+12-31 14:37:08.651  9019  9019 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 14:37:08.656  9019  9019 D AndroidRuntime: Shutting down VM
+12-31 14:37:11.722  9033  9033 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 14:37:11.723  9033  9033 I AndroidRuntime: Using default boot image
+12-31 14:37:11.723  9033  9033 I AndroidRuntime: Leaving lock profiling enabled
+12-31 14:37:11.767  9033  9033 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 14:37:11.773  9033  9033 D AndroidRuntime: Shutting down VM
+12-31 14:37:11.966  9049  9049 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 14:37:11.968  9049  9049 I AndroidRuntime: Using default boot image
+12-31 14:37:11.968  9049  9049 I AndroidRuntime: Leaving lock profiling enabled
+12-31 14:37:12.098  9049  9049 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 14:37:12.216  9049  9049 D AndroidRuntime: Shutting down VM
+12-31 14:37:12.385  9064  9064 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 14:37:12.386  9064  9064 I AndroidRuntime: Using default boot image
+12-31 14:37:12.386  9064  9064 I AndroidRuntime: Leaving lock profiling enabled
+12-31 14:37:12.583  9064  9064 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 14:37:12.680  9064  9064 D AndroidRuntime: Shutting down VM
+12-31 14:37:12.861  9079  9079 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 14:37:12.862  9079  9079 I AndroidRuntime: Using default boot image
+12-31 14:37:12.862  9079  9079 I AndroidRuntime: Leaving lock profiling enabled
+12-31 14:37:12.926  9079  9079 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 14:37:13.037  9079  9079 D AndroidRuntime: Shutting down VM
+12-31 14:37:13.305  9094  9094 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 14:37:13.307  9094  9094 I AndroidRuntime: Using default boot image
+12-31 14:37:13.307  9094  9094 I AndroidRuntime: Leaving lock profiling enabled
+12-31 14:37:13.576  9094  9094 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 14:37:13.622  9094  9094 D AndroidRuntime: Shutting down VM
+12-31 14:37:13.987  9110  9110 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 14:37:13.992  9110  9110 I AndroidRuntime: Using default boot image
+12-31 14:37:13.992  9110  9110 I AndroidRuntime: Leaving lock profiling enabled
+12-31 14:37:14.154  9110  9110 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 14:37:14.284  9110  9110 D AndroidRuntime: Shutting down VM
+12-31 14:37:14.454  9125  9125 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 14:37:14.455  9125  9125 I AndroidRuntime: Using default boot image
+12-31 14:37:14.455  9125  9125 I AndroidRuntime: Leaving lock profiling enabled
+12-31 14:37:14.576  9125  9125 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 14:37:14.684  9125  9125 D AndroidRuntime: Shutting down VM
+12-31 14:37:19.010  1961  2050 W InputDispatcher: channel 'bd5b555 InputMethod (server)' ~ Consumer closed input channel or an error occurred.  events=0x9
+12-31 14:37:19.010  1961  2050 E InputDispatcher: channel 'bd5b555 InputMethod (server)' ~ Channel is unrecoverably broken and will be disposed!
+12-31 14:37:19.011  1961  8900 I ActivityManager: Process com.urujlabs.thumbolt (pid 8945) has died: vis FGSL
+12-31 14:37:19.015  1961  2223 I WindowManager: WIN DEATH: Window{bd5b555 u0 InputMethod}
+12-31 14:37:19.015  1961  2223 W InputDispatcher: Attempted to unregister already unregistered input channel 'bd5b555 InputMethod (server)'
+12-31 14:37:19.019  1961  1961 W InputMethodManagerService: Session failed to close due to remote exception
+12-31 14:37:19.019  1961  1961 W InputMethodManagerService: android.os.DeadObjectException
+12-31 14:37:19.019  1961  1961 W InputMethodManagerService: 	at android.os.BinderProxy.transactNative(Native Method)
+12-31 14:37:19.019  1961  1961 W InputMethodManagerService: 	at android.os.BinderProxy.transact(BinderProxy.java:510)
+12-31 14:37:19.019  1961  1961 W InputMethodManagerService: 	at com.android.internal.view.IInputMethodSession$Stub$Proxy.finishSession(IInputMethodSession.java:419)
+12-31 14:37:19.019  1961  1961 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodManagerService.finishSessionLocked(InputMethodManagerService.java:2333)
+12-31 14:37:19.019  1961  1961 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodManagerService.clearClientSessionLocked(InputMethodManagerService.java:2324)
+12-31 14:37:19.019  1961  1961 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodManagerService.clearCurMethodLocked(InputMethodManagerService.java:2351)
+12-31 14:37:19.019  1961  1961 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodManagerService.onServiceDisconnected(InputMethodManagerService.java:2378)
+12-31 14:37:19.019  1961  1961 W InputMethodManagerService: 	at android.app.LoadedApk$ServiceDispatcher.doDeath(LoadedApk.java:1967)
+12-31 14:37:19.019  1961  1961 W InputMethodManagerService: 	at android.app.LoadedApk$ServiceDispatcher$RunConnection.run(LoadedApk.java:1982)
+12-31 14:37:19.019  1961  1961 W InputMethodManagerService: 	at android.os.Handler.handleCallback(Handler.java:883)
+12-31 14:37:19.019  1961  1961 W InputMethodManagerService: 	at android.os.Handler.dispatchMessage(Handler.java:100)
+12-31 14:37:19.019  1961  1961 W InputMethodManagerService: 	at android.os.Looper.loop(Looper.java:214)
+12-31 14:37:19.019  1961  1961 W InputMethodManagerService: 	at com.android.server.SystemServer.run(SystemServer.java:541)
+12-31 14:37:19.019  1961  1961 W InputMethodManagerService: 	at com.android.server.SystemServer.main(SystemServer.java:349)
+12-31 14:37:19.019  1961  1961 W InputMethodManagerService: 	at java.lang.reflect.Method.invoke(Native Method)
+12-31 14:37:19.019  1961  1961 W InputMethodManagerService: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:492)
+12-31 14:37:19.019  1961  1961 W InputMethodManagerService: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:908)
+12-31 14:37:19.021  1961  2223 E InputDispatcher: Window handle Window{bd5b555 u0 InputMethod} has no registered input channel
+12-31 14:37:19.040  1961  8900 W ActivityManager: Scheduling restart of crashed service com.urujlabs.thumbolt/.ime.KeyboardService in 1000ms
+12-31 14:37:20.056  1961  1992 I ActivityManager: Start proc 9148:com.urujlabs.thumbolt/u0a116 for service {com.urujlabs.thumbolt/com.urujlabs.thumbolt.ime.KeyboardService}
+12-31 14:37:20.080  9148  9148 I chatty  : uid=10116(com.urujlabs.thumbolt) identical 1 line
+12-31 14:37:20.240  9148  9148 W RenderThread: type=1400 audit(0.0:57): avc: denied { write } for name="property_service" dev="tmpfs" ino=7989 scontext=u:r:untrusted_app:s0:c116,c256,c512,c768 tcontext=u:object_r:property_socket:s0 tclass=sock_file permissive=0 app=com.urujlabs.thumbolt
+12-31 14:37:24.049  1961  2050 W InputDispatcher: channel 'b0c8421 InputMethod (server)' ~ Consumer closed input channel or an error occurred.  events=0x9
+12-31 14:37:24.050  1961  2050 E InputDispatcher: channel 'b0c8421 InputMethod (server)' ~ Channel is unrecoverably broken and will be disposed!
+12-31 14:37:24.055  1961  8329 I ActivityManager: Process com.urujlabs.thumbolt (pid 9148) has died: vis FGSL
+12-31 14:37:24.056  1961  1961 W InputMethodManagerService: Session failed to close due to remote exception
+12-31 14:37:24.056  1961  1961 W InputMethodManagerService: android.os.DeadObjectException
+12-31 14:37:24.056  1961  1961 W InputMethodManagerService: 	at android.os.BinderProxy.transactNative(Native Method)
+12-31 14:37:24.056  1961  1961 W InputMethodManagerService: 	at android.os.BinderProxy.transact(BinderProxy.java:510)
+12-31 14:37:24.056  1961  1961 W InputMethodManagerService: 	at com.android.internal.view.IInputMethodSession$Stub$Proxy.finishSession(IInputMethodSession.java:419)
+12-31 14:37:24.056  1961  1961 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodManagerService.finishSessionLocked(InputMethodManagerService.java:2333)
+12-31 14:37:24.056  1961  1961 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodManagerService.clearClientSessionLocked(InputMethodManagerService.java:2324)
+12-31 14:37:24.056  1961  1961 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodManagerService.clearCurMethodLocked(InputMethodManagerService.java:2351)
+12-31 14:37:24.056  1961  1961 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodManagerService.onServiceDisconnected(InputMethodManagerService.java:2378)
+12-31 14:37:24.056  1961  1961 W InputMethodManagerService: 	at android.app.LoadedApk$ServiceDispatcher.doDeath(LoadedApk.java:1967)
+12-31 14:37:24.056  1961  1961 W InputMethodManagerService: 	at android.app.LoadedApk$ServiceDispatcher$RunConnection.run(LoadedApk.java:1982)
+12-31 14:37:24.056  1961  1961 W InputMethodManagerService: 	at android.os.Handler.handleCallback(Handler.java:883)
+12-31 14:37:24.056  1961  1961 W InputMethodManagerService: 	at android.os.Handler.dispatchMessage(Handler.java:100)
+12-31 14:37:24.056  1961  1961 W InputMethodManagerService: 	at android.os.Looper.loop(Looper.java:214)
+12-31 14:37:24.056  1961  1961 W InputMethodManagerService: 	at com.android.server.SystemServer.run(SystemServer.java:541)
+12-31 14:37:24.056  1961  1961 W InputMethodManagerService: 	at com.android.server.SystemServer.main(SystemServer.java:349)
+12-31 14:37:24.056  1961  1961 W InputMethodManagerService: 	at java.lang.reflect.Method.invoke(Native Method)
+12-31 14:37:24.056  1961  1961 W InputMethodManagerService: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:492)
+12-31 14:37:24.056  1961  1961 W InputMethodManagerService: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:908)
+12-31 14:37:24.056  1961  8329 W ActivityManager: Scheduling restart of crashed service com.urujlabs.thumbolt/.ime.KeyboardService in 4000ms
+12-31 14:37:24.057  1961  2223 I WindowManager: WIN DEATH: Window{b0c8421 u0 InputMethod}
+12-31 14:37:24.057  1961  2223 W InputDispatcher: Attempted to unregister already unregistered input channel 'b0c8421 InputMethod (server)'
+12-31 14:37:24.078  1961  8329 E InputDispatcher: Window handle Window{b0c8421 u0 InputMethod} has no registered input channel
+12-31 14:37:28.069  1961  1992 I ActivityManager: Start proc 9189:com.urujlabs.thumbolt/u0a116 for service {com.urujlabs.thumbolt/com.urujlabs.thumbolt.ime.KeyboardService}
+12-31 14:37:28.091  9189  9189 I chatty  : uid=10116(com.urujlabs.thumbolt) identical 1 line
+12-31 14:37:28.260  9189  9189 W RenderThread: type=1400 audit(0.0:58): avc: denied { write } for name="property_service" dev="tmpfs" ino=7989 scontext=u:r:untrusted_app:s0:c116,c256,c512,c768 tcontext=u:object_r:property_socket:s0 tclass=sock_file permissive=0 app=com.urujlabs.thumbolt
+12-31 14:37:29.237  1753  1753 E SurfaceFlinger: [InputMethod#0] rejecting buffer: bufWidth=1080, bufHeight=748, front.active_legacy.{w=1080, h=1000}
+12-31 14:37:32.069  1961  2050 W InputDispatcher: channel 'ba9b23d InputMethod (server)' ~ Consumer closed input channel or an error occurred.  events=0x9
+12-31 14:37:32.070  1961  2050 E InputDispatcher: channel 'ba9b23d InputMethod (server)' ~ Channel is unrecoverably broken and will be disposed!
+12-31 14:37:32.072  1961  2823 I ActivityManager: Process com.urujlabs.thumbolt (pid 9189) has died: vis FGSL
+12-31 14:37:32.075  1961  2065 I WindowManager: WIN DEATH: Window{ba9b23d u0 InputMethod}
+12-31 14:37:32.075  1961  2065 W InputDispatcher: Attempted to unregister already unregistered input channel 'ba9b23d InputMethod (server)'
+12-31 14:37:32.076  1961  2823 W ActivityManager: Scheduling restart of crashed service com.urujlabs.thumbolt/.ime.KeyboardService in 16000ms
+12-31 14:37:32.076  1961  1961 W InputMethodManagerService: Session failed to close due to remote exception
+12-31 14:37:32.076  1961  1961 W InputMethodManagerService: android.os.DeadObjectException
+12-31 14:37:32.076  1961  1961 W InputMethodManagerService: 	at android.os.BinderProxy.transactNative(Native Method)
+12-31 14:37:32.076  1961  1961 W InputMethodManagerService: 	at android.os.BinderProxy.transact(BinderProxy.java:510)
+12-31 14:37:32.076  1961  1961 W InputMethodManagerService: 	at com.android.internal.view.IInputMethodSession$Stub$Proxy.finishSession(IInputMethodSession.java:419)
+12-31 14:37:32.076  1961  1961 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodManagerService.finishSessionLocked(InputMethodManagerService.java:2333)
+12-31 14:37:32.076  1961  1961 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodManagerService.clearClientSessionLocked(InputMethodManagerService.java:2324)
+12-31 14:37:32.076  1961  1961 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodManagerService.clearCurMethodLocked(InputMethodManagerService.java:2351)
+12-31 14:37:32.076  1961  1961 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodManagerService.onServiceDisconnected(InputMethodManagerService.java:2378)
+12-31 14:37:32.076  1961  1961 W InputMethodManagerService: 	at android.app.LoadedApk$ServiceDispatcher.doDeath(LoadedApk.java:1967)
+12-31 14:37:32.076  1961  1961 W InputMethodManagerService: 	at android.app.LoadedApk$ServiceDispatcher$RunConnection.run(LoadedApk.java:1982)
+12-31 14:37:32.076  1961  1961 W InputMethodManagerService: 	at android.os.Handler.handleCallback(Handler.java:883)
+12-31 14:37:32.076  1961  1961 W InputMethodManagerService: 	at android.os.Handler.dispatchMessage(Handler.java:100)
+12-31 14:37:32.076  1961  1961 W InputMethodManagerService: 	at android.os.Looper.loop(Looper.java:214)
+12-31 14:37:32.076  1961  1961 W InputMethodManagerService: 	at com.android.server.SystemServer.run(SystemServer.java:541)
+12-31 14:37:32.076  1961  1961 W InputMethodManagerService: 	at com.android.server.SystemServer.main(SystemServer.java:349)
+12-31 14:37:32.076  1961  1961 W InputMethodManagerService: 	at java.lang.reflect.Method.invoke(Native Method)
+12-31 14:37:32.076  1961  1961 W InputMethodManagerService: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:492)
+12-31 14:37:32.076  1961  1961 W InputMethodManagerService: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:908)
+12-31 14:37:32.086  1961  9223 E InputDispatcher: Window handle Window{ba9b23d u0 InputMethod} has no registered input channel
+12-31 14:37:36.133  1961  1991 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10116 user=-1: installPackageLI
+12-31 14:37:36.133  1961  1991 I ActivityManager:   Force stopping service ServiceRecord{81a28b0 u0 com.urujlabs.thumbolt/.ime.KeyboardService}
+12-31 14:37:36.134  1961  2003 I PackageManager: Update package com.urujlabs.thumbolt code path from /data/app/com.urujlabs.thumbolt-wsRiX8UX6zzrgKISiUFzdg== to /data/app/com.urujlabs.thumbolt-YNjxfkJoOC7DNA0Ail0ivg==; Retain data and using new
+12-31 14:37:36.134  1961  2003 I PackageManager: Update package com.urujlabs.thumbolt resource path from /data/app/com.urujlabs.thumbolt-wsRiX8UX6zzrgKISiUFzdg== to /data/app/com.urujlabs.thumbolt-YNjxfkJoOC7DNA0Ail0ivg==; Retain data and using new
+12-31 14:37:36.160  1961  2003 I PackageManager.DexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/com.urujlabs.thumbolt-YNjxfkJoOC7DNA0Ail0ivg==/base.apk pkg=com.urujlabs.thumbolt isa=x86_64 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/com.urujlabs.thumbolt-YNjxfkJoOC7DNA0Ail0ivg==/oat classLoaderContext=PCL[]
+12-31 14:37:36.161  1799  2644 V installd: DexInv: --- BEGIN '/data/app/com.urujlabs.thumbolt-YNjxfkJoOC7DNA0Ail0ivg==/base.apk' ---
+12-31 14:37:36.176  9239  9239 I dex2oat : /apex/com.android.runtime/bin/dex2oat --input-vdex-fd=-1 --output-vdex-fd=10 --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=speed-profile --classpath-dir=/data/app/com.urujlabs.thumbolt-YNjxfkJoOC7DNA0Ail0ivg== --class-loader-context=PCL[] --generate-mini-debug-info --compact-dex-level=none --compilation-reason=install
+12-31 14:37:36.860  1799  2644 V installd: DexInv: --- END '/data/app/com.urujlabs.thumbolt-YNjxfkJoOC7DNA0Ail0ivg==/base.apk' (success) ---
+12-31 14:37:36.865  1961  2003 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10116 user=0: pkg removed
+12-31 14:37:36.877  1961  1991 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.android.gallery3d/.app.PackagesMonitor
+12-31 14:37:36.877  1961  1991 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-31 14:37:36.877  1961  1991 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.android.packageinstaller/.PackageInstalledReceiver
+12-31 14:37:36.887  1961  1991 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.android.gallery3d/.app.PackagesMonitor
+12-31 14:37:36.887  1961  1991 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-31 14:37:36.887  1961  1991 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-31 14:37:36.919  1961  1990 W InputMethodManagerService: Illegal subtype state: old subtype = null, new subtype = android.view.inputmethod.InputMethodSubtype@129f21f2
+12-31 14:37:43.938  1961  2223 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10116 user=0: from pid 9268
+12-31 14:37:44.065  2455  2455 W RichInputMethodSubtype: Can't find emoji subtype
+12-31 14:37:44.065  2455  2455 W RichInputMethodSubtype: No input method subtype found; returning dummy subtype: Multi-lingual subtype: android.view.inputmethod.InputMethodSubtype@d78b2ed0, zz
