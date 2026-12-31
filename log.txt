@@ -1,0 +1,48 @@
+12-31 09:12:26.898  1704  1731 V BackupManagerService: restoreAtInstall pkg=com.urujlabs.thumbolt.pairtest token=2 restoreSet=0
+12-31 09:12:26.923  1704  1715 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt.pairtest flg=0x4000010 (has extras) } to com.svox.pico/.VoiceDataInstallerReceiver
+12-31 09:12:26.954  1976  1976 D ImsResolver: maybeAddedImsService, packageName: com.urujlabs.thumbolt.pairtest
+12-31 09:12:33.103  3101  3101 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 09:12:33.140  3101  3101 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-31 09:12:33.143  1704  2371 I ActivityManager: Force stopping com.urujlabs.thumbolt.pairtest appid=10066 user=0: start instr
+12-31 09:12:33.154  1704  2371 I ActivityManager: Start proc 3111:com.urujlabs.thumbolt.pairtest/u0a66 for added application com.urujlabs.thumbolt.pairtest
+12-31 09:12:33.182  1704  1715 D VoldConnector: SND -> {34 volume mkdirs /storage/emulated/0/Android/data/com.urujlabs.thumbolt.pairtest/files/}
+12-31 09:12:33.195  3111  3128 I E2E     : Android 26, 0.210
+12-31 09:12:33.308  3138  3138 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 09:12:33.345  3138  3138 D AndroidRuntime: Calling main entry com.android.commands.ime.Ime
+12-31 09:12:33.347  3138  3138 D AndroidRuntime: Shutting down VM
+12-31 09:12:33.458  3148  3148 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 09:12:33.494  3148  3148 D AndroidRuntime: Calling main entry com.android.commands.ime.Ime
+12-31 09:12:33.496  3148  3148 D AndroidRuntime: Shutting down VM
+12-31 09:12:33.509  1704  1715 I ActivityManager: Start proc 3157:com.urujlabs.thumbolt/u0a65 for service com.urujlabs.thumbolt/.ime.KeyboardService
+12-31 09:12:34.218  3111  3128 I E2E     : - without LinkWand
+12-31 09:12:34.219  1704  2024 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10066
+12-31 09:12:34.236  3111  3111 I E2E     : field made, again=false
+12-31 09:12:34.879  1704  1726 I ActivityManager: Displayed com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity: +629ms
+12-31 09:12:35.205  1436  2010 E SurfaceFlinger: Failed to find layer (Splash Screen com.urujlabs.thumbolt.pairtest#0) in layer parent (no-parent).
+12-31 09:12:37.410  1704  3202 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10066
+12-31 09:12:39.669  3111  3128 I E2E     :   ok    the menu opens
+12-31 09:12:39.705  3111  3128 I E2E     :   ok    nothing about a PC in it
+12-31 09:12:40.193  1704  3202 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10066
+12-31 09:12:43.340  3111  3128 I E2E     :   ok    copying is just copying
+12-31 09:12:43.341  3111  3128 I E2E     : - LinkWand is there, no PC yet
+12-31 09:12:43.442  3215  3215 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 09:12:43.479  3215  3215 D AndroidRuntime: Calling main entry com.android.commands.pm.Pm
+12-31 09:12:43.544  3215  3215 I AndroidRuntime: VM exiting with result code 1.
+12-31 09:12:43.554  3111  3128 I E2E     :         , LinkWand ?
+12-31 09:12:43.655  3232  3232 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 09:12:43.690  3232  3232 D AndroidRuntime: Calling main entry com.android.commands.pm.Pm
+12-31 09:12:43.692  3232  3232 I AndroidRuntime: VM exiting with result code 1.
+12-31 09:12:43.704  1704  1716 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10066
+12-31 09:12:49.842  3111  3128 I E2E     :   ok    nothing goes anywhere
+12-31 09:12:49.860  3111  3128 I E2E     :   ok    the keyboard doesn't mind
+12-31 09:12:49.861  1704  1887 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10066
+12-31 09:12:52.127  3111  3128 I E2E     :   FAIL  its switch is in the menu now, and on
+12-31 09:12:52.597  3111  3128 I E2E     : - a PC
+12-31 09:12:52.608  1704  2371 I ActivityManager: START u0 {act=android.intent.action.VIEW dat=linkwand://pair?v=1&s=zzflQrAS90fDTYcBl0wNNw&f=PhNn0vaHWCSC_OEW2N8lbn6GS1riLDsM-jVjYLH56L0&n=Test PC flg=0x10000000 pkg=com.urujlabs.linkwand} from uid 10066
+12-31 09:12:52.609  3111  3128 I E2E     :   FAIL  broke: android.content.ActivityNotFoundException: No Activity found to handle Intent { act=android.intent.action.VIEW dat=linkwand://pair?v=1&s=zzflQrAS90fDTYcBl0wNNw&f=PhNn0vaHWCSC_OEW2N8lbn6GS1riLDsM-jVjYLH56L0&n=Test PC flg=0x10000000 pkg=com.urujlabs.linkwand } [android.app.Instrumentation.checkStartActivityResult(Instrumentation.java:1936), android.app.Instrumentation.execStartActivity(Instrumentation.java:1615), android.app.ContextImpl.startActivity(ContextImpl.java:862), android.app.ContextImpl.startActivity(ContextImpl.java:839), com.urujlabs.thumbolt.PairTest.run(PairTest.java:153), com.urujlabs.thumbolt.PairTest.onStart(PairTest.java:86), android.app.Instrumentation$InstrumentationThread.run(Instrumentation.java:2074)]
+12-31 09:12:53.096  3111  3128 I E2E     : 2 PROBLEMS
+12-31 09:12:53.102  1704  2003 I ActivityManager: Force stopping com.urujlabs.thumbolt.pairtest appid=10066 user=0: finished inst
+12-31 09:12:53.103  1704  2003 I ActivityManager: Killing 3111:com.urujlabs.thumbolt.pairtest/u0a66 (adj 0): stop com.urujlabs.thumbolt.pairtest
+12-31 09:12:53.103  3101  3101 D AndroidRuntime: Shutting down VM
+12-31 09:12:53.103  1704  2003 W ActivityManager: Force removing ActivityRecord{5fdfa39 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity t5}: app died, no saved state
+12-31 09:12:53.106  1704  2003 I WindowManager: Failed to capture screenshot of Token{77187e ActivityRecord{5fdfa39 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity t5 f}} appWin=Window{659dc63 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity} drawState=4

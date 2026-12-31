@@ -1,0 +1,14 @@
+Android 26, 0.210
+- without LinkWand
+  ok    the menu opens
+  ok    nothing about a PC in it
+  ok    copying is just copying
+- LinkWand is there, no PC yet
+        , LinkWand ?
+  ok    nothing goes anywhere
+  ok    the keyboard doesn't mind
+  FAIL  its switch is in the menu now, and on
+- a PC
+  FAIL  broke: android.content.ActivityNotFoundException: No Activity found to handle Intent { act=android.intent.action.VIEW dat=linkwand://pair?v=1&s=zzflQrAS90fDTYcBl0wNNw&f=PhNn0vaHWCSC_OEW2N8lbn6GS1riLDsM-jVjYLH56L0&n=Test PC flg=0x10000000 pkg=com.urujlabs.linkwand } [android.app.Instrumentation.checkStartActivityResult(Instrumentation.java:1936), android.app.Instrumentation.execStartActivity(Instrumentation.java:1615), android.app.ContextImpl.startActivity(ContextImpl.java:862), android.app.ContextImpl.startActivity(ContextImpl.java:839), com.urujlabs.thumbolt.PairTest.run(PairTest.java:153), com.urujlabs.thumbolt.PairTest.onStart(PairTest.java:86), android.app.Instrumentation$InstrumentationThread.run(Instrumentation.java:2074)]
+2 PROBLEMS
+INSTRUMENTATION_CODE: 0
