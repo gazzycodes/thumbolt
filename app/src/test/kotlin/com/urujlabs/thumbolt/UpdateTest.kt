@@ -45,6 +45,14 @@ class UpdateTest {
         val was = JSONObject(s.backup()).apply { getJSONObject("settings").put("forget", 1_767_100_000_000L) }.toString(); assertTrue(s.restore(was)); Shots.idle(); assertTrue("$heard", "height" in heard); assertFalse("$heard", "forget" in heard)
         heard.clear(); s.set("forget", 5L); Shots.idle(); assertTrue("a real erase is still heard", "forget" in heard)
     }
+    @Test fun aDamagedBackupBreaksNothing() {
+        val o = JSONObject(lived().backup()); val x = o.getJSONObject("settings"); for (k in Settings.SPEC.keys) x.put(k, when (Settings.SPEC[k]!!.kind) { Setting.Kind.SWITCH -> "yes"; Setting.Kind.RANGE -> "tall"; Setting.Kind.CHOICE -> 7 })
+        val s = Settings(c); assertTrue(s.restore(o.toString())); val t = Settings(c);
+        for ((k, v) in Settings.SPEC) when (v.kind) { Setting.Kind.SWITCH -> t.on(k); Setting.Kind.RANGE -> assertTrue(k, t.num(k) in v.min..v.max); Setting.Kind.CHOICE -> t.pick(k) }
+        assertEquals("what was right in it still comes back", listOf("en", "hi"), t.languages)
+        for (k in listOf("languages", "shortcuts", "rows", "myLooks", "muted", "always", "money", "bottom")) x.put(k, 5); assertTrue(s.restore(o.toString())); Settings(c).let { listOf(it.languages, it.shortcuts, it.rowApps, it.mine, it.muted, it.always, it.money, it.bottom) }
+        x.put("height", 99); assertTrue(s.restore(o.toString())); assertEquals(Settings.SPEC["height"]!!.max, Settings(c).num("height"), 0.001f)
+    }
     @Test fun nothingOffersTheMoveAnyMore() {
         lived(); val a = Robolectric.buildActivity(MainActivity::class.java).setup().get()
         fun text() = all(a.window.decorView).filterIsInstance<android.widget.TextView>().joinToString("/") { it.text }

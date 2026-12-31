@@ -57,7 +57,7 @@ class Settings(context: Context, private val page: String? = null) {
     private fun setMain(k: String, v: Any) { store.edit().apply { when (v) { is Boolean -> putBoolean(k, v); is Float -> putFloat(k, v); is Int -> putInt(k, v); is Long -> putLong(k, v); else -> putString(k, v.toString()) } }.apply() }
     fun reset(of: String) { if (page != null) { for (s in ALL) if (s.page == of) follow(s.key) } else store.edit().apply { for (s in ALL) if (s.page == of) remove(s.key) }.apply() }
 
-    fun text(k: String, d: String = "") = (if (k in TEXTS) own(k) as? String else null) ?: store.getString(k, d) ?: d
+    fun text(k: String, d: String = "") = (if (k in TEXTS) own(k) as? String else null) ?: (try { store.getString(k, d) } catch (_: ClassCastException) { null }) ?: d
     fun flag(k: String) = store.getBoolean(k, false)
     fun flagOr(k: String, d: Boolean) = store.getBoolean(k, d)
     fun count(k: String) = store.getInt(k, 0)
@@ -118,13 +118,16 @@ class Settings(context: Context, private val page: String? = null) {
     fun backup(): String { val o = JSONObject(); for ((k, v) in store.all) if (v != null && k !in PASSING) o.put(k, v); return JSONObject().put("app", "keyboard").put("version", 1).put("settings", o).toString(1) }
     fun restore(s: String): Boolean = try {
         val o = JSONObject(s); require(o.getString("app") == "keyboard"); val x = o.getJSONObject("settings"); val e = store.edit().clear()
-        for (k in x.keys()) if (k !in PASSING) when (val v = x.get(k)) {
+        for (k in x.keys()) if (k !in PASSING && fits(k, x.get(k))) when (val v = x.get(k)) {
             is Boolean -> e.putBoolean(k, v)
             is String -> e.putString(k, v)
             is Number -> if (SPEC[k]?.kind == Setting.Kind.RANGE) e.putFloat(k, v.toFloat().coerceIn(SPEC[k]!!.min, SPEC[k]!!.max)) else if (v is Long) e.putLong(k, v) else e.putInt(k, v.toInt())
         }
         e.commit()
     } catch (_: Exception) { false }
+
+    /** A damaged file, or one somebody edited, must not leave a value the keyboard can't read. That setting then keeps its usual value. */
+    private fun fits(k: String, v: Any) = when (SPEC[k]?.kind) { Setting.Kind.SWITCH -> v is Boolean; Setting.Kind.RANGE -> v is Number; Setting.Kind.CHOICE -> v is String; null -> true }
 
     companion object {
         /** Kept beside the settings, but none. An erase is a signal to the running keyboard, which would forget the thumbs again. The others are from the time this app took over from an earlier name. */

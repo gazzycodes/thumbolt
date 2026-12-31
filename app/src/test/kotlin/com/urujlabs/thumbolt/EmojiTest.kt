@@ -77,7 +77,7 @@ class EmojiTest {
     }
     @Test fun oldOnesGoToo() {
         val dir = File(Shots.app.filesDir, "old" + System.nanoTime()); dir.mkdirs(); File(dir, "words.txt").writeText("hahaotherwise\t2\nhaha\t30\nMrinalini\t3\nseeyoutomorrow\t4\nyou tomorrow\t2\nbhaiya\t5\nchalo\t9\nthankyousomuch\t8"); File(dir, "follow.txt").writeText("hahaotherwise\tok\t3\nok\thahaotherwise\t4\tthen\t2")
-        val m = Memory(dir).also { it.load(7f, 3f) }; val p = board(m); Files.words.learn(m.own); Files.words.settle(); type(p, "haha"); rest(); assertFalse(p.deck.strip.shown.toString(), p.deck.strip.shown.any { "otherwise" in it })
+        val m = Memory(dir).also { it.load(7f, 3f) }; val p = board(m); Files.words.learn(m.own); Files.words.settle(); rest(); Files.words.settle(); type(p, "haha"); rest(); assertFalse(p.deck.strip.shown.toString(), p.deck.strip.shown.any { "otherwise" in it })
         assertEquals("only the run-together ones go", setOf("haha", "mrinalini", "bhaiya", "chalo", "thankyousomuch", "you", "tomorrow"), m.own.keys.toSet()); assertEquals(listOf("then"), m.after("ok").map { it.first }); m.flush(); val again = Memory(dir).also { it.load(7f, 3f) }; assertFalse("hahaotherwise" in again.own); assertEquals(2, again.words["?hahaotherwise"])
     }
     @Test fun realWordsStayWords() {
