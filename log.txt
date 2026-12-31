@@ -1,0 +1,400 @@
+12-31 14:41:19.916   680  1168 V AutofillSession: Primary service component name: ComponentInfo{com.google.android.gms/com.google.android.gms.autofill.service.AutofillService}, secondary service component name: ComponentInfo{com.android.credentialmanager/com.android.credentialmanager.autofill.CredentialAutofillService}
+12-31 14:41:19.921   680  1168 V SecondaryProviderHandler: Creating a secondary provider handler with component name, ComponentInfo{com.android.credentialmanager/com.android.credentialmanager.autofill.CredentialAutofillService}
+12-31 14:41:19.926   680   680 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073741901@169185502
+12-31 14:41:19.934   680  1168 D AutofillSession: createPendingIntent for request 590
+12-31 14:41:19.934   680  1168 D ContentCapturePerUserService: Notified activity assist data for activity: Token{8050bf6 ActivityRecord{204925624 u0 com.urujlabs.thumbolt/.ui.MainActivity t18}} without a session Id
+12-31 14:41:19.935   680  1817 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:41:19.935   680  2285 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=324] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@e7bb70d, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 14:41:19.956   680   680 W FillRequestEventLogger: Shouldn't be logging AutofillFillRequestReported again for same event
+12-31 14:41:19.956   680   680 W FillResponseEventLogger: Shouldn't be logging AutofillFillRequestReported again for same event
+12-31 14:41:19.956   680   680 W PresentationStatsEventLogger: Empty dataset. Autofill ignoring log
+12-31 14:41:19.956   680   680 D AutofillSession: clearPendingIntentLocked
+12-31 14:41:19.959   680   680 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsResponseLocked called for:1073741901@169185502
+12-31 14:41:19.959   680   680 D AutofillInlineSuggestionsRequestSession: maybeNotifyFillUiEventLoked(): hasSuggestionToShow=false, mPreviousHasNonPinSuggestionShow=false
+12-31 14:41:19.959   680   680 D AutofillInlineSuggestionsRequestSession: Send inline response: 0
+12-31 14:41:19.960   680   704 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:41:19.963  4092  4092 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:169185502
+12-31 14:41:20.131  3823  3823 I ImeTracker: com.urujlabs.thumbolt:5eecd05d: onShown
+12-31 14:41:20.172   680  2285 I ActivityTaskManager: START u0 {flg=0x14000000 xflg=0x4 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 10216 (BAL_ALLOW_VISIBLE_WINDOW) result code=3
+12-31 14:41:20.172  1098  1187 D WindowManagerShell: onActivityRestartAttempt: topActivity=ComponentInfo{com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}, wasVisible=true
+12-31 14:41:20.174  3823  3823 I ImeTracker: com.urujlabs.thumbolt:88a2b621: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+12-31 14:41:20.176   680  1168 D CoreBackPreview: Window{45110e7 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@f408c08, mPriority=0, mIsAnimationCallback=false, mOverrideBehavior=0}
+12-31 14:41:20.219  3823  3823 I ImeTracker: com.urujlabs.thumbolt:14235415: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_CLOSE_CURRENT_SESSION fromUser false
+12-31 14:41:20.219  3823  3823 I ImeTracker: com.urujlabs.thumbolt:14235415: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-31 14:41:20.342  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 245876, 23428087, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@0@com.urujlabs.thumbolt>
+12-31 14:41:20.342  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 245899, 1676283, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@0@com.urujlabs.thumbolt>
+12-31 14:41:20.484  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 246093, 42550725, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@0@com.urujlabs.thumbolt>
+12-31 14:41:20.485  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 246138, 3692352, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@0@com.urujlabs.thumbolt>
+12-31 14:41:20.485  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 246145, 3500932, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@0@com.urujlabs.thumbolt>
+12-31 14:41:20.485  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 246160, 4903174, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@0@com.urujlabs.thumbolt>
+12-31 14:41:20.485  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 246196, 10394401, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@0@com.urujlabs.thumbolt>
+12-31 14:41:20.485  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 246211, 6189779, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@0@com.urujlabs.thumbolt>
+12-31 14:41:20.943   680   809 I ImeTracker: com.urujlabs.thumbolt:c903e8a0: setFinished at PHASE_CLIENT_ANIMATION_CANCEL with STATUS_TIMEOUT
+12-31 14:41:21.959   680   704 D AutofillManagerService: onBackKeyPressed()
+12-31 14:41:21.983  3823  3823 I ImeTracker: com.urujlabs.thumbolt:9d83c95d: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+12-31 14:41:22.153   680  1817 D CoreBackPreview: Window{45110e7 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@dbd6277, mPriority=0, mIsAnimationCallback=true, mOverrideBehavior=0}
+12-31 14:41:22.307   680  2346 V AutofillSession: Primary service component name: ComponentInfo{com.google.android.gms/com.google.android.gms.autofill.service.AutofillService}, secondary service component name: ComponentInfo{com.android.credentialmanager/com.android.credentialmanager.autofill.CredentialAutofillService}
+12-31 14:41:22.307   680  2346 V SecondaryProviderHandler: Creating a secondary provider handler with component name, ComponentInfo{com.android.credentialmanager/com.android.credentialmanager.autofill.CredentialAutofillService}
+12-31 14:41:22.310   680   680 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073741910@1697289183
+12-31 14:41:22.311   680  2346 D AutofillSession: createPendingIntent for request 592
+12-31 14:41:22.311   680  2346 D ContentCapturePerUserService: Notified activity assist data for activity: Token{8050bf6 ActivityRecord{204925624 u0 com.urujlabs.thumbolt/.ui.MainActivity t18}} without a session Id
+12-31 14:41:22.316   680  2346 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=324] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@e7bb70d, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 14:41:22.327   680  1820 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:41:22.336   680   680 W FillRequestEventLogger: Shouldn't be logging AutofillFillRequestReported again for same event
+12-31 14:41:22.340   680   680 W FillResponseEventLogger: Shouldn't be logging AutofillFillRequestReported again for same event
+12-31 14:41:22.340   680   680 W PresentationStatsEventLogger: Empty dataset. Autofill ignoring log
+12-31 14:41:22.340   680   680 D AutofillSession: clearPendingIntentLocked
+12-31 14:41:22.340   680   680 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsResponseLocked called for:1073741910@1697289183
+12-31 14:41:22.340   680   680 D AutofillInlineSuggestionsRequestSession: maybeNotifyFillUiEventLoked(): hasSuggestionToShow=false, mPreviousHasNonPinSuggestionShow=false
+12-31 14:41:22.340   680   680 D AutofillInlineSuggestionsRequestSession: Send inline response: 0
+12-31 14:41:22.341   680   704 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:41:22.346  4092  4092 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:1697289183
+12-31 14:41:22.491   680  2618 I ActivityTaskManager: START u0 {flg=0x14000000 xflg=0x4 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 10216 (BAL_ALLOW_VISIBLE_WINDOW) result code=3
+12-31 14:41:22.492  1098  1187 D WindowManagerShell: onActivityRestartAttempt: topActivity=ComponentInfo{com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}, wasVisible=true
+12-31 14:41:22.522  3823  3823 I ImeTracker: com.urujlabs.thumbolt:9d83c95d: onShown
+12-31 14:41:22.526  3823  3823 I ImeTracker: com.urujlabs.thumbolt:12fd6c58: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+12-31 14:41:22.527   680  2618 D CoreBackPreview: Window{45110e7 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@12ae68, mPriority=0, mIsAnimationCallback=false, mOverrideBehavior=0}
+12-31 14:41:22.605  3823  3823 I ImeTracker: com.urujlabs.thumbolt:64bde2e9: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_CLOSE_CURRENT_SESSION fromUser false
+12-31 14:41:22.605  3823  3823 I ImeTracker: com.urujlabs.thumbolt:64bde2e9: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-31 14:41:22.876  3823  3823 W FrameTracker: Missed App frame:UNKNOWN: 3, 246748, 62252930, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@0@com.urujlabs.thumbolt>
+12-31 14:41:22.876  3823  3823 W FrameTracker: Missed SF frame:UNKNOWN: 3, 246748, 62252930, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@0@com.urujlabs.thumbolt>
+12-31 14:41:22.876  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 246793, 13732932, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@0@com.urujlabs.thumbolt>
+12-31 14:41:22.876  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 246801, 731113, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@0@com.urujlabs.thumbolt>
+12-31 14:41:22.876  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 246844, 8712044, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@0@com.urujlabs.thumbolt>
+12-31 14:41:23.255   680   809 I ImeTracker: com.urujlabs.thumbolt:f5749943: setFinished at PHASE_CLIENT_ANIMATION_CANCEL with STATUS_TIMEOUT
+12-31 14:41:24.280   680   704 D AutofillManagerService: onBackKeyPressed()
+12-31 14:41:24.297  3823  3823 I ImeTracker: com.urujlabs.thumbolt:f43a7d57: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+12-31 14:41:24.492   680  1817 D CoreBackPreview: Window{45110e7 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@aad6857, mPriority=0, mIsAnimationCallback=true, mOverrideBehavior=0}
+12-31 14:41:24.571   680  2346 V AutofillSession: Primary service component name: ComponentInfo{com.google.android.gms/com.google.android.gms.autofill.service.AutofillService}, secondary service component name: ComponentInfo{com.android.credentialmanager/com.android.credentialmanager.autofill.CredentialAutofillService}
+12-31 14:41:24.571   680  2346 V SecondaryProviderHandler: Creating a secondary provider handler with component name, ComponentInfo{com.android.credentialmanager/com.android.credentialmanager.autofill.CredentialAutofillService}
+12-31 14:41:24.576   680   680 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073741919@728564582
+12-31 14:41:24.595   680  2346 D AutofillSession: createPendingIntent for request 594
+12-31 14:41:24.595   680  2346 D ContentCapturePerUserService: Notified activity assist data for activity: Token{8050bf6 ActivityRecord{204925624 u0 com.urujlabs.thumbolt/.ui.MainActivity t18}} without a session Id
+12-31 14:41:24.596   680  2346 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:41:24.597   680  2346 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=324] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@e7bb70d, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 14:41:24.622   680   680 W FillRequestEventLogger: Shouldn't be logging AutofillFillRequestReported again for same event
+12-31 14:41:24.622   680   680 W FillResponseEventLogger: Shouldn't be logging AutofillFillRequestReported again for same event
+12-31 14:41:24.622   680   680 W PresentationStatsEventLogger: Empty dataset. Autofill ignoring log
+12-31 14:41:24.622   680   680 D AutofillSession: clearPendingIntentLocked
+12-31 14:41:24.622   680   680 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsResponseLocked called for:1073741919@728564582
+12-31 14:41:24.622   680   680 D AutofillInlineSuggestionsRequestSession: maybeNotifyFillUiEventLoked(): hasSuggestionToShow=false, mPreviousHasNonPinSuggestionShow=false
+12-31 14:41:24.622   680   680 D AutofillInlineSuggestionsRequestSession: Send inline response: 0
+12-31 14:41:24.623  4092  4092 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:728564582
+12-31 14:41:24.624   680   704 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:41:24.801   680  1168 I ActivityTaskManager: START u0 {flg=0x14000000 xflg=0x4 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 10216 (BAL_ALLOW_VISIBLE_WINDOW) result code=3
+12-31 14:41:24.802  1098  1187 D WindowManagerShell: onActivityRestartAttempt: topActivity=ComponentInfo{com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}, wasVisible=true
+12-31 14:41:24.809  3823  3823 I ImeTracker: com.urujlabs.thumbolt:e1da98da: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+12-31 14:41:24.809   680  1168 D CoreBackPreview: Window{45110e7 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@1e580c8, mPriority=0, mIsAnimationCallback=false, mOverrideBehavior=0}
+12-31 14:41:24.810  3823  3823 I ImeTracker: com.urujlabs.thumbolt:f43a7d57: onCancelled at PHASE_CLIENT_ANIMATION_CANCEL
+12-31 14:41:24.889  3823  3823 I ImeTracker: com.urujlabs.thumbolt:c0f77981: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_CLOSE_CURRENT_SESSION fromUser false
+12-31 14:41:24.890  3823  3823 I ImeTracker: com.urujlabs.thumbolt:c0f77981: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-31 14:41:24.890  3823  3823 I ImeTracker: com.urujlabs.thumbolt:f43a7d57: onShown
+12-31 14:41:24.890   680  1168 I ImeTracker: com.urujlabs.thumbolt:f43a7d57: setFinished on previously finished token at PHASE_NOT_SET with STATUS_SUCCESS
+12-31 14:41:25.095  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 247216, 26943928, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@0@com.urujlabs.thumbolt>
+12-31 14:41:25.095  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 247239, 2951699, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@0@com.urujlabs.thumbolt>
+12-31 14:41:25.095  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 247276, 4593515, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@0@com.urujlabs.thumbolt>
+12-31 14:41:25.095  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 247283, 2548561, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@0@com.urujlabs.thumbolt>
+12-31 14:41:25.095  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 247320, 7362406, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@0@com.urujlabs.thumbolt>
+12-31 14:41:25.095  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 247342, 4210553, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@0@com.urujlabs.thumbolt>
+12-31 14:41:25.095  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 247357, 4014475, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@0@com.urujlabs.thumbolt>
+12-31 14:41:25.095  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 247372, 763221, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@0@com.urujlabs.thumbolt>
+12-31 14:41:25.095  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 247387, 213769047, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@0@com.urujlabs.thumbolt>
+12-31 14:41:25.282  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 247453, 117970324, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@0@com.urujlabs.thumbolt>
+12-31 14:41:25.565   680   809 I ImeTracker: com.urujlabs.thumbolt:de22bf38: setFinished at PHASE_CLIENT_ANIMATION_CANCEL with STATUS_TIMEOUT
+12-31 14:41:27.862   680   809 I ImeTracker: com.urujlabs.thumbolt:751b81c9: setFinished at PHASE_CLIENT_ANIMATION_CANCEL with STATUS_TIMEOUT
+12-31 14:41:29.492   680   704 D AutofillManagerService: onBackKeyPressed()
+12-31 14:41:29.508  3823  3823 I ImeTracker: com.urujlabs.thumbolt:1e8e575e: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+12-31 14:41:29.682   680  1168 D CoreBackPreview: Window{45110e7 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@e55de37, mPriority=0, mIsAnimationCallback=true, mOverrideBehavior=0}
+12-31 14:41:29.805   680  2346 V AutofillSession: Primary service component name: ComponentInfo{com.google.android.gms/com.google.android.gms.autofill.service.AutofillService}, secondary service component name: ComponentInfo{com.android.credentialmanager/com.android.credentialmanager.autofill.CredentialAutofillService}
+12-31 14:41:29.805   680  2346 V SecondaryProviderHandler: Creating a secondary provider handler with component name, ComponentInfo{com.android.credentialmanager/com.android.credentialmanager.autofill.CredentialAutofillService}
+12-31 14:41:29.808   680   680 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073741928@1862615882
+12-31 14:41:29.813   680  1815 D AutofillSession: createPendingIntent for request 596
+12-31 14:41:29.813   680  1815 D ContentCapturePerUserService: Notified activity assist data for activity: Token{8050bf6 ActivityRecord{204925624 u0 com.urujlabs.thumbolt/.ui.MainActivity t18}} without a session Id
+12-31 14:41:29.813   680  2346 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:41:29.814   680  2346 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=324] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@e7bb70d, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 14:41:29.869   680   680 W FillRequestEventLogger: Shouldn't be logging AutofillFillRequestReported again for same event
+12-31 14:41:29.869   680   680 W FillResponseEventLogger: Shouldn't be logging AutofillFillRequestReported again for same event
+12-31 14:41:29.869   680   680 W PresentationStatsEventLogger: Empty dataset. Autofill ignoring log
+12-31 14:41:29.869   680   680 D AutofillSession: clearPendingIntentLocked
+12-31 14:41:29.869   680   704 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:41:29.869   680   680 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsResponseLocked called for:1073741928@1862615882
+12-31 14:41:29.870   680   680 D AutofillInlineSuggestionsRequestSession: maybeNotifyFillUiEventLoked(): hasSuggestionToShow=false, mPreviousHasNonPinSuggestionShow=false
+12-31 14:41:29.870   680   680 D AutofillInlineSuggestionsRequestSession: Send inline response: 0
+12-31 14:41:29.877  4092  4092 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:1862615882
+12-31 14:41:30.008   680  1817 I ActivityTaskManager: START u0 {flg=0x14000000 xflg=0x4 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 10216 (BAL_ALLOW_VISIBLE_WINDOW) result code=3
+12-31 14:41:30.010  3823  3823 I ImeTracker: com.urujlabs.thumbolt:4d59d222: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+12-31 14:41:30.011  3823  3823 I ImeTracker: com.urujlabs.thumbolt:1e8e575e: onCancelled at PHASE_CLIENT_ANIMATION_CANCEL
+12-31 14:41:30.018  1098  1187 D WindowManagerShell: onActivityRestartAttempt: topActivity=ComponentInfo{com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}, wasVisible=true
+12-31 14:41:30.020   680  1168 D CoreBackPreview: Window{45110e7 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@6cc71e6, mPriority=0, mIsAnimationCallback=false, mOverrideBehavior=0}
+12-31 14:41:30.113  3823  3823 I ImeTracker: com.urujlabs.thumbolt:d3009136: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_CLOSE_CURRENT_SESSION fromUser false
+12-31 14:41:30.113  3823  3823 I ImeTracker: com.urujlabs.thumbolt:d3009136: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-31 14:41:30.175   680   809 I ImeTracker: com.urujlabs.thumbolt:88a2b621: setFinished at PHASE_CLIENT_ANIMATION_CANCEL with STATUS_TIMEOUT
+12-31 14:41:30.180   680  2285 I ImeTracker: com.urujlabs.thumbolt:1e8e575e: setFinished on previously finished token at PHASE_NOT_SET with STATUS_SUCCESS
+12-31 14:41:30.180  3823  3823 I ImeTracker: com.urujlabs.thumbolt:1e8e575e: onShown
+12-31 14:41:30.512  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 247887, 600194, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@0@com.urujlabs.thumbolt>
+12-31 14:41:30.512  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 247902, 10301532, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@0@com.urujlabs.thumbolt>
+12-31 14:41:30.512  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 247911, 1130096, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@0@com.urujlabs.thumbolt>
+12-31 14:41:30.683  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 248166, 9903699, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@0@com.urujlabs.thumbolt>
+12-31 14:41:30.683  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 248181, 1618799, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@0@com.urujlabs.thumbolt>
+12-31 14:41:30.683  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 248189, 572963, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@0@com.urujlabs.thumbolt>
+12-31 14:41:30.683  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 248196, 11306229, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@0@com.urujlabs.thumbolt>
+12-31 14:41:30.683  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 248203, 3571664, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@0@com.urujlabs.thumbolt>
+12-31 14:41:31.837   680   704 D AutofillManagerService: onBackKeyPressed()
+12-31 14:41:31.853  3823  3823 I ImeTracker: com.urujlabs.thumbolt:5418c61a: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+12-31 14:41:32.041   680  1820 D CoreBackPreview: Window{45110e7 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@70e59ed, mPriority=0, mIsAnimationCallback=true, mOverrideBehavior=0}
+12-31 14:41:32.165   680  1818 V AutofillSession: Primary service component name: ComponentInfo{com.google.android.gms/com.google.android.gms.autofill.service.AutofillService}, secondary service component name: ComponentInfo{com.android.credentialmanager/com.android.credentialmanager.autofill.CredentialAutofillService}
+12-31 14:41:32.165   680  1818 V SecondaryProviderHandler: Creating a secondary provider handler with component name, ComponentInfo{com.android.credentialmanager/com.android.credentialmanager.autofill.CredentialAutofillService}
+12-31 14:41:32.185   680  1820 D AutofillSession: createPendingIntent for request 598
+12-31 14:41:32.185   680  1820 D ContentCapturePerUserService: Notified activity assist data for activity: Token{8050bf6 ActivityRecord{204925624 u0 com.urujlabs.thumbolt/.ui.MainActivity t18}} without a session Id
+12-31 14:41:32.190   680   680 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073741939@905064622
+12-31 14:41:32.192   680  1818 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:41:32.192   680  1817 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=324] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@e7bb70d, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 14:41:32.217   680   680 W FillRequestEventLogger: Shouldn't be logging AutofillFillRequestReported again for same event
+12-31 14:41:32.217   680   680 W FillResponseEventLogger: Shouldn't be logging AutofillFillRequestReported again for same event
+12-31 14:41:32.217   680   680 W PresentationStatsEventLogger: Empty dataset. Autofill ignoring log
+12-31 14:41:32.217   680   680 D AutofillSession: clearPendingIntentLocked
+12-31 14:41:32.217   680   680 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsResponseLocked called for:1073741939@905064622
+12-31 14:41:32.217   680   680 D AutofillInlineSuggestionsRequestSession: maybeNotifyFillUiEventLoked(): hasSuggestionToShow=false, mPreviousHasNonPinSuggestionShow=false
+12-31 14:41:32.217   680   680 D AutofillInlineSuggestionsRequestSession: Send inline response: 0
+12-31 14:41:32.217  4092  4092 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:905064622
+12-31 14:41:32.220   680   704 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:41:32.367   680  1817 I ActivityTaskManager: START u0 {flg=0x14000000 xflg=0x4 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 10216 (BAL_ALLOW_VISIBLE_WINDOW) result code=3
+12-31 14:41:32.368  1098  1187 D WindowManagerShell: onActivityRestartAttempt: topActivity=ComponentInfo{com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}, wasVisible=true
+12-31 14:41:32.374  3823  3823 I ImeTracker: com.urujlabs.thumbolt:7d6fae85: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+12-31 14:41:32.375   680  1820 D CoreBackPreview: Window{45110e7 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@36adb46, mPriority=0, mIsAnimationCallback=false, mOverrideBehavior=0}
+12-31 14:41:32.375  3823  3823 I ImeTracker: com.urujlabs.thumbolt:5418c61a: onCancelled at PHASE_CLIENT_ANIMATION_CANCEL
+12-31 14:41:32.513  3823  3823 I ImeTracker: com.urujlabs.thumbolt:ffce68e6: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_CLOSE_CURRENT_SESSION fromUser false
+12-31 14:41:32.513  3823  3823 I ImeTracker: com.urujlabs.thumbolt:ffce68e6: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-31 14:41:32.513  3823  3823 I ImeTracker: com.urujlabs.thumbolt:5418c61a: onShown
+12-31 14:41:32.529   680   809 I ImeTracker: com.urujlabs.thumbolt:12fd6c58: setFinished at PHASE_CLIENT_ANIMATION_CANCEL with STATUS_TIMEOUT
+12-31 14:41:32.554   680  1818 I ImeTracker: com.urujlabs.thumbolt:5418c61a: setFinished on previously finished token at PHASE_NOT_SET with STATUS_SUCCESS
+12-31 14:41:33.064  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 248605, 12979927, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@0@com.urujlabs.thumbolt>
+12-31 14:41:33.064  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 248613, 770468, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@0@com.urujlabs.thumbolt>
+12-31 14:41:33.064  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 248678, 4565878, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@0@com.urujlabs.thumbolt>
+12-31 14:41:33.064  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 248686, 5582693, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@0@com.urujlabs.thumbolt>
+12-31 14:41:33.064  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 248701, 1086898, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@0@com.urujlabs.thumbolt>
+12-31 14:41:33.064  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 248708, 5382998, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@0@com.urujlabs.thumbolt>
+12-31 14:41:33.138  3823  3823 W FrameTracker: Missed App frame:UNKNOWN: 3, 248791, 327587278, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@0@com.urujlabs.thumbolt>
+12-31 14:41:33.138  3823  3823 W FrameTracker: Missed SF frame:UNKNOWN: 3, 248791, 327587278, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@0@com.urujlabs.thumbolt>
+12-31 14:41:33.138  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 248838, 2282353, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@0@com.urujlabs.thumbolt>
+12-31 14:41:33.138  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 248846, 4196495, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@0@com.urujlabs.thumbolt>
+12-31 14:41:33.138  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 248875, 3677685, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@0@com.urujlabs.thumbolt>
+12-31 14:41:33.138  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 248883, 9728358, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@0@com.urujlabs.thumbolt>
+12-31 14:41:33.138  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 248891, 7622490, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@0@com.urujlabs.thumbolt>
+12-31 14:41:33.138  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 248899, 3029359, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@0@com.urujlabs.thumbolt>
+12-31 14:41:34.810   680   809 I ImeTracker: com.urujlabs.thumbolt:e1da98da: setFinished at PHASE_CLIENT_ANIMATION_CANCEL with STATUS_TIMEOUT
+12-31 14:41:37.117   680   704 D AutofillManagerService: onBackKeyPressed()
+12-31 14:41:37.130  3823  3823 I ImeTracker: com.urujlabs.thumbolt:114cb43d: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+12-31 14:41:37.305   680  1817 D CoreBackPreview: Window{45110e7 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@90352cd, mPriority=0, mIsAnimationCallback=true, mOverrideBehavior=0}
+12-31 14:41:37.478   680  1817 V AutofillSession: Primary service component name: ComponentInfo{com.google.android.gms/com.google.android.gms.autofill.service.AutofillService}, secondary service component name: ComponentInfo{com.android.credentialmanager/com.android.credentialmanager.autofill.CredentialAutofillService}
+12-31 14:41:37.478   680  1817 V SecondaryProviderHandler: Creating a secondary provider handler with component name, ComponentInfo{com.android.credentialmanager/com.android.credentialmanager.autofill.CredentialAutofillService}
+12-31 14:41:37.497   680   680 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073741948@1029813630
+12-31 14:41:37.505   680  1817 D AutofillSession: createPendingIntent for request 600
+12-31 14:41:37.505   680  1817 D ContentCapturePerUserService: Notified activity assist data for activity: Token{8050bf6 ActivityRecord{204925624 u0 com.urujlabs.thumbolt/.ui.MainActivity t18}} without a session Id
+12-31 14:41:37.512   680  1817 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=324] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@e7bb70d, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 14:41:37.522   680  1818 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:41:37.530   680   680 W FillRequestEventLogger: Shouldn't be logging AutofillFillRequestReported again for same event
+12-31 14:41:37.530   680   680 W FillResponseEventLogger: Shouldn't be logging AutofillFillRequestReported again for same event
+12-31 14:41:37.530   680   680 W PresentationStatsEventLogger: Empty dataset. Autofill ignoring log
+12-31 14:41:37.530   680   680 D AutofillSession: clearPendingIntentLocked
+12-31 14:41:37.530   680   680 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsResponseLocked called for:1073741948@1029813630
+12-31 14:41:37.530   680   680 D AutofillInlineSuggestionsRequestSession: maybeNotifyFillUiEventLoked(): hasSuggestionToShow=false, mPreviousHasNonPinSuggestionShow=false
+12-31 14:41:37.530   680   680 D AutofillInlineSuggestionsRequestSession: Send inline response: 0
+12-31 14:41:37.531   680   704 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:41:37.559  4092  4092 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:1029813630
+12-31 14:41:37.644   680  1820 I ActivityTaskManager: START u0 {flg=0x14000000 xflg=0x4 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 10216 (BAL_ALLOW_VISIBLE_WINDOW) result code=3
+12-31 14:41:37.645  1098  1187 D WindowManagerShell: onActivityRestartAttempt: topActivity=ComponentInfo{com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}, wasVisible=true
+12-31 14:41:37.645  3823  3823 I ImeTracker: com.urujlabs.thumbolt:96a7631c: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+12-31 14:41:37.646   680  1820 D CoreBackPreview: Window{45110e7 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@b24ca94, mPriority=0, mIsAnimationCallback=false, mOverrideBehavior=0}
+12-31 14:41:37.646  3823  3823 I ImeTracker: com.urujlabs.thumbolt:114cb43d: onCancelled at PHASE_CLIENT_ANIMATION_CANCEL
+12-31 14:41:37.692  3823  3823 I ImeTracker: com.urujlabs.thumbolt:d24e282d: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_CLOSE_CURRENT_SESSION fromUser false
+12-31 14:41:37.693  3823  3823 I ImeTracker: com.urujlabs.thumbolt:d24e282d: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-31 14:41:38.074  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 249703, 120616296, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@0@com.urujlabs.thumbolt>
+12-31 14:41:40.010   680   809 I ImeTracker: com.urujlabs.thumbolt:4d59d222: setFinished at PHASE_CLIENT_ANIMATION_CANCEL with STATUS_TIMEOUT
+12-31 14:41:42.374   680   809 I ImeTracker: com.urujlabs.thumbolt:7d6fae85: setFinished at PHASE_CLIENT_ANIMATION_CANCEL with STATUS_TIMEOUT
+12-31 14:41:42.387   680   704 D AutofillManagerService: onBackKeyPressed()
+12-31 14:41:42.400  3823  3823 I ImeTracker: com.urujlabs.thumbolt:f53947fa: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+12-31 14:41:42.580   680  1818 D CoreBackPreview: Window{45110e7 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@9eaa273, mPriority=0, mIsAnimationCallback=true, mOverrideBehavior=0}
+12-31 14:41:42.651   680  1818 V AutofillSession: Primary service component name: ComponentInfo{com.google.android.gms/com.google.android.gms.autofill.service.AutofillService}, secondary service component name: ComponentInfo{com.android.credentialmanager/com.android.credentialmanager.autofill.CredentialAutofillService}
+12-31 14:41:42.651   680  1818 V SecondaryProviderHandler: Creating a secondary provider handler with component name, ComponentInfo{com.android.credentialmanager/com.android.credentialmanager.autofill.CredentialAutofillService}
+12-31 14:41:42.652   680   680 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073741957@1838501085
+12-31 14:41:42.661   680  1818 D AutofillSession: createPendingIntent for request 602
+12-31 14:41:42.661   680  1818 D ContentCapturePerUserService: Notified activity assist data for activity: Token{8050bf6 ActivityRecord{204925624 u0 com.urujlabs.thumbolt/.ui.MainActivity t18}} without a session Id
+12-31 14:41:42.663   680  1815 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=324] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@e7bb70d, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 14:41:42.663   680  1818 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:41:42.735   680   680 W FillRequestEventLogger: Shouldn't be logging AutofillFillRequestReported again for same event
+12-31 14:41:42.735   680   680 W FillResponseEventLogger: Shouldn't be logging AutofillFillRequestReported again for same event
+12-31 14:41:42.735   680   680 W PresentationStatsEventLogger: Empty dataset. Autofill ignoring log
+12-31 14:41:42.735   680   680 D AutofillSession: clearPendingIntentLocked
+12-31 14:41:42.735   680   704 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:41:42.735   680   680 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsResponseLocked called for:1073741957@1838501085
+12-31 14:41:42.735   680   680 D AutofillInlineSuggestionsRequestSession: maybeNotifyFillUiEventLoked(): hasSuggestionToShow=false, mPreviousHasNonPinSuggestionShow=false
+12-31 14:41:42.735   680   680 D AutofillInlineSuggestionsRequestSession: Send inline response: 0
+12-31 14:41:42.743  4092  4092 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:1838501085
+12-31 14:41:42.856  3823  3823 I ImeTracker: com.urujlabs.thumbolt:f53947fa: onShown
+12-31 14:41:42.908   680  1815 I ActivityTaskManager: START u0 {flg=0x14000000 xflg=0x4 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 10216 (BAL_ALLOW_VISIBLE_WINDOW) result code=3
+12-31 14:41:42.915  1098  1187 D WindowManagerShell: onActivityRestartAttempt: topActivity=ComponentInfo{com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}, wasVisible=true
+12-31 14:41:42.921  3823  3823 I ImeTracker: com.urujlabs.thumbolt:7e94c536: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+12-31 14:41:42.927   680  1815 D CoreBackPreview: Window{45110e7 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@ae23492, mPriority=0, mIsAnimationCallback=false, mOverrideBehavior=0}
+12-31 14:41:42.943  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 250588, 11803264, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@0@com.urujlabs.thumbolt>
+12-31 14:41:42.943  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 250610, 15093681, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@0@com.urujlabs.thumbolt>
+12-31 14:41:42.943  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 250618, 13515713, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@0@com.urujlabs.thumbolt>
+12-31 14:41:42.943  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 250626, 15024589, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@0@com.urujlabs.thumbolt>
+12-31 14:41:42.943  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 250634, 6395999, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@0@com.urujlabs.thumbolt>
+12-31 14:41:42.943  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 250649, 8375766, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@0@com.urujlabs.thumbolt>
+12-31 14:41:43.023  3823  3823 I ImeTracker: com.urujlabs.thumbolt:d473a140: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_CLOSE_CURRENT_SESSION fromUser false
+12-31 14:41:43.023  3823  3823 I ImeTracker: com.urujlabs.thumbolt:d473a140: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-31 14:41:43.478  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 250795, 81170445, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@0@com.urujlabs.thumbolt>
+12-31 14:41:47.649   680   809 I ImeTracker: com.urujlabs.thumbolt:96a7631c: setFinished at PHASE_CLIENT_ANIMATION_CANCEL with STATUS_TIMEOUT
+12-31 14:41:48.173   680   704 D AutofillManagerService: onBackKeyPressed()
+12-31 14:41:48.341  3823  3823 I ImeTracker: com.urujlabs.thumbolt:9f03672: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+12-31 14:41:48.521   680  1818 D CoreBackPreview: Window{45110e7 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@3056c89, mPriority=0, mIsAnimationCallback=true, mOverrideBehavior=0}
+12-31 14:41:48.671   680  2618 V AutofillSession: Primary service component name: ComponentInfo{com.google.android.gms/com.google.android.gms.autofill.service.AutofillService}, secondary service component name: ComponentInfo{com.android.credentialmanager/com.android.credentialmanager.autofill.CredentialAutofillService}
+12-31 14:41:48.671   680  2618 V SecondaryProviderHandler: Creating a secondary provider handler with component name, ComponentInfo{com.android.credentialmanager/com.android.credentialmanager.autofill.CredentialAutofillService}
+12-31 14:41:48.672   680   680 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073741966@1984322844
+12-31 14:41:48.673   680  2618 D AutofillSession: createPendingIntent for request 604
+12-31 14:41:48.673   680  2618 D ContentCapturePerUserService: Notified activity assist data for activity: Token{8050bf6 ActivityRecord{204925624 u0 com.urujlabs.thumbolt/.ui.MainActivity t18}} without a session Id
+12-31 14:41:48.673   680  1817 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:41:48.673   680  1817 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=324] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@e7bb70d, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 14:41:48.739   680   680 W FillRequestEventLogger: Shouldn't be logging AutofillFillRequestReported again for same event
+12-31 14:41:48.739   680   680 W FillResponseEventLogger: Shouldn't be logging AutofillFillRequestReported again for same event
+12-31 14:41:48.739   680   680 W PresentationStatsEventLogger: Empty dataset. Autofill ignoring log
+12-31 14:41:48.739   680   680 D AutofillSession: clearPendingIntentLocked
+12-31 14:41:48.740   680   680 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsResponseLocked called for:1073741966@1984322844
+12-31 14:41:48.740   680   680 D AutofillInlineSuggestionsRequestSession: maybeNotifyFillUiEventLoked(): hasSuggestionToShow=false, mPreviousHasNonPinSuggestionShow=false
+12-31 14:41:48.740   680   680 D AutofillInlineSuggestionsRequestSession: Send inline response: 0
+12-31 14:41:48.741   680   704 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:41:48.750  4092  4092 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:1984322844
+12-31 14:41:48.849   680  1818 I ActivityTaskManager: START u0 {flg=0x14000000 xflg=0x4 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 10216 (BAL_ALLOW_VISIBLE_WINDOW) result code=3
+12-31 14:41:48.854  3823  3823 I ImeTracker: com.urujlabs.thumbolt:417431f4: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+12-31 14:41:48.854  3823  3823 I ImeTracker: com.urujlabs.thumbolt:9f03672: onCancelled at PHASE_CLIENT_ANIMATION_CANCEL
+12-31 14:41:48.855  1098  1187 D WindowManagerShell: onActivityRestartAttempt: topActivity=ComponentInfo{com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}, wasVisible=true
+12-31 14:41:48.858   680  1818 D CoreBackPreview: Window{45110e7 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@553779f, mPriority=0, mIsAnimationCallback=false, mOverrideBehavior=0}
+12-31 14:41:48.891  3823  3823 I ImeTracker: com.urujlabs.thumbolt:5d03faaf: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_CLOSE_CURRENT_SESSION fromUser false
+12-31 14:41:48.891  3823  3823 I ImeTracker: com.urujlabs.thumbolt:5d03faaf: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-31 14:41:49.624   680   789 D ActivityManager: freezing 4002 com.urujlabs.thumbolt.test
+12-31 14:41:52.919   680   809 I ImeTracker: com.urujlabs.thumbolt:7e94c536: setFinished at PHASE_CLIENT_ANIMATION_CANCEL with STATUS_TIMEOUT
+12-31 14:41:53.531   680   704 D AutofillManagerService: onBackKeyPressed()
+12-31 14:41:53.548  3823  3823 I ImeTracker: com.urujlabs.thumbolt:e293396c: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+12-31 14:41:53.556   680   809 I ImeTracker: com.urujlabs.thumbolt:1da99e33: onRequestShow at ORIGIN_SERVER reason ATTACH_NEW_INPUT fromUser false
+12-31 14:41:53.759   680  1817 D ImeInsetsSourceProvider: showImePostLayout cancelled, isScheduledAndReadyToShowIme: false, mImeRequester: null, serverVisible: true, frozen: false, mWindowContainer is: non-null, windowState: Window{2b4cda4 u0 InputMethod}, isDrawn: true, mGivenInsetsPending: false, dcTarget: Window{45110e7 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}, controlTarget: Window{45110e7 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}
+12-31 14:41:53.762   680  1817 I ImeTracker: com.urujlabs.thumbolt:e293396c: onCancelled at PHASE_WM_ABORT_SHOW_IME_POST_LAYOUT
+12-31 14:41:53.762   680  1817 D CoreBackPreview: Window{45110e7 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@f24df08, mPriority=0, mIsAnimationCallback=true, mOverrideBehavior=0}
+12-31 14:41:53.763   680  1168 I ImeTracker: com.urujlabs.thumbolt:1da99e33: onCancelled at PHASE_WM_POST_LAYOUT_NOTIFY_CONTROLS_CHANGED
+12-31 14:41:53.820   680  1168 D CoreBackPreview: Window{45110e7 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@b3660c6, mPriority=0, mIsAnimationCallback=false, mOverrideBehavior=0}
+12-31 14:41:53.820   680  1168 D CoreBackPreview: Window{45110e7 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@6c7b887, mPriority=0, mIsAnimationCallback=true, mOverrideBehavior=0}
+12-31 14:41:53.833   680  1818 V AutofillSession: Primary service component name: ComponentInfo{com.google.android.gms/com.google.android.gms.autofill.service.AutofillService}, secondary service component name: ComponentInfo{com.android.credentialmanager/com.android.credentialmanager.autofill.CredentialAutofillService}
+12-31 14:41:53.833   680  1818 V SecondaryProviderHandler: Creating a secondary provider handler with component name, ComponentInfo{com.android.credentialmanager/com.android.credentialmanager.autofill.CredentialAutofillService}
+12-31 14:41:53.842   680  1817 D AutofillSession: createPendingIntent for request 606
+12-31 14:41:53.842   680  1817 D ContentCapturePerUserService: Notified activity assist data for activity: Token{8050bf6 ActivityRecord{204925624 u0 com.urujlabs.thumbolt/.ui.MainActivity t18}} without a session Id
+12-31 14:41:53.845   680   680 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073741975@595787903
+12-31 14:41:53.849   680  1818 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:41:53.870   680  1817 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=324] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@e7bb70d, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 14:41:53.900   680   680 W FillRequestEventLogger: Shouldn't be logging AutofillFillRequestReported again for same event
+12-31 14:41:53.900   680   680 W FillResponseEventLogger: Shouldn't be logging AutofillFillRequestReported again for same event
+12-31 14:41:53.900   680   680 W PresentationStatsEventLogger: Empty dataset. Autofill ignoring log
+12-31 14:41:53.900   680   680 D AutofillSession: clearPendingIntentLocked
+12-31 14:41:53.900   680   680 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsResponseLocked called for:1073741975@595787903
+12-31 14:41:53.900   680   680 D AutofillInlineSuggestionsRequestSession: maybeNotifyFillUiEventLoked(): hasSuggestionToShow=false, mPreviousHasNonPinSuggestionShow=false
+12-31 14:41:53.900   680   680 D AutofillInlineSuggestionsRequestSession: Send inline response: 0
+12-31 14:41:53.903   680   704 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:41:53.905  4092  4092 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:595787903
+12-31 14:41:54.044   680  1817 I ActivityTaskManager: START u0 {flg=0x14000000 xflg=0x4 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 10216 (BAL_ALLOW_VISIBLE_WINDOW) result code=3
+12-31 14:41:54.051  3823  3823 I ImeTracker: com.urujlabs.thumbolt:6ceb15d8: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+12-31 14:41:54.052   680  1817 D CoreBackPreview: Window{45110e7 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@ebe8776, mPriority=0, mIsAnimationCallback=false, mOverrideBehavior=0}
+12-31 14:41:54.061  1098  1187 D WindowManagerShell: onActivityRestartAttempt: topActivity=ComponentInfo{com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}, wasVisible=true
+12-31 14:41:54.088   680  1168 D CoreBackPreview: Window{45110e7 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@fa9d177, mPriority=0, mIsAnimationCallback=true, mOverrideBehavior=0}
+12-31 14:41:54.160   680  1817 D CoreBackPreview: Window{45110e7 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@22aa1e4, mPriority=0, mIsAnimationCallback=false, mOverrideBehavior=0}
+12-31 14:41:54.165  3823  3823 I ImeTracker: com.urujlabs.thumbolt:3638c2af: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_CLOSE_CURRENT_SESSION fromUser false
+12-31 14:41:54.165  3823  3823 I ImeTracker: com.urujlabs.thumbolt:3638c2af: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-31 14:41:54.476  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 252493, 11701922, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@0@com.urujlabs.thumbolt>
+12-31 14:41:54.476  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 252501, 330962, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@0@com.urujlabs.thumbolt>
+12-31 14:41:54.476  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 252509, 11404940, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@0@com.urujlabs.thumbolt>
+12-31 14:41:54.476  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 252517, 1167716, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@0@com.urujlabs.thumbolt>
+12-31 14:41:54.537  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 252656, 72142052, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@0@com.urujlabs.thumbolt>
+12-31 14:41:54.537  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 252687, 2381722, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@0@com.urujlabs.thumbolt>
+12-31 14:41:54.538  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 252702, 6307068, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@0@com.urujlabs.thumbolt>
+12-31 14:41:54.538  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 252709, 1023523, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@0@com.urujlabs.thumbolt>
+12-31 14:41:54.538  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 252716, 3941433, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@0@com.urujlabs.thumbolt>
+12-31 14:41:54.538  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 252723, 1333824, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@0@com.urujlabs.thumbolt>
+12-31 14:41:54.538  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 252730, 5958383, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@0@com.urujlabs.thumbolt>
+12-31 14:41:58.752   680   704 D AutofillManagerService: onBackKeyPressed()
+12-31 14:41:58.764  3823  3823 I ImeTracker: com.urujlabs.thumbolt:e641c95c: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+12-31 14:41:58.853   680   809 I ImeTracker: com.urujlabs.thumbolt:417431f4: setFinished at PHASE_CLIENT_ANIMATION_CANCEL with STATUS_TIMEOUT
+12-31 14:41:58.966   680  1817 D CoreBackPreview: Window{45110e7 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@c38a203, mPriority=0, mIsAnimationCallback=true, mOverrideBehavior=0}
+12-31 14:41:59.038   680  1817 V AutofillSession: Primary service component name: ComponentInfo{com.google.android.gms/com.google.android.gms.autofill.service.AutofillService}, secondary service component name: ComponentInfo{com.android.credentialmanager/com.android.credentialmanager.autofill.CredentialAutofillService}
+12-31 14:41:59.038   680  1817 V SecondaryProviderHandler: Creating a secondary provider handler with component name, ComponentInfo{com.android.credentialmanager/com.android.credentialmanager.autofill.CredentialAutofillService}
+12-31 14:41:59.047   680   680 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073741984@1767256909
+12-31 14:41:59.052   680  1817 D AutofillSession: createPendingIntent for request 608
+12-31 14:41:59.053   680  1817 D ContentCapturePerUserService: Notified activity assist data for activity: Token{8050bf6 ActivityRecord{204925624 u0 com.urujlabs.thumbolt/.ui.MainActivity t18}} without a session Id
+12-31 14:41:59.054   680  1817 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:41:59.054   680  2618 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=324] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@e7bb70d, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 14:41:59.092   680   680 W FillRequestEventLogger: Shouldn't be logging AutofillFillRequestReported again for same event
+12-31 14:41:59.092   680   680 W FillResponseEventLogger: Shouldn't be logging AutofillFillRequestReported again for same event
+12-31 14:41:59.092   680   680 W PresentationStatsEventLogger: Empty dataset. Autofill ignoring log
+12-31 14:41:59.092   680   680 D AutofillSession: clearPendingIntentLocked
+12-31 14:41:59.092   680   680 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsResponseLocked called for:1073741984@1767256909
+12-31 14:41:59.092   680   680 D AutofillInlineSuggestionsRequestSession: maybeNotifyFillUiEventLoked(): hasSuggestionToShow=false, mPreviousHasNonPinSuggestionShow=false
+12-31 14:41:59.092   680   680 D AutofillInlineSuggestionsRequestSession: Send inline response: 0
+12-31 14:41:59.092   680   704 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:41:59.096  4092  4092 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:1767256909
+12-31 14:41:59.272  1098  1187 D WindowManagerShell: onActivityRestartAttempt: topActivity=ComponentInfo{com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}, wasVisible=true
+12-31 14:41:59.272   680  2618 I ActivityTaskManager: START u0 {flg=0x14000000 xflg=0x4 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 10216 (BAL_ALLOW_VISIBLE_WINDOW) result code=3
+12-31 14:41:59.286  3823  3823 I ImeTracker: com.urujlabs.thumbolt:e641c95c: onShown
+12-31 14:41:59.306  3823  3823 I ImeTracker: com.urujlabs.thumbolt:3d7f6781: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+12-31 14:41:59.307   680  1817 D CoreBackPreview: Window{45110e7 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@241cc62, mPriority=0, mIsAnimationCallback=false, mOverrideBehavior=0}
+12-31 14:41:59.378  3823  3823 I ImeTracker: com.urujlabs.thumbolt:3994dcd: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_CLOSE_CURRENT_SESSION fromUser false
+12-31 14:41:59.379  3823  3823 I ImeTracker: com.urujlabs.thumbolt:3994dcd: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-31 14:41:59.689  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 253482, 26492551, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@0@com.urujlabs.thumbolt>
+12-31 14:41:59.689  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 253512, 1763163, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@0@com.urujlabs.thumbolt>
+12-31 14:41:59.689  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 253520, 7329890, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@0@com.urujlabs.thumbolt>
+12-31 14:41:59.689  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 253528, 5284926, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@0@com.urujlabs.thumbolt>
+12-31 14:41:59.755  3823  3823 W FrameTracker: Missed App frame:UNKNOWN: 3, 253690, 69862961, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@0@com.urujlabs.thumbolt>
+12-31 14:41:59.755  3823  3823 W FrameTracker: Missed SF frame:UNKNOWN: 3, 253690, 69862961, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@0@com.urujlabs.thumbolt>
+12-31 14:41:59.755  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 253734, 2671012, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@0@com.urujlabs.thumbolt>
+12-31 14:42:04.052   680   809 I ImeTracker: com.urujlabs.thumbolt:6ceb15d8: setFinished at PHASE_CLIENT_ANIMATION_CANCEL with STATUS_TIMEOUT
+12-31 14:42:04.430   680   704 D AutofillManagerService: onBackKeyPressed()
+12-31 14:42:04.564  3823  3823 I ImeTracker: com.urujlabs.thumbolt:1d62cdbf: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+12-31 14:42:04.816   680  1818 D CoreBackPreview: Window{45110e7 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@9633d5e, mPriority=0, mIsAnimationCallback=true, mOverrideBehavior=0}
+12-31 14:42:04.896   680  1818 V AutofillSession: Primary service component name: ComponentInfo{com.google.android.gms/com.google.android.gms.autofill.service.AutofillService}, secondary service component name: ComponentInfo{com.android.credentialmanager/com.android.credentialmanager.autofill.CredentialAutofillService}
+12-31 14:42:04.896   680  1818 V SecondaryProviderHandler: Creating a secondary provider handler with component name, ComponentInfo{com.android.credentialmanager/com.android.credentialmanager.autofill.CredentialAutofillService}
+12-31 14:42:04.900   680   680 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073741993@1382857958
+12-31 14:42:04.901   680  1818 D AutofillSession: createPendingIntent for request 610
+12-31 14:42:04.902   680  1818 D ContentCapturePerUserService: Notified activity assist data for activity: Token{8050bf6 ActivityRecord{204925624 u0 com.urujlabs.thumbolt/.ui.MainActivity t18}} without a session Id
+12-31 14:42:04.902   680  1818 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:42:04.903   680  1818 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=324] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@e7bb70d, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 14:42:04.916   680   680 W FillRequestEventLogger: Shouldn't be logging AutofillFillRequestReported again for same event
+12-31 14:42:04.916   680   680 W FillResponseEventLogger: Shouldn't be logging AutofillFillRequestReported again for same event
+12-31 14:42:04.916   680   680 W PresentationStatsEventLogger: Empty dataset. Autofill ignoring log
+12-31 14:42:04.916   680   680 D AutofillSession: clearPendingIntentLocked
+12-31 14:42:04.916   680   680 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsResponseLocked called for:1073741993@1382857958
+12-31 14:42:04.917   680   680 D AutofillInlineSuggestionsRequestSession: maybeNotifyFillUiEventLoked(): hasSuggestionToShow=false, mPreviousHasNonPinSuggestionShow=false
+12-31 14:42:04.917   680   680 D AutofillInlineSuggestionsRequestSession: Send inline response: 0
+12-31 14:42:04.917   680   704 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:42:04.930  4092  4092 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:1382857958
+12-31 14:42:05.050  3823  3839 I E2E     :   ok    pages stand clear of the clock (128 px)
+12-31 14:42:05.112  3823  3823 I ImeTracker: com.urujlabs.thumbolt:1d62cdbf: onShown
+12-31 14:42:05.157   680  1817 D ActivityManager: sync unfroze 4002 com.urujlabs.thumbolt.test for 19
+12-31 14:42:05.178  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 254757, 7152994, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@0@com.urujlabs.thumbolt>
+12-31 14:42:05.178  3823  3823 W FrameTracker: Missed SF frame:JANK_COMPOSER, 254779, 6077140, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@0@com.urujlabs.thumbolt>
+12-31 14:42:05.489  3823  3839 I E2E     : memory: TOTAL   148996   136316     6184       14   297048   180750   141606    34270
+12-31 14:42:05.489  3823  3839 I E2E     : ALL GOOD
+12-31 14:42:05.493   680  1817 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10216 user=0: finished inst
+12-31 14:42:05.495  3806  3806 I AndroidRuntime: VM exiting with result code 0.
+12-31 14:42:05.501   680  1817 I ActivityManager: Killing 3823:com.urujlabs.thumbolt/u0a216 (adj 0): stop com.urujlabs.thumbolt due to finished inst
+12-31 14:42:05.507   680   680 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:42:05.507   680   680 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:42:05.507   680  1817 W ActivityTaskManager: Force removing ActivityRecord{204925624 u0 com.urujlabs.thumbolt/.ui.MainActivity t18 f}}: app died, no saved state
+12-31 14:42:05.509  1098  1187 V WindowManagerShell: Transition requested (#235): android.os.BinderProxy@66529e4 TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=18 effectiveUid=10216 displayId=0 isRunning=false baseIntent=Intent { flg=0x14000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity} numActivities=0 lastActiveTime=1383041 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@62e7e4d} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=true lastNonFullscreenBounds=Rect(269, 661 - 812, 1741) capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false eligibleForLetterboxEducation= false isLetterboxEducationEnabled= false isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 0, 0) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=undefined}} topActivityMainWindowFrame=null}, pipChange = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 235 }
+12-31 14:42:05.594   680   800 W InputDispatcher: channel '2b4cda4 InputMethod' ~ Consumer closed input channel or an error occurred.  events=0x9
+12-31 14:42:05.594   680   800 E InputDispatcher: channel '2b4cda4 InputMethod' ~ Channel is unrecoverably broken and will be disposed!
+12-31 14:42:05.595   680  1822 V ActivityManager: Got obituary of 3823:com.urujlabs.thumbolt
+12-31 14:42:05.625   680   800 I WindowManager: WINDOW DIED Window{2b4cda4 u0 InputMethod}
+12-31 14:42:05.628   680  1076 I WindowManager: WIN DEATH: Window{45110e7 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}
+12-31 14:42:05.670   680   707 W ActivityTaskManager: Unable to send transaction to client proc com.urujlabs.thumbolt: no app thread
+12-31 14:42:06.202   680   703 V WindowManager: Sent Transition (#235) createdAt=12-31 14:42:05.507 via request=TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=18 effectiveUid=10216 displayId=0 isRunning=false baseIntent=Intent { flg=0x14000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity} numActivities=0 lastActiveTime=1383041 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{59671e8 Task{1363091 #18 type=standard A=10216:com.urujlabs.thumbolt}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=true lastNonFullscreenBounds=Rect(269, 661 - 812, 1741) capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false eligibleForLetterboxEducation= false isLetterboxEducationEnabled= false isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 0, 0) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=undefined}} topActivityMainWindowFrame=null}, pipChange = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 235 }
+12-31 14:42:06.203   680   703 V WindowManager:         {WCT{RemoteToken{75d917a Task{8cffa0d #8 type=standard A=10217:com.urujlabs.thumbolt.test}}} m=TO_FRONT f=MOVE_TO_TOP leash=Surface(name=Task=8)/@0xbc5b870 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1},
+12-31 14:42:06.203   680   703 V WindowManager:         {WCT{RemoteToken{59671e8 Task{1363091 #18 type=standard A=10216:com.urujlabs.thumbolt}}} m=CLOSE f=NONE leash=Surface(name=Task=18)/@0xeda31fc sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1}
+12-31 14:42:06.273   680  1368 D CoreBackPreview: Window{3e3e964 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@fd99de7, mPriority=0, mIsAnimationCallback=true, mOverrideBehavior=0}
+12-31 14:42:06.275   680   809 I ImeTracker: com.urujlabs.thumbolt.test:d88ab561: onRequestShow at ORIGIN_SERVER reason SHOW_RESTORE_IME_VISIBILITY fromUser false
+12-31 14:42:06.276  4002  4002 I ImeTracker: com.urujlabs.thumbolt.test:d88ab561: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
