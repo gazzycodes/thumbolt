@@ -1,0 +1,256 @@
+Android 14 (34), 1080x2209 at 420
+- first words
+  ok    mixed-language text arrives untouched
+- swiping: beside tapping, with no letter lost
+  ok    + swiping on, tapped: 74 letters, one every 194 ms (62 words a minute)
+  the test's own hand stopped for 287 ms on a key, so once more
+  ok    + swiping on, tapped: 74 letters, one every 60 ms (199 words a minute)
+  the test's own hand stopped for 422 ms on a key, so once more
+  ok    + swiping on, tapped: 74 letters, one every 45 ms (268 words a minute)
+  ok    + swiping on, tapped: 74 letters, one every 30 ms (399 words a minute)
+  ok    swiping on: 299 random letters
+  ok    + six words swiped
+  ok    + swiped and tapped in one sentence
+  ok    + one press takes a swiped word back: "Good morning, see you at station tomorrow" to "Good morning, see you at station "
+  ok    after a swipe the keys come to rest (0 drawn)
+  ok    and the word is there
+  ok    + in a web page: Hello there
+  ok    + never in a password field: -
+  ok    switched off, a slide is one key: h
+- delete, hold, slide
+  ok    one press takes one letter
+  ok    sliding left takes words (left: "")
+  ok    sliding back returns them
+  ok    holding empties the field
+- long press and symbols
+  ok    holding e gives its small symbol
+  ok    letters come back after a space
+  ok    ?123 held with one thumb while the other taps
+  ok    and back to letters on lifting
+- capitals and full stop
+  ok    capital at the start, two spaces make a full stop
+- languages
+  ok    hi: नमस्ते
+  ok    bn: আমি
+  ok    ar: مرحبا
+  ok    ur: شکریہ
+  ok    ru: привет
+  ok    ta: வணக்கம்
+  ok    th: สวัสดี
+  ok    el: καλησπερα
+  ok    tr: ışık
+  ok    Korean letters join into syllables
+  ok    and come apart one at a time
+- drafts: whatever way you leave
+  ok    + chat, left by home right after the last letter: [see you at nine]
+  ok    + web, left by home right after the last letter: [see you at nine]
+  ok    + chat, left by recent apps right after the last letter: [see you at nine]
+  ok    + web, left by recent apps right after the last letter: [see you at nine]
+  ok    + chat, left by back right after the last letter: [see you at nine]
+  ok    + web, left by back right after the last letter: [see you at nine]
+  ok    + chat, left by the screen going off right after the last letter: [see you at nine]
+  ok    + web, left by the screen going off right after the last letter: [see you at nine]
+  ok    + a long text is whole: 1395 letters, starts a b long, ends on and the end
+  ok    a box that tells nothing is recognised
+  ok    there our own keys are what is kept: [typed in the dar]
+- drafts: in real apps
+  ok    + a text message (com.google.android.apps.messaging), left right after the last letter: [Typed in a real app (0)]
+    back there: keyboard false, box "null", [Word approach, Word appear], [Typed in a real app (0)]
+  ok    still there after coming back
+  a new contact (com.google.android.contacts): the keyboard didn't come
+  a calendar entry (com.google.android.calendar): no box to type in
+  ok    + a page in the browser (com.android.chrome), left right after the last letter: [Typed in a real app (0)]
+    back there: keyboard false, box "null", [Word approach, Word appear], [Typed in a real app (0)]
+  ok    still there after coming back
+  a mail (com.google.android.gm): no box to type in
+  no app for the settings search
+  2 apps typed in
+- bottom: nothing touches Android's icons
+  ok    buttons, bar shown: keys end at 2272, icons start at 2274 (126 high), bars say 126 and 0, room kept 126, keyboard ends at 2400 of 2400
+  ok    buttons, bar shown: every menu and list ends above them []
+  ok    buttons, bar shown, height 1.18: keys end at 2271, icons start at 2274 (126 high), bars say 126 and 0, room kept 126, keyboard ends at 2400 of 2400
+  ok    buttons, bar shown, numberRow true: keys end at 2272, icons start at 2274 (126 high), bars say 126 and 0, room kept 126, keyboard ends at 2400 of 2400
+  ok    buttons, bar shown, oneHand left: keys end at 2272, icons start at 2274 (126 high), bars say 126 and 0, room kept 126, keyboard ends at 2400 of 2400
+  ok    buttons, bar hidden by the app: keys end at 2272, icons start at 2274 (126 high), bars say 126 and 0, room kept 126, keyboard ends at 2400 of 2400
+  ok    buttons, bar hidden by the app: every menu and list ends above them []
+  ok    buttons, bar hidden by the app, height 1.18: keys end at 2271, icons start at 2274 (126 high), bars say 126 and 0, room kept 126, keyboard ends at 2400 of 2400
+  ok    buttons, bar hidden by the app, numberRow true: keys end at 2272, icons start at 2274 (126 high), bars say 126 and 0, room kept 126, keyboard ends at 2400 of 2400
+  ok    buttons, bar hidden by the app, oneHand left: keys end at 2272, icons start at 2274 (126 high), bars say 126 and 0, room kept 126, keyboard ends at 2400 of 2400
+  ok    gestures, bar shown: keys end at 2272, icons start at 2274 (126 high), bars say 126 and 0, room kept 126, keyboard ends at 2400 of 2400
+  ok    gestures, bar shown: every menu and list ends above them []
+  ok    gestures, bar shown, height 1.18: keys end at 2271, icons start at 2274 (126 high), bars say 126 and 0, room kept 126, keyboard ends at 2400 of 2400
+  ok    gestures, bar shown, numberRow true: keys end at 2272, icons start at 2274 (126 high), bars say 126 and 0, room kept 126, keyboard ends at 2400 of 2400
+  ok    gestures, bar shown, oneHand left: keys end at 2272, icons start at 2274 (126 high), bars say 126 and 0, room kept 126, keyboard ends at 2400 of 2400
+  ok    gestures, bar hidden by the app: keys end at 2272, icons start at 2274 (126 high), bars say 126 and 0, room kept 126, keyboard ends at 2400 of 2400
+  ok    gestures, bar hidden by the app: every menu and list ends above them []
+  ok    gestures, bar hidden by the app, height 1.18: keys end at 2271, icons start at 2274 (126 high), bars say 126 and 0, room kept 126, keyboard ends at 2400 of 2400
+  ok    gestures, bar hidden by the app, numberRow true: keys end at 2272, icons start at 2274 (126 high), bars say 126 and 0, room kept 126, keyboard ends at 2400 of 2400
+  ok    gestures, bar hidden by the app, oneHand left: keys end at 2272, icons start at 2274 (126 high), bars say 126 and 0, room kept 126, keyboard ends at 2400 of 2400
+  ok    in all 37 themes the keys end above the icons []
+- recorder: that was odd
+  ok    it records, without words
+  ok    marked, and offered to send: [Send the record, What is in the record, Copies]
+  ok    the moment is in the record
+  ok    no typed word is in it
+  ok    taps, boxes and a picture are
+  239 kB, 3230 lines
+    Dec 31 14:26:42.456  open    com.urujlabs.thumbolt.test, TEXT field 4711, type 0x2c001, options 0x40000001, new, text 0 before 0 after, readable, fixes OFF
+    Dec 31 14:26:43.347  drawing night-reading: 0 keys, 2 frames, ours 0 ms, worst 338 µs, whole frames 0 ms, graphics chip 0 ms, worst 0 µs, 0 late
+    Dec 31 14:26:43.366  open    com.urujlabs.thumbolt.test, TEXT field 4711, type 0x2c001, options 0x40000001, new, text 0 before 0 after, readable, fixes OFF
+    Dec 31 14:26:46.478  drawing night-reading: 0 keys, 1 frames, ours 2 ms, worst 2222 µs, whole frames 961 ms, graphics chip 708 ms, worst 886365 µs, 2 late
+    Dec 31 14:26:46.478  drawing afterglow: 0 keys, 1 frames, ours 1 ms, worst 1006 µs, whole frames 83 ms, graphics chip 75 ms, worst 83582 µs, 1 late
+    Dec 31 14:26:46.508  open    com.urujlabs.thumbolt.test, TEXT field 4711, type 0x2c001, options 0x40000001, new, text 0 before 0 after, readable, fixes OFF
+    Dec 31 14:26:50.434  offer   for 4 long: [], 2 emoji, 657 µs
+    Dec 31 14:26:52.662  ODD     marked. keyboard 1080x874 at 0,0 in a window of 1080x874; row 154.875, strip 115.5, keys 619.5, free below 13.125, kept for the phone 126; LETTERS, OFF, panel none, strip shows [emoji emoji !clipboard !drafts !shortcuts !emoji !edit !undo !left !right] for words; TEXT in com.urujlabs.thumbolt.test, cursor 18..18, 18 before, 0 after; theme afterglow, language en, fixes 
+  ok    in a private field nothing is noted
+  ok    with words allowed they are there
+  ok    but never from private or password fields
+  ok    turning that off erases them
+  one note costs 0.788 µs, at most 22.666 µs
+  ok    off means off
+- size: pulled by its handles
+  ok    pulled taller: 942 from 874, 1.1101695
+  ok    never smaller than can be typed on: 0.7
+  ok    pulled in from the left: right 0.825
+  ok    and back to full width
+  ok    after pulling
+- copies follow
+  ok    a copy made in another app is kept
+  ok    and pasted from the strip
+- history: kept, locked and found again
+  ok    + one sent, one left: [(then home, 0), (old bridge at nine, 1)]
+  ok    nothing readable on the disk
+  ok    + deleted text stays findable: [(a longer thought that will go away, 2), (then home, 0), (old bridge at nine, 1)]
+  ok    + nothing from password, private and number boxes, no card number: [my card is ••• ok, a longer thought that will go away, then home, old bridge at nine]
+  ok    a pause is written on the strip: [Not saving, tap to save again, Copies, Drafts, Shortcuts, Emoji, Editing pad, Undo, Cursor left, Cursor right]
+  ok    nothing kept while paused
+  1 writes while typing 216 letters, 2 with the rest after it, 28.56874 ms in all
+  ok    nothing is written while the thumbs are busy
+  Pin set to '1379'
+  ok    written while locked away
+  ok    + with a screen lock nothing opens without the person
+  in front: mCurrentFocus=Window{4e505f6 u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}
+  shows: Drafts and history/Settings/Unsent/Everything typed//Sent/Unsent/Deleted/Test fields/Delete…/only for my eyes/Test fields, 2 min. ago, not s
+  ok    + and it opens with the screen lock
+  ok    it can go back into the app
+  ok    + one tap puts it back: "only for my eyes"
+  Lock credential cleared
+  with the screen lock taken off: lost
+  ok    taking the lock off doesn't open it
+  ok    and the page says so
+  ok    + kept after the lock was taken off: [typed without a lock]
+  ok    + kept after a new lock was set: [typed with a new lock, typed without a lock]
+  ok    + and a new one starts after that
+- fields of every kind
+  ok    number field opens the number pad
+  ok    numbers
+  ok    @ is on the keys for mail addresses
+  ok    mail address
+  ok    / is on the keys for web addresses
+- voice
+  strip says: English speech is not set up here
+  ok    talk and tap in one message
+  ok    taking back speech never takes typed letters
+  ok    typing goes on after voice
+  ok    voice stays off in password fields
+- capitals and spaces
+  ok    a space after the comma, I and Monday
+  ok    no space before a comma: Hello, how are you I am here on Monday,
+  ok    unless it is taken back: Hello, how are you I am here on Monday ,
+- the wand tells the truth
+  ok    quiet in an empty box
+  ok    lit with 2 after a short rest: 2
+  ok    sent with the button of the app: quiet at once: 0
+  ok    lit again
+  ok    also when the app starts its box anew: 0
+  ok    a line that asks for no fixing has no wand
+  ok    all marked and deleted: 0
+  ok    put in from the copies: 2
+  ok    another text put there by the app: 0
+  ok    and one with a slip: 1
+  ok    another box: 0
+  ok    after a turn it fits the text: 1 for thier 
+  ok    one tap fixes it
+  ok    and it goes quiet
+  ok    no wand over a password
+- suggestions
+  offers: [Word tomorrow, Copies, Drafts, Shortcuts, Emoji]
+  ok    a tapped word goes in with its space
+  ok    which makes way for a comma
+  ok    an emoji in the word's place
+  ok    one tap brings the word back
+  ok    the next word, from this person's own typing: [Word milte, Copies, Drafts, Shortcuts]
+  ok    switched off, the row above the keys stays as it was
+  ok    nothing is suggested for a password
+  ok    private fields teach it nothing
+  ok    nor does taking back a fix there leave a trace: ds thid 
+- every app its own way
+  ok    this app has its own theme
+  ok    its own autocorrect
+  ok    and types
+  ok    another app keeps the main one
+  ok    and the main size
+  ok    and it can follow the main setup again
+- every box in the app
+  ok    home, "Type here to try it": a whole phrase, the keyboard stays
+  ok    search, "What are you looking for?": a whole phrase, the keyboard stays
+  ok    correct, "Try it here: type a word wro": a whole phrase, the keyboard stays
+  ok    words, "Find a word": a whole phrase, the keyboard stays
+  ok    languages, "Search 262 languages": a whole phrase, the keyboard stays
+  ok    board, "; { } ( ) / \ or words": a whole phrase, the keyboard stays
+  ok    money, "Name, country or code": a whole phrase, the keyboard stays
+  ok    voice, "um, uh": a whole phrase, the keyboard stays
+  ok    voice, "": a whole phrase, the keyboard stays
+  ok    speed, "Type the line above": a whole phrase, the keyboard stays
+  ok    row:com.urujlabs.thumbolt, "What it should type": a whole phrase, the keyboard stays
+  ok    choose, "Search apps": a whole phrase, the keyboard stays
+  ok    shortcut, "addr": a whole phrase, the keyboard stays
+  ok    shortcut, "The whole text": a whole phrase, the keyboard stays
+  ok    a question, "": a whole phrase, the keyboard stays
+  ok    a question, "": a whole phrase, the keyboard stays
+- the bottom edge
+  ok    afterglow over a light app: the edge below the keys has the theme's color (7 of 180 points off, bar of 126 px)
+  ok    afterglow over a dark app: the edge below the keys has the theme's color (7 of 180 points off, bar of 126 px)
+  ok    rice-paper over a light app: the edge below the keys has the theme's color (7 of 180 points off, bar of 126 px)
+  ok    rice-paper over a dark app: the edge below the keys has the theme's color (7 of 180 points off, bar of 126 px)
+  ok    a band kept free: the edge below the keys has the theme's color (7 of 180 points off, bar of 126 px)
+  ok    gestures, light app: the edge below the keys has the theme's color (1 of 180 points off, bar of 126 px)
+  ok    gestures, dark app: the edge below the keys has the theme's color (1 of 180 points off, bar of 126 px)
+  ok    typing with gestures on
+- setting it up
+  ok    a fresh phone starts at the first step
+  it says: Thumbolt | Two steps and you can type | Android asks you to allow every new keyboard. It warns that a keyboard can read what you type, which is true of all of them. This one has no internet permission, so it can't send what you type anywhere. | 1. Allow it | 2
+  ok    coming back moves on to choosing it
+  it says: Thumbolt | One step left | Pick Thumbolt as the keyboard your phone uses. | Allowed | 2. Switch to it |  | Yours | Autocorrect and punctuation | Fixes, suggestions, capitals, spaces, your own words | Off | Themes | Pick one, change any detail, or make your own
+  ok    chosen, and ready
+- copies on their way to the PC
+  ok    without it, it is called LinkWand
+  ok    and no switch for it shows
+  Success
+  ok    + Sidekick, its earlier version, takes nothing from this keyboard, so no switch promises it
+  Success
+  ok    + LinkWand takes it: [through LinkWand]
+  ok    + and once: [through LinkWand]
+  ok    the list of copies knows the PC: Copies/To PC: on/Clear/New copies also go to Test PC. Tap one below to put it in./through LinkWand/Test fields, just now
+  ok    + twelve quick ones: in order, none twice: 12
+  ok    + what came from the PC stays, and so does a code: []
+  ok    + LinkWand says no (shut)
+  ok    and the list says why: Copies/To PC: on/Clear/LinkWand's own switch for this is off, so copies stay here. Tap one below to put it in./while it is shut/Test fields,
+  ok    + LinkWand says no (held)
+  ok    and the list says why: Copies/To PC: on/Clear/The last copy stayed here. Sending to the PC is off or paused in LinkWand. Tap one below to put it in./while it is he
+  ok    + LinkWand says no (alone)
+  ok    and the list says why: Copies/To PC: on/Clear/No PC is connected right now, so copies stay here. Tap one below to put it in./while it is alone/Test fields, just no
+  ok    + LinkWand says no (breaks)
+  ok    and the list says why: Copies/To PC: on/Clear/No PC is connected right now, so copies stay here. Tap one below to put it in./while it is breaks/Test fields, just n
+  ok    + on again
+  ok    + a LinkWand that isn't the real one gets nothing
+  ok    both gone, nothing left of it
+- every theme types
+  ok    37 themes typed on
+- the app's own pages
+  bars: [126, 126, 126, 0, 2400, 2400]
+  ok    pages stand clear of the clock (128 px)
+memory: TOTAL   162922   147168     6856        0   302408   177912   138284    34803
+ALL GOOD
+ALL GOOD
+
