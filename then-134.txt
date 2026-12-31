@@ -1,0 +1,32 @@
+Android 29, 0.210
+- updated: 0.210
+  ok    a newer version
+  ok    it is still the keyboard
+  ok    as tall as before: 948 and 948
+  ok    and it looks the same: 99 of 100 points
+  ok    it types: Hello there 
+  ok    the menu opens
+  ok    the draft is there
+  ok    and the copy
+  ok    and what it learned
+  ok    and the history, behind the screen lock
+- nothing speaks of the move any more
+  ok    on the page home: nothing
+  ok    on the page about: nothing
+  ok    on the page privacy: nothing
+  ok    on the page guide: nothing
+  ok    on the page backup: nothing
+  ok    on the page move: nothing
+- a backup, there and back
+  ok    save
+  ok    a file with the settings, 260 letters
+  ok    nothing in it that is no setting
+  ok    made low: 812
+  ok    bring it back
+  ok    the file is offered
+  ok    back in the app
+  ok    as tall as before again: 948
+  ok    and the same look: 99 of 100 points
+  ok    what it learned stayed
+ALL GOOD
+INSTRUMENTATION_CODE: 0

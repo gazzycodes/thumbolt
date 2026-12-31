@@ -1,0 +1,858 @@
+12-31 09:08:42.388  1954  1995 V BackupManagerService: restoreAtInstall pkg=com.urujlabs.thumbolt.pairtest token=1 restoreSet=0
+12-31 09:08:42.433  1954  1982 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt.pairtest flg=0x4000010 (has extras) } to com.android.packageinstaller/.PackageInstalledReceiver
+12-31 09:08:42.433  1954  1982 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt.pairtest flg=0x4000010 (has extras) } to com.android.gallery3d/.app.PackagesMonitor
+12-31 09:08:42.433  1954  1982 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt.pairtest flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-31 09:08:42.572  3689  3689 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:08:42.573  3689  3689 I AndroidRuntime: Using default boot image
+12-31 09:08:42.573  3689  3689 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:08:42.619  3689  3689 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-31 09:08:42.621  1954  2712 I ActivityManager: Force stopping com.urujlabs.thumbolt.pairtest appid=10116 user=0: start instr
+12-31 09:08:42.633  1954  1983 I ActivityManager: Start proc 3703:com.urujlabs.thumbolt.pairtest/u0a116 for added application com.urujlabs.thumbolt.pairtest
+12-31 09:08:42.769  3703  3724 I E2E     : Android 29, ?
+12-31 09:08:42.828  3739  3739 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:08:42.829  3739  3739 I AndroidRuntime: Using default boot image
+12-31 09:08:42.829  3739  3739 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:08:42.873  3739  3739 D AndroidRuntime: Calling main entry com.android.commands.locksettings.LockSettingsCmd
+12-31 09:08:43.235  3739  3739 D AndroidRuntime: Shutting down VM
+12-31 09:08:43.259  3703  3724 I E2E     : - the earlier name, lived with
+12-31 09:08:43.340  1954  1995 I PackageManager.DexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/com.uruj.keyboard-iOkdj0otPhzWCp_AQ_d44A==/base.apk pkg=com.uruj.keyboard isa=x86_64 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/com.uruj.keyboard-iOkdj0otPhzWCp_AQ_d44A==/oat classLoaderContext=PCL[]
+12-31 09:08:43.340  1792  2051 V installd: DexInv: --- BEGIN '/data/app/com.uruj.keyboard-iOkdj0otPhzWCp_AQ_d44A==/base.apk' ---
+12-31 09:08:43.347  3783  3783 I dex2oat : /apex/com.android.runtime/bin/dex2oat --input-vdex-fd=-1 --output-vdex-fd=10 --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=speed-profile --classpath-dir=/data/app/com.uruj.keyboard-iOkdj0otPhzWCp_AQ_d44A== --class-loader-context=PCL[] --generate-mini-debug-info --compact-dex-level=none --compilation-reason=install
+12-31 09:08:44.690  1792  2051 V installd: DexInv: --- END '/data/app/com.uruj.keyboard-iOkdj0otPhzWCp_AQ_d44A==/base.apk' (success) ---
+12-31 09:08:44.711  1954  1982 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) } to com.android.packageinstaller/.PackageInstalledReceiver
+12-31 09:08:44.711  1954  1982 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) } to com.android.gallery3d/.app.PackagesMonitor
+12-31 09:08:44.711  1954  1982 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-31 09:08:44.719  3703  3724 I E2E     :         Success, 0.134
+12-31 09:08:44.773  1954  1983 I ActivityManager: Start proc 3807:com.uruj.keyboard/u0a117 for service {com.uruj.keyboard/com.uruj.keyboard.ime.KeyboardService}
+12-31 09:08:44.789  3807  3807 W m.uruj.keyboar: Unexpected CPU variant for X86 using defaults: x86_64
+12-31 09:08:44.910  3807  3807 W m.uruj.keyboar: Accessing hidden method Landroid/view/Window;->getInsetsController()Landroid/view/WindowInsetsController; (blacklist, linking, denied)
+12-31 09:08:44.910  3807  3807 I chatty  : uid=10117(u0_a117) com.uruj.keyboard identical 1 line
+12-31 09:08:44.910  3807  3807 W m.uruj.keyboar: Accessing hidden method Landroid/view/Window;->getInsetsController()Landroid/view/WindowInsetsController; (blacklist, linking, denied)
+12-31 09:08:45.464  3703  3724 I E2E     :   ok    com.uruj.keyboard is the keyboard
+12-31 09:08:45.466  1954  2540 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10116
+12-31 09:08:45.560  3703  3703 W RenderThread: type=1400 audit(0.0:13): avc: denied { write } for name="property_service" dev="tmpfs" ino=9436 scontext=u:r:untrusted_app:s0:c116,c256,c512,c768 tcontext=u:object_r:property_socket:s0 tclass=sock_file permissive=0 app=com.urujlabs.thumbolt.pairtest
+12-31 09:08:45.592  3703  3703 I E2E     : field made, again=false
+12-31 09:08:46.411  1954  1981 I ActivityTaskManager: Displayed com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity: +912ms
+12-31 09:08:46.720  3807  3807 W RenderThread: type=1400 audit(0.0:14): avc: denied { write } for name="property_service" dev="tmpfs" ino=9436 scontext=u:r:untrusted_app:s0:c117,c256,c512,c768 tcontext=u:object_r:property_socket:s0 tclass=sock_file permissive=0 app=com.uruj.keyboard
+12-31 09:08:47.205  3807  3820 I m.uruj.keyboar: Background young concurrent copying GC freed 48660(5250KB) AllocSpace objects, 18(4480KB) LOS objects, 31% free, 13MB/19MB, paused 3.535ms total 413.932ms
+12-31 09:09:00.992  3807  3820 I m.uruj.keyboar: NativeAlloc concurrent copying GC freed 176402(4662KB) AllocSpace objects, 3(1916KB) LOS objects, 39% free, 9306KB/15MB, paused 552us total 100.547ms
+12-31 09:09:03.271  1954  3876 I PackageManager.DexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/com.urujlabs.thumbolt.pairtest-skguceSD_I42tWd32AoKFg==/base.apk pkg=com.urujlabs.thumbolt.pairtest isa=x86_64 dexoptFlags=boot_complete,debuggable,public,enable_hidden_api_checks targetFilter=verify oatDir=/data/app/com.urujlabs.thumbolt.pairtest-skguceSD_I42tWd32AoKFg==/oat classLoaderContext=PCL[]
+12-31 09:09:03.275  1792  2051 V installd: DexInv: --- BEGIN '/data/app/com.urujlabs.thumbolt.pairtest-skguceSD_I42tWd32AoKFg==/base.apk' ---
+12-31 09:09:03.294  3877  3877 I dex2oat : /apex/com.android.runtime/bin/dex2oat --input-vdex-fd=-1 --output-vdex-fd=10 --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=verify --debuggable --classpath-dir=/data/app/com.urujlabs.thumbolt.pairtest-skguceSD_I42tWd32AoKFg== --class-loader-context=PCL[] --generate-mini-debug-info --compact-dex-level=none --compilation-reason=boot
+12-31 09:09:03.786  1792  2051 V installd: DexInv: --- END '/data/app/com.urujlabs.thumbolt.pairtest-skguceSD_I42tWd32AoKFg==/base.apk' (success) ---
+12-31 09:09:04.031  1954  3876 I BackgroundDexOptService: Pinning optimized code {com.urujlabs.thumbolt.pairtest}
+12-31 09:09:26.034  3703  3724 I E2E     :   ok    it types: Chaloge kal chaloge kal chaloge kal chaloge kal 
+12-31 09:09:26.093  1954  3360 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.uruj.keyboard/.ui.MainActivity (has extras)} from uid 0
+12-31 09:09:26.157  3807  3807 W m.uruj.keyboar: Accessing hidden method Landroid/view/Window;->getInsetsController()Landroid/view/WindowInsetsController; (blacklist, linking, denied)
+12-31 09:09:27.017  1954  1981 I ActivityTaskManager: Displayed com.uruj.keyboard/.ui.MainActivity: +861ms
+12-31 09:09:29.023  3703  3724 I E2E     :   ok    keys made tall
+12-31 09:09:29.632  1954  2185 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.uruj.keyboard/.ui.MainActivity (has extras)} from uid 0
+12-31 09:09:31.217  3944  3944 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:09:31.218  3944  3944 I AndroidRuntime: Using default boot image
+12-31 09:09:31.218  3944  3944 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:09:31.257  3944  3944 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:09:31.643  3944  3944 D AndroidRuntime: Shutting down VM
+12-31 09:09:32.962  3703  3724 I E2E     :   ok    another theme picked
+12-31 09:09:33.863  1954  2911 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10116
+12-31 09:09:35.561  1954  3360 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10116
+12-31 09:09:50.471  3703  3724 I E2E     : - brought over to 0.202
+12-31 09:09:50.530  1954  1995 I PackageManager.DexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/com.urujlabs.thumbolt-jLTTadYaRC0duoixw9T5yQ==/base.apk pkg=com.urujlabs.thumbolt isa=x86_64 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/com.urujlabs.thumbolt-jLTTadYaRC0duoixw9T5yQ==/oat classLoaderContext=PCL[]
+12-31 09:09:50.531  1792  2051 V installd: DexInv: --- BEGIN '/data/app/com.urujlabs.thumbolt-jLTTadYaRC0duoixw9T5yQ==/base.apk' ---
+12-31 09:09:50.537  3985  3985 I dex2oat : /apex/com.android.runtime/bin/dex2oat --input-vdex-fd=-1 --output-vdex-fd=10 --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=speed-profile --classpath-dir=/data/app/com.urujlabs.thumbolt-jLTTadYaRC0duoixw9T5yQ== --class-loader-context=PCL[] --generate-mini-debug-info --compact-dex-level=none --compilation-reason=install
+12-31 09:09:51.959  1792  2051 V installd: DexInv: --- END '/data/app/com.urujlabs.thumbolt-jLTTadYaRC0duoixw9T5yQ==/base.apk' (success) ---
+12-31 09:09:51.978  1954  2185 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.android.packageinstaller/.PackageInstalledReceiver
+12-31 09:09:51.979  3703  3724 I E2E     :         Success, 0.202
+12-31 09:09:51.989  1954  2185 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:09:52.009  1954  1982 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.android.gallery3d/.app.PackagesMonitor
+12-31 09:09:52.009  1954  1982 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-31 09:09:52.059  1954  1983 I ActivityManager: Start proc 4003:com.urujlabs.thumbolt/u0a118 for activity {com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}
+12-31 09:09:52.350  4003  4003 W RenderThread: type=1400 audit(0.0:15): avc: denied { write } for name="property_service" dev="tmpfs" ino=9436 scontext=u:r:untrusted_app:s0:c118,c256,c512,c768 tcontext=u:object_r:property_socket:s0 tclass=sock_file permissive=0 app=com.urujlabs.thumbolt
+12-31 09:09:52.487  4003  4003 I chatty  : uid=10118(u0_a118) com.urujlabs.thumbolt identical 1 line
+12-31 09:09:53.180  1954  1981 I ActivityTaskManager: Displayed com.urujlabs.thumbolt/.ui.MainActivity: +1s171ms
+12-31 09:09:55.234  3703  3724 I E2E     :   ok    the move starts
+12-31 09:09:55.286  3703  3724 I E2E     :   ok    it knows what is there
+12-31 09:09:57.686  3703  3724 I E2E     :   ok    everything is here
+12-31 09:09:58.420  3703  3724 I E2E     :   ok    com.urujlabs.thumbolt is the keyboard
+12-31 09:09:58.428  1954  1982 I ActivityManager: Force stopping com.uruj.keyboard appid=10117 user=-1: deletePackageX
+12-31 09:09:58.428  1954  1982 I ActivityManager: Killing 3807:com.uruj.keyboard/u0a117 (adj 700): stop com.uruj.keyboard
+12-31 09:09:58.433  1954  1982 W ActivityTaskManager: Force removing ActivityRecord{f3c22e2 u0 com.uruj.keyboard/.ui.MainActivity t7 f}: app died, no saved state
+12-31 09:09:58.495  1954  2619 W LaunchParamsPersister: Failed to delete /data/system_ce/0/launch_params/com.uruj.keyboard_.ui.MainActivity.xml
+12-31 09:09:58.514  1954  1995 I ActivityManager: Force stopping com.uruj.keyboard appid=10117 user=0: pkg removed
+12-31 09:09:58.534  1954  1982 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) } to com.android.gallery3d/.app.PackagesMonitor
+12-31 09:09:58.536  1954  1982 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-31 09:09:58.547  3703  3724 I E2E     :   ok    the old one is gone
+12-31 09:09:58.551  1954  1973 E PackageManager: failed to find package com.uruj.keyboard
+12-31 09:09:58.551  1954  1973 E OverlayManager: Failed to change enabled overlays for com.uruj.keyboard user 0
+12-31 09:09:58.555  1954  1983 I ActivityManager: Start proc 4076:com.android.documentsui/u0a58 for broadcast {com.android.documentsui/com.android.documentsui.PackageReceiver}
+12-31 09:09:58.557  1954  2064 D WifiConfigManager: Remove all networks for app ApplicationInfo{9182875 com.uruj.keyboard}
+12-31 09:09:58.560  4076  4076 W oid.documentsu: Unexpected CPU variant for X86 using defaults: x86_64
+12-31 09:09:58.564  1954  1954 I ConditionProviders: Disallowing condition provider com.uruj.keyboard
+12-31 09:09:58.564  3703  3724 I E2E     :   ok    this is 0.202
+12-31 09:09:58.572  1954  1981 I InputMethodManagerService: Input method uninstalled, disabling: ComponentInfo{com.uruj.keyboard/com.uruj.keyboard.ime.KeyboardService}
+12-31 09:09:58.576  1954  4069 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:09:58.611  1954  2064 E PasspointManager: No app ops listener found for com.uruj.keyboard
+12-31 09:09:58.661  4076  4076 I oid.documentsu: The ClassLoaderContext is a special shared library.
+12-31 09:09:58.755  4076  4076 D DocumentsApplication: OverlayManager.setEnabled() result: true
+12-31 09:09:58.772  2877  4120 I MediaProvider: Begin Intent { act=android.intent.action.PACKAGE_FULLY_REMOVED dat=package:com.uruj.keyboard flg=0x5000010 cmp=com.android.providers.media/.MediaService (has extras) }
+12-31 09:09:58.774  2877  4120 I MediaProvider: End Intent { act=android.intent.action.PACKAGE_FULLY_REMOVED dat=package:com.uruj.keyboard flg=0x5000010 cmp=com.android.providers.media/.MediaService (has extras) }
+12-31 09:10:00.107  3703  3724 I E2E     :   ok    the history asks what to keep
+12-31 09:10:03.979  3703  3724 I E2E     :         asks for the lock: true
+12-31 09:10:04.029  4134  4134 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:10:04.030  4134  4134 I AndroidRuntime: Using default boot image
+12-31 09:10:04.031  4134  4134 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:10:04.085  4134  4134 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:10:04.106  4134  4134 D AndroidRuntime: Shutting down VM
+12-31 09:10:04.822  4149  4149 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:10:04.825  4149  4149 I AndroidRuntime: Using default boot image
+12-31 09:10:04.825  4149  4149 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:10:04.860  4149  4149 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:10:04.868  4149  4149 D AndroidRuntime: Shutting down VM
+12-31 09:10:08.891  1954  2288 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10116
+12-31 09:10:28.372  3703  3724 I E2E     :   ok    typed for the history: The river was cold 
+12-31 09:10:31.377  1954  1971 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10116
+12-31 09:10:41.446  1954  2288 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:10:45.822  3703  3724 I E2E     :   ok    and it is in the history
+12-31 09:10:46.435  1739  1739 E Layer   : [Surface(name=AppWindowToken{6714e4e token=Token{46b2549 ActivityRecord{5b85f50 u0 com.urujlabs.thumbolt/.ui.MainActivity t8}}})/@0xb34ba - animation-leash#0] No local sync point found
+12-31 09:10:48.826  3703  3724 I E2E     : ALL GOOD
+12-31 09:10:48.831  1954  2728 I ActivityManager: Force stopping com.urujlabs.thumbolt.pairtest appid=10116 user=0: finished inst
+12-31 09:10:48.832  1954  2728 I ActivityManager: Killing 3703:com.urujlabs.thumbolt.pairtest/u0a116 (adj 0): stop com.urujlabs.thumbolt.pairtest
+12-31 09:10:48.832  3689  3689 D AndroidRuntime: Shutting down VM
+12-31 09:10:48.833  1954  2728 W ActivityTaskManager: Force removing ActivityRecord{40f8877 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity t6 f}: app died, no saved state
+12-31 09:10:49.159  1954  2748 I ActivityManager: Force stopping com.urujlabs.thumbolt.pairtest appid=10116 user=0: from pid 4227
+12-31 09:10:49.266  1954  1982 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10118 user=-1: installPackageLI
+12-31 09:10:49.266  1954  1995 I PackageManager: Update package com.urujlabs.thumbolt code path from /data/app/com.urujlabs.thumbolt-jLTTadYaRC0duoixw9T5yQ== to /data/app/com.urujlabs.thumbolt-3QmzX0AGOjf-v5XLxb1vqw==; Retain data and using new
+12-31 09:10:49.266  1954  1995 I PackageManager: Update package com.urujlabs.thumbolt resource path from /data/app/com.urujlabs.thumbolt-jLTTadYaRC0duoixw9T5yQ== to /data/app/com.urujlabs.thumbolt-3QmzX0AGOjf-v5XLxb1vqw==; Retain data and using new
+12-31 09:10:49.266  1954  1982 I ActivityManager: Killing 4003:com.urujlabs.thumbolt/u0a118 (adj 200): stop com.urujlabs.thumbolt
+12-31 09:10:49.272  1954  1982 W ActivityManager: Scheduling restart of crashed service com.urujlabs.thumbolt/.ime.KeyboardService in 1000ms
+12-31 09:10:49.273  1954  1982 W ActivityTaskManager: Force removing ActivityRecord{5b85f50 u0 com.urujlabs.thumbolt/.ui.MainActivity t8 f}: app died, no saved state
+12-31 09:10:49.276  1954  1982 I ActivityManager:   Force stopping service ServiceRecord{caa2058 u0 com.urujlabs.thumbolt/.ime.KeyboardService}
+12-31 09:10:49.397  1954  1995 I PackageManager.DexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/com.urujlabs.thumbolt-3QmzX0AGOjf-v5XLxb1vqw==/base.apk pkg=com.urujlabs.thumbolt isa=x86_64 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/com.urujlabs.thumbolt-3QmzX0AGOjf-v5XLxb1vqw==/oat classLoaderContext=PCL[]
+12-31 09:10:49.399  1792  2051 V installd: DexInv: --- BEGIN '/data/app/com.urujlabs.thumbolt-3QmzX0AGOjf-v5XLxb1vqw==/base.apk' ---
+12-31 09:10:49.418  4243  4243 I dex2oat : /apex/com.android.runtime/bin/dex2oat --input-vdex-fd=-1 --output-vdex-fd=10 --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=speed-profile --classpath-dir=/data/app/com.urujlabs.thumbolt-3QmzX0AGOjf-v5XLxb1vqw== --class-loader-context=PCL[] --generate-mini-debug-info --compact-dex-level=none --compilation-reason=install
+12-31 09:10:50.709  1792  2051 V installd: DexInv: --- END '/data/app/com.urujlabs.thumbolt-3QmzX0AGOjf-v5XLxb1vqw==/base.apk' (success) ---
+12-31 09:10:50.712  1954  1995 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10118 user=0: pkg removed
+12-31 09:10:50.722  1954  1982 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.android.gallery3d/.app.PackagesMonitor
+12-31 09:10:50.723  1954  1982 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-31 09:10:50.737  1954  1982 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.android.packageinstaller/.PackageInstalledReceiver
+12-31 09:10:50.737  1954  1982 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.android.gallery3d/.app.PackagesMonitor
+12-31 09:10:50.737  1954  1982 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-31 09:10:50.737  1954  1982 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-31 09:10:54.791  4261  4261 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:10:54.793  4261  4261 I AndroidRuntime: Using default boot image
+12-31 09:10:54.793  4261  4261 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:10:54.830  4261  4261 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-31 09:10:54.832  1954  2712 I ActivityManager: Force stopping com.urujlabs.thumbolt.pairtest appid=10116 user=0: start instr
+12-31 09:10:54.845  1954  1983 I ActivityManager: Start proc 4275:com.urujlabs.thumbolt.pairtest/u0a116 for added application com.urujlabs.thumbolt.pairtest
+12-31 09:10:54.943  4275  4296 I E2E     : Android 29, 0.210
+12-31 09:10:54.975  4275  4296 I E2E     : - updated: 0.210
+12-31 09:10:54.985  4275  4296 I E2E     :   ok    a newer version
+12-31 09:10:54.995  4275  4296 I E2E     :   ok    it is still the keyboard
+12-31 09:10:54.996  1954  4242 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10116
+12-31 09:10:55.142  4275  4275 I E2E     : field made, again=false
+12-31 09:10:55.120  4275  4275 W RenderThread: type=1400 audit(0.0:16): avc: denied { write } for name="property_service" dev="tmpfs" ino=9436 scontext=u:r:untrusted_app:s0:c116,c256,c512,c768 tcontext=u:object_r:property_socket:s0 tclass=sock_file permissive=0 app=com.urujlabs.thumbolt.pairtest
+12-31 09:10:55.814  1954  1981 I ActivityTaskManager: Displayed com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity: +815ms
+12-31 09:10:55.829  1954  1983 I ActivityManager: Start proc 4325:com.urujlabs.thumbolt/u0a118 for service {com.urujlabs.thumbolt/com.urujlabs.thumbolt.ime.KeyboardService}
+12-31 09:10:55.938  4325  4325 I chatty  : uid=10118(u0_a118) com.urujlabs.thumbolt identical 1 line
+12-31 09:10:56.200  4325  4325 W RenderThread: type=1400 audit(0.0:17): avc: denied { write } for name="property_service" dev="tmpfs" ino=9436 scontext=u:r:untrusted_app:s0:c118,c256,c512,c768 tcontext=u:object_r:property_socket:s0 tclass=sock_file permissive=0 app=com.urujlabs.thumbolt
+12-31 09:11:00.437  4275  4296 I E2E     :   ok    as tall as before: 948 and 948
+12-31 09:11:00.450  4275  4296 I E2E     :   ok    and it looks the same: 99 of 100 points
+12-31 09:11:00.450  1954  2223 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10116
+12-31 09:11:10.758  4275  4296 I E2E     :   ok    it types: Hello there 
+12-31 09:11:12.789  4275  4296 I E2E     :   ok    the menu opens
+12-31 09:11:12.819  4275  4296 I E2E     :   ok    the draft is there
+12-31 09:11:13.220  1954  2728 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10116
+12-31 09:11:18.393  4275  4296 I E2E     :   ok    and the copy
+12-31 09:11:18.812  1954  2728 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:11:19.160  1954  1981 I ActivityTaskManager: Displayed com.urujlabs.thumbolt/.ui.MainActivity: +328ms
+12-31 09:11:20.707  4275  4296 I E2E     :   ok    and what it learned
+12-31 09:11:21.108  1954  4242 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:11:25.215  4412  4412 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:11:25.217  4412  4412 I AndroidRuntime: Using default boot image
+12-31 09:11:25.217  4412  4412 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:11:25.254  4412  4412 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:11:25.274  4412  4412 D AndroidRuntime: Shutting down VM
+12-31 09:11:25.969  4427  4427 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:11:25.970  4427  4427 I AndroidRuntime: Using default boot image
+12-31 09:11:25.970  4427  4427 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:11:26.006  4427  4427 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:11:26.019  4427  4427 D AndroidRuntime: Shutting down VM
+12-31 09:11:26.669  4275  4296 I E2E     :   ok    and the history, behind the screen lock
+12-31 09:11:27.443  1739  1739 E Layer   : [Surface(name=AppWindowToken{4362200 token=Token{9091083 ActivityRecord{7de6b32 u0 com.urujlabs.thumbolt/.ui.MainActivity t10}}})/@0xa021406 - animation-leash#0] No local sync point found
+12-31 09:11:28.172  4275  4296 I E2E     : - nothing speaks of the move any more
+12-31 09:11:28.209  1954  4242 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:11:30.656  4474  4474 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:11:30.656  4474  4474 I AndroidRuntime: Using default boot image
+12-31 09:11:30.657  4474  4474 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:11:30.693  4474  4474 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:11:31.044  4474  4474 D AndroidRuntime: Shutting down VM
+12-31 09:11:31.831  4489  4489 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:11:31.832  4489  4489 I AndroidRuntime: Using default boot image
+12-31 09:11:31.832  4489  4489 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:11:31.871  4489  4489 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:11:32.224  4489  4489 D AndroidRuntime: Shutting down VM
+12-31 09:11:32.805  4504  4504 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:11:32.806  4504  4504 I AndroidRuntime: Using default boot image
+12-31 09:11:32.806  4504  4504 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:11:32.844  4504  4504 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:11:33.217  4504  4504 D AndroidRuntime: Shutting down VM
+12-31 09:11:33.974  4519  4519 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:11:33.975  4519  4519 I AndroidRuntime: Using default boot image
+12-31 09:11:33.975  4519  4519 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:11:34.011  4519  4519 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:11:34.343  4519  4519 D AndroidRuntime: Shutting down VM
+12-31 09:11:35.255  4534  4534 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:11:35.256  4534  4534 I AndroidRuntime: Using default boot image
+12-31 09:11:35.256  4534  4534 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:11:35.292  4534  4534 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:11:35.710  4534  4534 D AndroidRuntime: Shutting down VM
+12-31 09:11:36.480  4549  4549 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:11:36.481  4549  4549 I AndroidRuntime: Using default boot image
+12-31 09:11:36.481  4549  4549 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:11:36.518  4549  4549 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:11:36.871  4549  4549 D AndroidRuntime: Shutting down VM
+12-31 09:11:37.377  4275  4296 I E2E     :   ok    on the page home: nothing
+12-31 09:11:37.402  1954  1971 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:11:39.378  4571  4571 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:11:39.379  4571  4571 I AndroidRuntime: Using default boot image
+12-31 09:11:39.379  4571  4571 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:11:39.414  4571  4571 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:11:39.728  4571  4571 D AndroidRuntime: Shutting down VM
+12-31 09:11:40.249  4586  4586 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:11:40.251  4586  4586 I AndroidRuntime: Using default boot image
+12-31 09:11:40.251  4586  4586 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:11:40.286  4586  4586 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:11:40.595  4586  4586 D AndroidRuntime: Shutting down VM
+12-31 09:11:41.121  4601  4601 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:11:41.121  4601  4601 I AndroidRuntime: Using default boot image
+12-31 09:11:41.121  4601  4601 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:11:41.159  4601  4601 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:11:41.461  4601  4601 D AndroidRuntime: Shutting down VM
+12-31 09:11:41.989  4616  4616 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:11:41.990  4616  4616 I AndroidRuntime: Using default boot image
+12-31 09:11:41.990  4616  4616 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:11:42.026  4616  4616 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:11:42.328  4616  4616 D AndroidRuntime: Shutting down VM
+12-31 09:11:42.853  4631  4631 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:11:42.854  4631  4631 I AndroidRuntime: Using default boot image
+12-31 09:11:42.854  4631  4631 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:11:42.889  4631  4631 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:11:43.195  4631  4631 D AndroidRuntime: Shutting down VM
+12-31 09:11:43.717  4646  4646 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:11:43.718  4646  4646 I AndroidRuntime: Using default boot image
+12-31 09:11:43.718  4646  4646 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:11:43.753  4646  4646 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:11:44.062  4646  4646 D AndroidRuntime: Shutting down VM
+12-31 09:11:44.524  4275  4296 I E2E     :   ok    on the page about: nothing
+12-31 09:11:44.531  1954  2801 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:11:46.520  4667  4667 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:11:46.521  4667  4667 I AndroidRuntime: Using default boot image
+12-31 09:11:46.521  4667  4667 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:11:46.555  4667  4667 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:11:46.887  4667  4667 D AndroidRuntime: Shutting down VM
+12-31 09:11:47.621  4682  4682 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:11:47.622  4682  4682 I AndroidRuntime: Using default boot image
+12-31 09:11:47.622  4682  4682 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:11:47.655  4682  4682 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:11:47.972  4682  4682 D AndroidRuntime: Shutting down VM
+12-31 09:11:48.706  4697  4697 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:11:48.707  4697  4697 I AndroidRuntime: Using default boot image
+12-31 09:11:48.707  4697  4697 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:11:48.744  4697  4697 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:11:49.080  4697  4697 D AndroidRuntime: Shutting down VM
+12-31 09:11:49.829  4712  4712 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:11:49.830  4712  4712 I AndroidRuntime: Using default boot image
+12-31 09:11:49.830  4712  4712 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:11:49.867  4712  4712 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:11:50.195  4712  4712 D AndroidRuntime: Shutting down VM
+12-31 09:11:50.958  4727  4727 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:11:50.959  4727  4727 I AndroidRuntime: Using default boot image
+12-31 09:11:50.959  4727  4727 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:11:50.993  4727  4727 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:11:51.343  4727  4727 D AndroidRuntime: Shutting down VM
+12-31 09:11:52.071  4742  4742 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:11:52.072  4742  4742 I AndroidRuntime: Using default boot image
+12-31 09:11:52.072  4742  4742 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:11:52.107  4742  4742 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:11:52.473  4742  4742 D AndroidRuntime: Shutting down VM
+12-31 09:11:52.995  4275  4296 I E2E     :   ok    on the page privacy: nothing
+12-31 09:11:56.234  4776  4776 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:11:56.242  4776  4776 I AndroidRuntime: Using default boot image
+12-31 09:11:56.242  4776  4776 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:11:56.323  4776  4776 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:11:56.676  4776  4776 D AndroidRuntime: Shutting down VM
+12-31 09:11:58.070  4801  4801 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:11:58.071  4801  4801 I AndroidRuntime: Using default boot image
+12-31 09:11:58.071  4801  4801 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:11:58.174  4801  4801 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:11:58.534  4801  4801 D AndroidRuntime: Shutting down VM
+12-31 09:11:59.329  4817  4817 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:11:59.330  4817  4817 I AndroidRuntime: Using default boot image
+12-31 09:11:59.330  4817  4817 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:11:59.365  4817  4817 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:11:59.678  4817  4817 D AndroidRuntime: Shutting down VM
+12-31 09:12:00.984  4840  4840 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:12:00.985  4840  4840 I AndroidRuntime: Using default boot image
+12-31 09:12:00.985  4840  4840 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:12:01.131  4840  4840 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:12:01.476  4840  4840 D AndroidRuntime: Shutting down VM
+12-31 09:12:02.833  4866  4866 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:12:02.834  4866  4866 I AndroidRuntime: Using default boot image
+12-31 09:12:02.835  4866  4866 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:12:02.916  4866  4866 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:12:03.292  4866  4866 D AndroidRuntime: Shutting down VM
+12-31 09:12:04.396  4884  4884 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:12:04.400  4884  4884 I AndroidRuntime: Using default boot image
+12-31 09:12:04.400  4884  4884 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:12:04.506  4884  4884 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:12:04.812  4884  4884 D AndroidRuntime: Shutting down VM
+12-31 09:12:05.272  4275  4296 I E2E     :   ok    on the page guide: nothing
+12-31 09:11:53.024  1954  2801 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:12:05.280  1954  1971 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:12:07.238  4907  4907 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:12:07.239  4907  4907 I AndroidRuntime: Using default boot image
+12-31 09:12:07.239  4907  4907 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:12:07.274  4907  4907 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:12:07.578  4907  4907 D AndroidRuntime: Shutting down VM
+12-31 09:12:08.100  4922  4922 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:12:08.101  4922  4922 I AndroidRuntime: Using default boot image
+12-31 09:12:08.101  4922  4922 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:12:08.135  4922  4922 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:12:08.445  4922  4922 D AndroidRuntime: Shutting down VM
+12-31 09:12:08.963  4937  4937 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:12:08.964  4937  4937 I AndroidRuntime: Using default boot image
+12-31 09:12:08.964  4937  4937 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:12:08.998  4937  4937 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:12:09.312  4937  4937 D AndroidRuntime: Shutting down VM
+12-31 09:12:09.834  4952  4952 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:12:09.835  4952  4952 I AndroidRuntime: Using default boot image
+12-31 09:12:09.836  4952  4952 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:12:09.870  4952  4952 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:12:10.178  4952  4952 D AndroidRuntime: Shutting down VM
+12-31 09:12:10.703  4967  4967 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:12:10.703  4967  4967 I AndroidRuntime: Using default boot image
+12-31 09:12:10.703  4967  4967 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:12:10.738  4967  4967 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:12:11.045  4967  4967 D AndroidRuntime: Shutting down VM
+12-31 09:12:11.568  4982  4982 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:12:11.569  4982  4982 I AndroidRuntime: Using default boot image
+12-31 09:12:11.569  4982  4982 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:12:11.604  4982  4982 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:12:11.912  4982  4982 D AndroidRuntime: Shutting down VM
+12-31 09:12:12.373  4275  4296 I E2E     :   ok    on the page backup: nothing
+12-31 09:12:14.326  5004  5004 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:12:14.326  5004  5004 I AndroidRuntime: Using default boot image
+12-31 09:12:14.326  5004  5004 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:12:14.361  5004  5004 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:12:14.678  5004  5004 D AndroidRuntime: Shutting down VM
+12-31 09:12:15.198  5019  5019 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:12:15.199  5019  5019 I AndroidRuntime: Using default boot image
+12-31 09:12:15.199  5019  5019 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:12:15.233  5019  5019 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:12:15.545  5019  5019 D AndroidRuntime: Shutting down VM
+12-31 09:12:16.066  5034  5034 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:12:16.068  5034  5034 I AndroidRuntime: Using default boot image
+12-31 09:12:16.068  5034  5034 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:12:16.102  5034  5034 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:12:16.412  5034  5034 D AndroidRuntime: Shutting down VM
+12-31 09:12:16.936  5049  5049 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:12:16.938  5049  5049 I AndroidRuntime: Using default boot image
+12-31 09:12:16.938  5049  5049 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:12:16.971  5049  5049 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:12:17.279  5049  5049 D AndroidRuntime: Shutting down VM
+12-31 09:12:17.798  5064  5064 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:12:17.799  5064  5064 I AndroidRuntime: Using default boot image
+12-31 09:12:17.799  5064  5064 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:12:17.834  5064  5064 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:12:18.145  5064  5064 D AndroidRuntime: Shutting down VM
+12-31 09:12:18.672  5079  5079 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:12:18.673  5079  5079 I AndroidRuntime: Using default boot image
+12-31 09:12:18.673  5079  5079 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:12:18.708  5079  5079 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:12:19.011  5079  5079 D AndroidRuntime: Shutting down VM
+12-31 09:12:19.475  4275  4296 I E2E     :   ok    on the page move: nothing
+12-31 09:12:19.475  4275  4296 I E2E     : - a backup, there and back
+12-31 09:12:12.382  1954  1971 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:12:19.485  1954  4242 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:12:21.112  1954  4242 I ActivityTaskManager: START u0 {act=android.intent.action.CREATE_DOCUMENT cat=[android.intent.category.OPENABLE] typ=application/json cmp=com.android.documentsui/.picker.PickActivity (has extras)} from uid 10118
+12-31 09:12:21.360  4076  4250 D ProvidersAccess: Matched roots: [Root{authority=com.android.providers.downloads.documents, rootId=downloads, title=Downloads, isUsb=false, isSd=false, isMtp=false} @ content://com.android.providers.downloads.documents/root/downloads, Root{authority=com.android.externalstorage.documents, rootId=home, title=Documents, isUsb=false, isSd=false, isMtp=false} @ content://com.android.externalstorage.documents/root/home]
+12-31 09:12:21.418  4076  4250 D ProvidersAccess: Matched roots: [Root{authority=com.android.providers.downloads.documents, rootId=downloads, title=Downloads, isUsb=false, isSd=false, isMtp=false} @ content://com.android.providers.downloads.documents/root/downloads, Root{authority=com.android.externalstorage.documents, rootId=home, title=Documents, isUsb=false, isSd=false, isMtp=false} @ content://com.android.externalstorage.documents/root/home]
+12-31 09:12:21.456  4076  5106 D LoadRootTask: Loading root: content://com.android.providers.downloads.documents/root/downloads
+12-31 09:12:21.509  4275  4296 I E2E     :   ok    save
+12-31 09:12:21.904  4076  4076 D LoadRootTask: Loaded root: Root{authority=com.android.providers.downloads.documents, rootId=downloads, title=Downloads, isUsb=false, isSd=false, isMtp=false} @ content://com.android.providers.downloads.documents/root/downloads
+12-31 09:12:21.904  4076  4076 D DocumentStack: Root changed to: Root{authority=com.android.providers.downloads.documents, rootId=downloads, title=Downloads, isUsb=false, isSd=false, isMtp=false} @ content://com.android.providers.downloads.documents/root/downloads
+12-31 09:12:21.910  1954  1981 I ActivityTaskManager: Displayed com.android.documentsui/.picker.PickActivity: +794ms
+12-31 09:12:22.135  4076  4076 D DocumentStack: Adding doc to stack: DocumentInfo{docId=downloads, name=Downloads, mimeType=vnd.android.document/directory, isContainer=true, isDirectory=true, isArchive=false, isInArchive=false, isPartial=false, isVirtual=false, isDeleteSupported=false, isCreateSupported=true, isMoveSupported=false, isRenameSupported=false, isMetadataSupported=false} @ content://com.android.providers.downloads.documents/document/downloads
+12-31 09:12:22.136  4076  4076 D DirectoryFragment: Showing directory: content://com.android.providers.downloads.documents/document/downloads
+12-31 09:12:22.137  4076  4076 D DirectoryFragment: Creating new fragment for directory: content://com.android.providers.downloads.documents/document/downloads
+12-31 09:12:22.293  4076  4076 D AbstractActionHandler: Creating new directory loader for: content://com.android.providers.downloads.documents/document/downloads
+12-31 09:12:22.421  4076  4076 D AbstractActionHandler: Loader has finished for: content://com.android.providers.downloads.documents/document/downloads
+12-31 09:12:25.877  4076  4076 D PickerActionHandler: onFinished() [content://com.android.providers.downloads.documents/document/1]
+12-31 09:12:25.945  4076  4076 D AbstractActionHandler: Loader has finished for: content://com.android.providers.downloads.documents/document/downloads
+12-31 09:12:26.080  4076  4076 D AbstractActionHandler: Loader has finished for: content://com.android.providers.downloads.documents/document/downloads
+12-31 09:12:26.178  4076  4097 I oid.documentsu: NativeAlloc concurrent copying GC freed 10444(582KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 2532KB/5064KB, paused 509us total 145.894ms
+12-31 09:12:27.942  1954  2748 W NotificationService: Toast already killed. pkg=com.urujlabs.thumbolt callback=android.app.ITransientNotification$Stub$Proxy@1cfb9cb
+12-31 09:12:28.935  4275  4296 I E2E     :   ok    a file with the settings, 260 letters
+12-31 09:12:28.936  4275  4296 I E2E     :   ok    nothing in it that is no setting
+12-31 09:12:28.942  1954  2748 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:12:31.583  1954  2712 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10116
+12-31 09:12:34.882  4275  4296 I E2E     :   ok    made low: 812
+12-31 09:12:34.896  1954  2712 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:12:36.691  1954  2712 I ActivityTaskManager: START u0 {act=android.intent.action.OPEN_DOCUMENT cat=[android.intent.category.OPENABLE] typ=*/* cmp=com.android.documentsui/.picker.PickActivity} from uid 10118
+12-31 09:12:36.784  4076  5135 D ProvidersAccess: Matched roots: [Root{authority=null, rootId=null, title=Recent, isUsb=false, isSd=false, isMtp=false} @ content:/root/null, Root{authority=com.android.providers.downloads.documents, rootId=downloads, title=Downloads, isUsb=false, isSd=false, isMtp=false} @ content://com.android.providers.downloads.documents/root/downloads, Root{authority=com.android.externalstorage.documents, rootId=home, title=Documents, isUsb=false, isSd=false, isMtp=false} @ content://com.android.externalstorage.documents/root/home]
+12-31 09:12:36.822  4076  4250 D ProvidersAccess: Matched roots: [Root{authority=null, rootId=null, title=Recent, isUsb=false, isSd=false, isMtp=false} @ content:/root/null, Root{authority=com.android.providers.downloads.documents, rootId=downloads, title=Downloads, isUsb=false, isSd=false, isMtp=false} @ content://com.android.providers.downloads.documents/root/downloads, Root{authority=com.android.externalstorage.documents, rootId=home, title=Documents, isUsb=false, isSd=false, isMtp=false} @ content://com.android.externalstorage.documents/root/home]
+12-31 09:12:36.962  1954  1981 I ActivityTaskManager: Displayed com.android.documentsui/.picker.PickActivity: +261ms
+12-31 09:12:37.078  4076  4076 D DocumentStack: Resetting the whole darn stack to: DocumentStack{root=Root{authority=com.android.providers.downloads.documents, rootId=downloads, title=Downloads, isUsb=false, isSd=false, isMtp=false} @ content://com.android.providers.downloads.documents/root/downloads, docStack=[DocumentInfo{docId=downloads, name=Downloads, mimeType=vnd.android.document/directory, isContainer=true, isDirectory=true, isArchive=false, isInArchive=false, isPartial=false, isVirtual=false, isDeleteSupported=false, isCreateSupported=true, isMoveSupported=false, isRenameSupported=false, isMetadataSupported=false} @ content://com.android.providers.downloads.documents/document/downloads], stackTouched=true}
+12-31 09:12:37.079  4076  4076 D DirectoryFragment: Showing directory: content://com.android.providers.downloads.documents/document/downloads
+12-31 09:12:37.079  4076  4076 D DirectoryFragment: Creating new fragment for directory: content://com.android.providers.downloads.documents/document/downloads
+12-31 09:12:37.118  4275  4296 I E2E     :   ok    bring it back
+12-31 09:12:37.207  4076  4076 D AbstractActionHandler: Creating new directory loader for: content://com.android.providers.downloads.documents/document/downloads
+12-31 09:12:37.259  4076  4076 D AbstractActionHandler: Loader has finished for: content://com.android.providers.downloads.documents/document/downloads
+12-31 09:12:41.020  4275  4296 I E2E     :   ok    the file is offered
+12-31 09:12:41.063  5136  5136 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:12:41.064  5136  5136 I AndroidRuntime: Using default boot image
+12-31 09:12:41.064  5136  5136 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:12:41.098  5136  5136 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:12:41.196  5136  5136 D AndroidRuntime: Shutting down VM
+12-31 09:12:41.202  4076  4076 D PickerActionHandler: onFinished() [content://com.android.providers.downloads.documents/document/1]
+12-31 09:12:43.251  1954  2712 W NotificationService: Toast already killed. pkg=com.urujlabs.thumbolt callback=android.app.ITransientNotification$Stub$Proxy@d15ec1f
+12-31 09:12:44.286  4275  4296 I E2E     :   ok    back in the app
+12-31 09:12:45.673  1954  2712 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10116
+12-31 09:12:49.141  4275  4296 I E2E     :   ok    as tall as before again: 948
+12-31 09:12:49.163  4275  4296 I E2E     :   ok    and the same look: 99 of 100 points
+12-31 09:12:49.171  1954  4242 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:12:50.883  4275  4296 I E2E     :   ok    what it learned stayed
+12-31 09:12:50.916  5162  5162 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:12:50.917  5162  5162 I AndroidRuntime: Using default boot image
+12-31 09:12:50.917  5162  5162 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:12:50.951  5162  5162 D AndroidRuntime: Calling main entry com.android.commands.locksettings.LockSettingsCmd
+12-31 09:12:51.102  5162  5162 D AndroidRuntime: Shutting down VM
+12-31 09:12:51.130  4275  4296 I E2E     : ALL GOOD
+12-31 09:12:51.133  1954  1971 I ActivityManager: Force stopping com.urujlabs.thumbolt.pairtest appid=10116 user=0: finished inst
+12-31 09:12:51.133  1954  1971 I ActivityManager: Killing 4275:com.urujlabs.thumbolt.pairtest/u0a116 (adj 0): stop com.urujlabs.thumbolt.pairtest
+12-31 09:12:51.134  1954  1971 W ActivityTaskManager: Force removing ActivityRecord{a8eb0f3 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity t9 f}: app died, no saved state
+12-31 09:12:51.134  4261  4261 D AndroidRuntime: Shutting down VM
+12-31 09:12:51.469  5198  5198 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:12:51.470  5198  5198 I AndroidRuntime: Using default boot image
+12-31 09:12:51.470  5198  5198 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:12:51.506  5198  5198 D AndroidRuntime: Calling main entry com.android.commands.locksettings.LockSettingsCmd
+12-31 09:12:51.508  5198  5198 D AndroidRuntime: Shutting down VM
+12-31 09:12:51.530  1954  1995 W PackageManager: Not removing non-existent package com.uruj.keyboard
+12-31 09:12:51.543  1954  1982 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10118 user=-1: deletePackageX
+12-31 09:12:51.543  1954  1982 I ActivityManager: Killing 4325:com.urujlabs.thumbolt/u0a118 (adj 0): stop com.urujlabs.thumbolt
+12-31 09:12:51.544  1954  1982 W ActivityManager: Scheduling restart of crashed service com.urujlabs.thumbolt/.ime.KeyboardService in 1000ms
+12-31 09:12:51.544  1954  1982 W ActivityTaskManager: Force removing ActivityRecord{7de6b32 u0 com.urujlabs.thumbolt/.ui.MainActivity t10 f}: app died, no saved state
+12-31 09:12:51.617  1954  1982 I ActivityManager:   Force stopping service ServiceRecord{5ff2d3b u0 com.urujlabs.thumbolt/.ime.KeyboardService}
+12-31 09:12:51.657  1954  1995 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10118 user=0: pkg removed
+12-31 09:12:51.668  1954  1982 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.android.gallery3d/.app.PackagesMonitor
+12-31 09:12:51.668  1954  1982 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-31 09:12:51.708  1954  2064 D WifiConfigManager: Remove all networks for app ApplicationInfo{79f0c07 com.urujlabs.thumbolt}
+12-31 09:12:51.710  1954  1954 I ConditionProviders: Disallowing condition provider com.urujlabs.thumbolt
+12-31 09:12:51.728  1954  1973 E PackageManager: failed to find package com.urujlabs.thumbolt
+12-31 09:12:51.728  1954  1973 E OverlayManager: Failed to change enabled overlays for com.urujlabs.thumbolt user 0
+12-31 09:12:51.773  1954  2064 E PasspointManager: No app ops listener found for com.urujlabs.thumbolt
+12-31 09:12:51.775  2877  5232 I MediaProvider: Begin Intent { act=android.intent.action.PACKAGE_FULLY_REMOVED dat=package:com.urujlabs.thumbolt flg=0x5000010 cmp=com.android.providers.media/.MediaService (has extras) }
+12-31 09:12:51.776  2877  5232 I MediaProvider: End Intent { act=android.intent.action.PACKAGE_FULLY_REMOVED dat=package:com.urujlabs.thumbolt flg=0x5000010 cmp=com.android.providers.media/.MediaService (has extras) }
+12-31 09:12:51.783  1954  1981 I InputMethodManagerService: Input method uninstalled, disabling: ComponentInfo{com.urujlabs.thumbolt/com.urujlabs.thumbolt.ime.KeyboardService}
+12-31 09:12:51.789  1954  1981 I InputMethodManagerService: Current input method removed: com.urujlabs.thumbolt/.ime.KeyboardService
+12-31 09:12:54.702  5241  5241 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:12:54.703  5241  5241 I AndroidRuntime: Using default boot image
+12-31 09:12:54.703  5241  5241 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:12:54.740  5241  5241 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-31 09:12:54.742  1954  2801 I ActivityManager: Force stopping com.urujlabs.thumbolt.pairtest appid=10116 user=0: start instr
+12-31 09:12:54.754  1954  1983 I ActivityManager: Start proc 5256:com.urujlabs.thumbolt.pairtest/u0a116 for added application com.urujlabs.thumbolt.pairtest
+12-31 09:12:54.793  5256  5277 I E2E     : Android 29, ?
+12-31 09:12:54.895  5293  5293 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:12:54.896  5293  5293 I AndroidRuntime: Using default boot image
+12-31 09:12:54.896  5293  5293 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:12:54.932  5293  5293 D AndroidRuntime: Calling main entry com.android.commands.locksettings.LockSettingsCmd
+12-31 09:12:55.754  5293  5293 D AndroidRuntime: Shutting down VM
+12-31 09:12:55.848  5256  5277 I E2E     : - 0.202, lived with
+12-31 09:12:56.016  1954  1995 I PackageManager.DexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/com.urujlabs.thumbolt-f1wlmFavIvv0jp40g-NiSQ==/base.apk pkg=com.urujlabs.thumbolt isa=x86_64 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/com.urujlabs.thumbolt-f1wlmFavIvv0jp40g-NiSQ==/oat classLoaderContext=PCL[]
+12-31 09:12:56.016  1792  2030 V installd: DexInv: --- BEGIN '/data/app/com.urujlabs.thumbolt-f1wlmFavIvv0jp40g-NiSQ==/base.apk' ---
+12-31 09:12:56.022  5324  5324 I dex2oat : /apex/com.android.runtime/bin/dex2oat --input-vdex-fd=-1 --output-vdex-fd=10 --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=speed-profile --classpath-dir=/data/app/com.urujlabs.thumbolt-f1wlmFavIvv0jp40g-NiSQ== --class-loader-context=PCL[] --generate-mini-debug-info --compact-dex-level=none --compilation-reason=install
+12-31 09:12:56.604  1792  2030 V installd: DexInv: --- END '/data/app/com.urujlabs.thumbolt-f1wlmFavIvv0jp40g-NiSQ==/base.apk' (success) ---
+12-31 09:12:56.616  1954  1982 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.android.packageinstaller/.PackageInstalledReceiver
+12-31 09:12:56.616  1954  1982 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.android.gallery3d/.app.PackagesMonitor
+12-31 09:12:56.617  1954  1982 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-31 09:12:56.629  5256  5277 I E2E     :         Success, 0.202
+12-31 09:12:56.680  1954  1983 I ActivityManager: Start proc 5344:com.urujlabs.thumbolt/u0a119 for service {com.urujlabs.thumbolt/com.urujlabs.thumbolt.ime.KeyboardService}
+12-31 09:12:56.761  5344  5344 I chatty  : uid=10119(u0_a119) com.urujlabs.thumbolt identical 1 line
+12-31 09:12:57.461  5256  5277 I E2E     :   ok    com.urujlabs.thumbolt is the keyboard
+12-31 09:12:57.463  1954  2801 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10116
+12-31 09:12:57.602  5256  5256 I E2E     : field made, again=false
+12-31 09:12:57.590  5256  5256 W RenderThread: type=1400 audit(0.0:18): avc: denied { write } for name="property_service" dev="tmpfs" ino=9436 scontext=u:r:untrusted_app:s0:c116,c256,c512,c768 tcontext=u:object_r:property_socket:s0 tclass=sock_file permissive=0 app=com.urujlabs.thumbolt.pairtest
+12-31 09:12:58.227  1954  1981 I ActivityTaskManager: Displayed com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity: +763ms
+12-31 09:12:58.620  5344  5344 W RenderThread: type=1400 audit(0.0:19): avc: denied { write } for name="property_service" dev="tmpfs" ino=9436 scontext=u:r:untrusted_app:s0:c119,c256,c512,c768 tcontext=u:object_r:property_socket:s0 tclass=sock_file permissive=0 app=com.urujlabs.thumbolt
+12-31 09:13:36.518  5256  5277 I E2E     :   ok    it types: Chaloge kal chaloge kal chaloge kal chaloge kal 
+12-31 09:13:36.533  1954  4069 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:13:37.108  1954  1981 I ActivityTaskManager: Displayed com.urujlabs.thumbolt/.ui.MainActivity: +571ms
+12-31 09:13:37.192  5344  5386 I chatty  : uid=10119(u0_a119) com.urujlabs.thumbolt identical 1 line
+12-31 09:13:39.189  5256  5277 I E2E     :   ok    keys made tall
+12-31 09:13:39.796  1954  2058 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:13:41.371  5467  5467 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:13:41.372  5467  5467 I AndroidRuntime: Using default boot image
+12-31 09:13:41.372  5467  5467 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:13:41.408  5467  5467 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:13:41.810  5467  5467 D AndroidRuntime: Shutting down VM
+12-31 09:13:43.123  5256  5277 I E2E     :   ok    another theme picked
+12-31 09:13:44.024  1954  4069 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10116
+12-31 09:13:45.714  5256  5277 I E2E     :   ok    this is 0.202
+12-31 09:13:45.722  1954  2058 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:13:47.444  5256  5277 I E2E     :   ok    the history asks what to keep
+12-31 09:13:51.276  5256  5277 I E2E     :         asks for the lock: true
+12-31 09:13:51.330  5500  5500 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:13:51.331  5500  5500 I AndroidRuntime: Using default boot image
+12-31 09:13:51.331  5500  5500 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:13:51.364  5500  5500 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:13:51.376  5500  5500 D AndroidRuntime: Shutting down VM
+12-31 09:13:52.027  5515  5515 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:13:52.028  5515  5515 I AndroidRuntime: Using default boot image
+12-31 09:13:52.028  5515  5515 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:13:52.062  5515  5515 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:13:52.068  5515  5515 D AndroidRuntime: Shutting down VM
+12-31 09:13:56.087  1954  4069 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10116
+12-31 09:14:14.783  5256  5277 I E2E     :   ok    typed for the history: The river was cold 
+12-31 09:14:15.651  1739  1739 E Layer   : [Surface(name=AppWindowToken{67e3966 token=Token{9aaedc1 ActivityRecord{3a09ea8 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity t11}}})/@0xe41b5b4 - animation-leash#0] No local sync point found
+12-31 09:14:17.799  1954  2185 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10116
+12-31 09:14:32.278  5256  5277 I E2E     :         left: half a thought
+12-31 09:14:32.998  1739  1739 E Layer   : [Surface(name=AppWindowToken{67e3966 token=Token{9aaedc1 ActivityRecord{3a09ea8 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity t11}}})/@0xe41b5b4 - animation-leash#0] No local sync point found
+12-31 09:14:35.291  1954  2058 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10116
+12-31 09:14:45.230  1954  2801 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:14:49.555  5256  5277 I E2E     :   ok    and it is in the history
+12-31 09:14:52.557  5256  5277 I E2E     : ALL GOOD
+12-31 09:14:52.563  1954  2058 I ActivityManager: Force stopping com.urujlabs.thumbolt.pairtest appid=10116 user=0: finished inst
+12-31 09:14:52.563  1954  2058 I ActivityManager: Killing 5256:com.urujlabs.thumbolt.pairtest/u0a116 (adj 0): stop com.urujlabs.thumbolt.pairtest
+12-31 09:14:52.563  1954  2058 W ActivityTaskManager: Force removing ActivityRecord{3a09ea8 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity t11 f}: app died, no saved state
+12-31 09:14:52.574  5241  5241 D AndroidRuntime: Shutting down VM
+12-31 09:14:52.904  1954  2801 I ActivityManager: Force stopping com.urujlabs.thumbolt.pairtest appid=10116 user=0: from pid 5606
+12-31 09:14:53.022  1954  1982 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10119 user=-1: installPackageLI
+12-31 09:14:53.028  1954  1982 I ActivityManager: Killing 5344:com.urujlabs.thumbolt/u0a119 (adj 200): stop com.urujlabs.thumbolt
+12-31 09:14:53.028  1954  1982 W ActivityManager: Scheduling restart of crashed service com.urujlabs.thumbolt/.ime.KeyboardService in 1000ms
+12-31 09:14:53.028  1954  1982 W ActivityTaskManager: Force removing ActivityRecord{384962b u0 com.urujlabs.thumbolt/.ui.MainActivity t12 f}: app died, no saved state
+12-31 09:14:53.051  1954  1995 I PackageManager: Update package com.urujlabs.thumbolt code path from /data/app/com.urujlabs.thumbolt-f1wlmFavIvv0jp40g-NiSQ== to /data/app/com.urujlabs.thumbolt-CdB9-Wek4Q27t2dpY9b7Cg==; Retain data and using new
+12-31 09:14:53.051  1954  1995 I PackageManager: Update package com.urujlabs.thumbolt resource path from /data/app/com.urujlabs.thumbolt-f1wlmFavIvv0jp40g-NiSQ== to /data/app/com.urujlabs.thumbolt-CdB9-Wek4Q27t2dpY9b7Cg==; Retain data and using new
+12-31 09:14:53.109  1954  1982 I ActivityManager:   Force stopping service ServiceRecord{d8069d5 u0 com.urujlabs.thumbolt/.ime.KeyboardService}
+12-31 09:14:53.305  1954  1995 I PackageManager.DexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/com.urujlabs.thumbolt-CdB9-Wek4Q27t2dpY9b7Cg==/base.apk pkg=com.urujlabs.thumbolt isa=x86_64 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/com.urujlabs.thumbolt-CdB9-Wek4Q27t2dpY9b7Cg==/oat classLoaderContext=PCL[]
+12-31 09:14:53.306  1792  2030 V installd: DexInv: --- BEGIN '/data/app/com.urujlabs.thumbolt-CdB9-Wek4Q27t2dpY9b7Cg==/base.apk' ---
+12-31 09:14:53.321  5622  5622 I dex2oat : /apex/com.android.runtime/bin/dex2oat --input-vdex-fd=-1 --output-vdex-fd=10 --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=speed-profile --classpath-dir=/data/app/com.urujlabs.thumbolt-CdB9-Wek4Q27t2dpY9b7Cg== --class-loader-context=PCL[] --generate-mini-debug-info --compact-dex-level=none --compilation-reason=install
+12-31 09:14:54.394  1792  2030 V installd: DexInv: --- END '/data/app/com.urujlabs.thumbolt-CdB9-Wek4Q27t2dpY9b7Cg==/base.apk' (success) ---
+12-31 09:14:54.397  1954  1995 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10119 user=0: pkg removed
+12-31 09:14:54.411  1954  1982 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.android.gallery3d/.app.PackagesMonitor
+12-31 09:14:54.412  1954  1982 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-31 09:14:54.412  1954  1982 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.android.packageinstaller/.PackageInstalledReceiver
+12-31 09:14:54.412  1954  1982 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.android.gallery3d/.app.PackagesMonitor
+12-31 09:14:54.412  1954  1982 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-31 09:14:54.423  1954  1982 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-31 09:14:58.468  5642  5642 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:14:58.469  5642  5642 I AndroidRuntime: Using default boot image
+12-31 09:14:58.469  5642  5642 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:14:58.505  5642  5642 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-31 09:14:58.507  1954  2801 I ActivityManager: Force stopping com.urujlabs.thumbolt.pairtest appid=10116 user=0: start instr
+12-31 09:14:58.519  1954  1983 I ActivityManager: Start proc 5656:com.urujlabs.thumbolt.pairtest/u0a116 for added application com.urujlabs.thumbolt.pairtest
+12-31 09:14:58.561  5656  5677 I E2E     : Android 29, 0.210
+12-31 09:14:58.599  5656  5677 I E2E     : - updated: 0.210
+12-31 09:14:58.619  5656  5677 I E2E     :   ok    a newer version
+12-31 09:14:58.635  5656  5677 I E2E     :   ok    it is still the keyboard
+12-31 09:14:58.636  1954  2801 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10116
+12-31 09:14:58.745  5656  5656 I E2E     : field made, again=false
+12-31 09:14:58.730  5656  5656 W RenderThread: type=1400 audit(0.0:20): avc: denied { write } for name="property_service" dev="tmpfs" ino=9436 scontext=u:r:untrusted_app:s0:c116,c256,c512,c768 tcontext=u:object_r:property_socket:s0 tclass=sock_file permissive=0 app=com.urujlabs.thumbolt.pairtest
+12-31 09:14:59.419  1954  1981 I ActivityTaskManager: Displayed com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity: +782ms
+12-31 09:14:59.449  1954  1983 I ActivityManager: Start proc 5707:com.urujlabs.thumbolt/u0a119 for service {com.urujlabs.thumbolt/com.urujlabs.thumbolt.ime.KeyboardService}
+12-31 09:14:59.496  5707  5707 I chatty  : uid=10119(u0_a119) com.urujlabs.thumbolt identical 1 line
+12-31 09:14:59.810  5707  5707 W RenderThread: type=1400 audit(0.0:21): avc: denied { write } for name="property_service" dev="tmpfs" ino=9436 scontext=u:r:untrusted_app:s0:c119,c256,c512,c768 tcontext=u:object_r:property_socket:s0 tclass=sock_file permissive=0 app=com.urujlabs.thumbolt
+12-31 09:15:03.765  5656  5677 I E2E     :   ok    as tall as before: 948 and 948
+12-31 09:15:03.784  5656  5677 I E2E     :   ok    and it looks the same: 99 of 100 points
+12-31 09:15:03.784  1954  4069 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10116
+12-31 09:15:14.205  5656  5677 I E2E     :   ok    it types: Hello there 
+12-31 09:15:16.222  5656  5677 I E2E     :   ok    the menu opens
+12-31 09:15:16.243  5656  5677 I E2E     :   ok    the draft is there
+12-31 09:15:16.651  1954  2185 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10116
+12-31 09:15:21.774  5656  5677 I E2E     :   ok    and the copy
+12-31 09:15:22.169  1954  1972 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:15:22.548  1954  1981 I ActivityTaskManager: Displayed com.urujlabs.thumbolt/.ui.MainActivity: +373ms
+12-31 09:15:24.105  5656  5677 I E2E     :   ok    and what it learned
+12-31 09:15:24.500  1954  2801 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:15:28.593  5797  5797 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:15:28.595  5797  5797 I AndroidRuntime: Using default boot image
+12-31 09:15:28.595  5797  5797 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:15:28.630  5797  5797 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:15:28.641  5797  5797 D AndroidRuntime: Shutting down VM
+12-31 09:15:29.289  5812  5812 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:15:29.291  5812  5812 I AndroidRuntime: Using default boot image
+12-31 09:15:29.291  5812  5812 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:15:29.326  5812  5812 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:15:29.329  5812  5812 D AndroidRuntime: Shutting down VM
+12-31 09:15:30.034  5656  5677 I E2E     :   ok    and the history, behind the screen lock
+12-31 09:15:31.565  5656  5677 I E2E     : - nothing speaks of the move any more
+12-31 09:15:31.611  1954  1971 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:15:34.263  5856  5856 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:15:34.264  5856  5856 I AndroidRuntime: Using default boot image
+12-31 09:15:34.264  5856  5856 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:15:34.300  5856  5856 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:15:34.668  5856  5856 D AndroidRuntime: Shutting down VM
+12-31 09:15:35.406  5871  5871 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:15:35.407  5871  5871 I AndroidRuntime: Using default boot image
+12-31 09:15:35.407  5871  5871 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:15:35.443  5871  5871 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:15:35.786  5871  5871 D AndroidRuntime: Shutting down VM
+12-31 09:15:36.557  5886  5886 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:15:36.558  5886  5886 I AndroidRuntime: Using default boot image
+12-31 09:15:36.558  5886  5886 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:15:36.595  5886  5886 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:15:36.951  5886  5886 D AndroidRuntime: Shutting down VM
+12-31 09:15:37.721  5901  5901 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:15:37.722  5901  5901 I AndroidRuntime: Using default boot image
+12-31 09:15:37.722  5901  5901 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:15:37.760  5901  5901 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:15:38.149  5901  5901 D AndroidRuntime: Shutting down VM
+12-31 09:15:38.907  5916  5916 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:15:38.908  5916  5916 I AndroidRuntime: Using default boot image
+12-31 09:15:38.908  5916  5916 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:15:38.946  5916  5916 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:15:39.316  5916  5916 D AndroidRuntime: Shutting down VM
+12-31 09:15:40.064  5931  5931 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:15:40.065  5931  5931 I AndroidRuntime: Using default boot image
+12-31 09:15:40.065  5931  5931 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:15:40.102  5931  5931 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:15:40.457  5931  5931 D AndroidRuntime: Shutting down VM
+12-31 09:15:40.979  5656  5677 I E2E     :   ok    on the page home: nothing
+12-31 09:15:41.009  1954  2185 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:15:42.994  5952  5952 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:15:42.995  5952  5952 I AndroidRuntime: Using default boot image
+12-31 09:15:42.995  5952  5952 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:15:43.032  5952  5952 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:15:43.345  5952  5952 D AndroidRuntime: Shutting down VM
+12-31 09:15:43.870  5967  5967 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:15:43.871  5967  5967 I AndroidRuntime: Using default boot image
+12-31 09:15:43.872  5967  5967 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:15:43.906  5967  5967 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:15:44.212  5967  5967 D AndroidRuntime: Shutting down VM
+12-31 09:15:44.736  5982  5982 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:15:44.737  5982  5982 I AndroidRuntime: Using default boot image
+12-31 09:15:44.737  5982  5982 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:15:44.773  5982  5982 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:15:45.079  5982  5982 D AndroidRuntime: Shutting down VM
+12-31 09:15:45.600  5997  5997 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:15:45.601  5997  5997 I AndroidRuntime: Using default boot image
+12-31 09:15:45.601  5997  5997 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:15:45.636  5997  5997 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:15:45.945  5997  5997 D AndroidRuntime: Shutting down VM
+12-31 09:15:46.471  6012  6012 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:15:46.472  6012  6012 I AndroidRuntime: Using default boot image
+12-31 09:15:46.472  6012  6012 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:15:46.509  6012  6012 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:15:46.812  6012  6012 D AndroidRuntime: Shutting down VM
+12-31 09:15:47.337  6027  6027 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:15:47.338  6027  6027 I AndroidRuntime: Using default boot image
+12-31 09:15:47.338  6027  6027 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:15:47.375  6027  6027 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:15:47.679  6027  6027 D AndroidRuntime: Shutting down VM
+12-31 09:15:48.141  5656  5677 I E2E     :   ok    on the page about: nothing
+12-31 09:15:50.148  6048  6048 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:15:50.149  6048  6048 I AndroidRuntime: Using default boot image
+12-31 09:15:50.149  6048  6048 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:15:50.187  6048  6048 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:15:50.524  6048  6048 D AndroidRuntime: Shutting down VM
+12-31 09:15:51.256  6063  6063 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:15:51.258  6063  6063 I AndroidRuntime: Using default boot image
+12-31 09:15:51.258  6063  6063 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:15:51.296  6063  6063 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:15:51.641  6063  6063 D AndroidRuntime: Shutting down VM
+12-31 09:15:52.380  6078  6078 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:15:52.381  6078  6078 I AndroidRuntime: Using default boot image
+12-31 09:15:52.381  6078  6078 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:15:52.417  6078  6078 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:15:52.766  6078  6078 D AndroidRuntime: Shutting down VM
+12-31 09:15:53.498  6093  6093 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:15:53.499  6093  6093 I AndroidRuntime: Using default boot image
+12-31 09:15:53.499  6093  6093 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:15:53.539  6093  6093 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:15:53.875  6093  6093 D AndroidRuntime: Shutting down VM
+12-31 09:15:54.647  6108  6108 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:15:54.648  6108  6108 I AndroidRuntime: Using default boot image
+12-31 09:15:54.648  6108  6108 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:15:54.688  6108  6108 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:15:55.035  6108  6108 D AndroidRuntime: Shutting down VM
+12-31 09:15:55.771  6123  6123 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:15:55.772  6123  6123 I AndroidRuntime: Using default boot image
+12-31 09:15:55.772  6123  6123 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:15:55.811  6123  6123 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:15:56.159  6123  6123 D AndroidRuntime: Shutting down VM
+12-31 09:15:56.773  5656  5677 I E2E     :   ok    on the page privacy: nothing
+12-31 09:15:59.884  6156  6156 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:15:59.886  6156  6156 I AndroidRuntime: Using default boot image
+12-31 09:15:59.886  6156  6156 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:15:59.967  6156  6156 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:16:00.283  6156  6156 D AndroidRuntime: Shutting down VM
+12-31 09:16:01.346  6180  6180 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:16:01.348  6180  6180 I AndroidRuntime: Using default boot image
+12-31 09:16:01.348  6180  6180 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:16:01.445  6180  6180 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:16:01.803  6180  6180 D AndroidRuntime: Shutting down VM
+12-31 09:16:03.100  6197  6197 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:16:03.101  6197  6197 I AndroidRuntime: Using default boot image
+12-31 09:16:03.101  6197  6197 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:16:03.139  6197  6197 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:16:03.446  6197  6197 D AndroidRuntime: Shutting down VM
+12-31 09:16:04.961  6221  6221 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:16:04.967  6221  6221 I AndroidRuntime: Using default boot image
+12-31 09:16:04.967  6221  6221 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:16:05.104  6221  6221 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:16:05.457  6221  6221 D AndroidRuntime: Shutting down VM
+12-31 09:16:06.866  6248  6248 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:16:06.876  6248  6248 I AndroidRuntime: Using default boot image
+12-31 09:16:06.876  6248  6248 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:16:07.002  6248  6248 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:16:07.389  6248  6248 D AndroidRuntime: Shutting down VM
+12-31 09:16:08.443  6264  6264 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:16:08.444  6264  6264 I AndroidRuntime: Using default boot image
+12-31 09:16:08.444  6264  6264 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:16:08.564  6264  6264 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:16:08.878  6264  6264 D AndroidRuntime: Shutting down VM
+12-31 09:16:09.340  5656  5677 I E2E     :   ok    on the page guide: nothing
+12-31 09:15:56.809  1954  2185 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:16:09.348  1954  1971 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:16:11.295  6286  6286 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:16:11.296  6286  6286 I AndroidRuntime: Using default boot image
+12-31 09:16:11.296  6286  6286 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:16:11.333  6286  6286 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:16:11.645  6286  6286 D AndroidRuntime: Shutting down VM
+12-31 09:16:12.166  6301  6301 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:16:12.168  6301  6301 I AndroidRuntime: Using default boot image
+12-31 09:16:12.168  6301  6301 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:16:12.205  6301  6301 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:16:12.512  6301  6301 D AndroidRuntime: Shutting down VM
+12-31 09:16:13.037  6316  6316 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:16:13.038  6316  6316 I AndroidRuntime: Using default boot image
+12-31 09:16:13.038  6316  6316 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:16:13.073  6316  6316 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:16:13.378  6316  6316 D AndroidRuntime: Shutting down VM
+12-31 09:16:13.904  6331  6331 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:16:13.905  6331  6331 I AndroidRuntime: Using default boot image
+12-31 09:16:13.905  6331  6331 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:16:13.941  6331  6331 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:16:14.246  6331  6331 D AndroidRuntime: Shutting down VM
+12-31 09:16:14.768  6347  6347 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:16:14.769  6347  6347 I AndroidRuntime: Using default boot image
+12-31 09:16:14.769  6347  6347 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:16:14.804  6347  6347 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:16:15.112  6347  6347 D AndroidRuntime: Shutting down VM
+12-31 09:16:15.634  6362  6362 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:16:15.636  6362  6362 I AndroidRuntime: Using default boot image
+12-31 09:16:15.636  6362  6362 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:16:15.672  6362  6362 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:16:15.978  6362  6362 D AndroidRuntime: Shutting down VM
+12-31 09:16:16.438  5656  5677 I E2E     :   ok    on the page backup: nothing
+12-31 09:16:18.399  6383  6383 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:16:18.401  6383  6383 I AndroidRuntime: Using default boot image
+12-31 09:16:18.401  6383  6383 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:16:18.437  6383  6383 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:16:18.746  6383  6383 D AndroidRuntime: Shutting down VM
+12-31 09:16:19.265  6398  6398 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:16:19.267  6398  6398 I AndroidRuntime: Using default boot image
+12-31 09:16:19.267  6398  6398 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:16:19.301  6398  6398 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:16:19.612  6398  6398 D AndroidRuntime: Shutting down VM
+12-31 09:16:20.134  6413  6413 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:16:20.135  6413  6413 I AndroidRuntime: Using default boot image
+12-31 09:16:20.135  6413  6413 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:16:20.172  6413  6413 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:16:20.478  6413  6413 D AndroidRuntime: Shutting down VM
+12-31 09:16:20.996  6428  6428 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:16:20.998  6428  6428 I AndroidRuntime: Using default boot image
+12-31 09:16:20.998  6428  6428 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:16:21.033  6428  6428 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:16:21.345  6428  6428 D AndroidRuntime: Shutting down VM
+12-31 09:16:21.870  6443  6443 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:16:21.871  6443  6443 I AndroidRuntime: Using default boot image
+12-31 09:16:21.871  6443  6443 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:16:21.910  6443  6443 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:16:22.212  6443  6443 D AndroidRuntime: Shutting down VM
+12-31 09:16:22.729  6458  6458 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:16:22.729  6458  6458 I AndroidRuntime: Using default boot image
+12-31 09:16:22.729  6458  6458 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:16:22.765  6458  6458 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:16:23.079  6458  6458 D AndroidRuntime: Shutting down VM
+12-31 09:16:23.540  5656  5677 I E2E     :   ok    on the page move: nothing
+12-31 09:16:23.540  5656  5677 I E2E     : - a backup, there and back
+12-31 09:16:23.549  1954  1971 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:16:25.172  1954  5621 I ActivityTaskManager: START u0 {act=android.intent.action.CREATE_DOCUMENT cat=[android.intent.category.OPENABLE] typ=application/json cmp=com.android.documentsui/.picker.PickActivity (has extras)} from uid 10119
+12-31 09:16:25.226  4076  4250 D ProvidersAccess: Matched roots: [Root{authority=com.android.providers.downloads.documents, rootId=downloads, title=Downloads, isUsb=false, isSd=false, isMtp=false} @ content://com.android.providers.downloads.documents/root/downloads, Root{authority=com.android.externalstorage.documents, rootId=home, title=Documents, isUsb=false, isSd=false, isMtp=false} @ content://com.android.externalstorage.documents/root/home]
+12-31 09:16:25.233  4076  6482 D ProvidersAccess: Matched roots: [Root{authority=com.android.providers.downloads.documents, rootId=downloads, title=Downloads, isUsb=false, isSd=false, isMtp=false} @ content://com.android.providers.downloads.documents/root/downloads, Root{authority=com.android.externalstorage.documents, rootId=home, title=Documents, isUsb=false, isSd=false, isMtp=false} @ content://com.android.externalstorage.documents/root/home]
+12-31 09:16:25.346  4076  4076 D DocumentStack: Resetting the whole darn stack to: DocumentStack{root=Root{authority=com.android.providers.downloads.documents, rootId=downloads, title=Downloads, isUsb=false, isSd=false, isMtp=false} @ content://com.android.providers.downloads.documents/root/downloads, docStack=[DocumentInfo{docId=downloads, name=Downloads, mimeType=vnd.android.document/directory, isContainer=true, isDirectory=true, isArchive=false, isInArchive=false, isPartial=false, isVirtual=false, isDeleteSupported=false, isCreateSupported=true, isMoveSupported=false, isRenameSupported=false, isMetadataSupported=false} @ content://com.android.providers.downloads.documents/document/downloads], stackTouched=true}
+12-31 09:16:25.372  4076  4076 D DirectoryFragment: Showing directory: content://com.android.providers.downloads.documents/document/downloads
+12-31 09:16:25.372  4076  4076 D DirectoryFragment: Creating new fragment for directory: content://com.android.providers.downloads.documents/document/downloads
+12-31 09:16:25.417  1954  1981 I ActivityTaskManager: Displayed com.android.documentsui/.picker.PickActivity: +206ms
+12-31 09:16:25.468  4076  4076 D AbstractActionHandler: Creating new directory loader for: content://com.android.providers.downloads.documents/document/downloads
+12-31 09:16:25.558  4076  4076 D AbstractActionHandler: Loader has finished for: content://com.android.providers.downloads.documents/document/downloads
+12-31 09:16:25.587  5656  5677 I E2E     :   ok    save
+12-31 09:16:25.625  4076  4097 I oid.documentsu: Background young concurrent copying GC freed 3949(261KB) AllocSpace objects, 0(0B) LOS objects, 10% free, 2931KB/3278KB, paused 10.686ms total 32.942ms
+12-31 09:16:29.791  4076  4076 D PickerActionHandler: onFinished() [content://com.android.providers.downloads.documents/document/2]
+12-31 09:16:29.838  4076  4076 D AbstractActionHandler: Loader has finished for: content://com.android.providers.downloads.documents/document/downloads
+12-31 09:16:29.988  4076  4076 D AbstractActionHandler: Loader has finished for: content://com.android.providers.downloads.documents/document/downloads
+12-31 09:16:30.005  4076  4097 I oid.documentsu: Background concurrent copying GC freed 12501(643KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 2585KB/5170KB, paused 4.580ms total 132.961ms
+12-31 09:16:30.195  4076  4076 D AbstractActionHandler: Loader has finished for: content://com.android.providers.downloads.documents/document/downloads
+12-31 09:16:31.924  1954  1971 W NotificationService: Toast already killed. pkg=com.urujlabs.thumbolt callback=android.app.ITransientNotification$Stub$Proxy@235a2c9
+12-31 09:16:32.997  5656  5677 I E2E     :   ok    a file with the settings, 260 letters
+12-31 09:16:32.998  5656  5677 I E2E     :   ok    nothing in it that is no setting
+12-31 09:16:33.005  1954  1971 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:16:35.642  1954  1971 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10116
+12-31 09:16:38.938  5656  5677 I E2E     :   ok    made low: 812
+12-31 09:16:38.950  1954  2185 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:16:40.809  1954  1971 I ActivityTaskManager: START u0 {act=android.intent.action.OPEN_DOCUMENT cat=[android.intent.category.OPENABLE] typ=*/* cmp=com.android.documentsui/.picker.PickActivity} from uid 10119
+12-31 09:16:40.909  4076  6482 D ProvidersAccess: Matched roots: [Root{authority=null, rootId=null, title=Recent, isUsb=false, isSd=false, isMtp=false} @ content:/root/null, Root{authority=com.android.providers.downloads.documents, rootId=downloads, title=Downloads, isUsb=false, isSd=false, isMtp=false} @ content://com.android.providers.downloads.documents/root/downloads, Root{authority=com.android.externalstorage.documents, rootId=home, title=Documents, isUsb=false, isSd=false, isMtp=false} @ content://com.android.externalstorage.documents/root/home]
+12-31 09:16:40.918  4076  6508 D ProvidersAccess: Matched roots: [Root{authority=null, rootId=null, title=Recent, isUsb=false, isSd=false, isMtp=false} @ content:/root/null, Root{authority=com.android.providers.downloads.documents, rootId=downloads, title=Downloads, isUsb=false, isSd=false, isMtp=false} @ content://com.android.providers.downloads.documents/root/downloads, Root{authority=com.android.externalstorage.documents, rootId=home, title=Documents, isUsb=false, isSd=false, isMtp=false} @ content://com.android.externalstorage.documents/root/home]
+12-31 09:16:41.050  4076  4076 D DocumentStack: Resetting the whole darn stack to: DocumentStack{root=Root{authority=com.android.providers.downloads.documents, rootId=downloads, title=Downloads, isUsb=false, isSd=false, isMtp=false} @ content://com.android.providers.downloads.documents/root/downloads, docStack=[DocumentInfo{docId=downloads, name=Downloads, mimeType=vnd.android.document/directory, isContainer=true, isDirectory=true, isArchive=false, isInArchive=false, isPartial=false, isVirtual=false, isDeleteSupported=false, isCreateSupported=true, isMoveSupported=false, isRenameSupported=false, isMetadataSupported=false} @ content://com.android.providers.downloads.documents/document/downloads], stackTouched=true}
+12-31 09:16:41.051  4076  4076 D DirectoryFragment: Showing directory: content://com.android.providers.downloads.documents/document/downloads
+12-31 09:16:41.051  4076  4076 D DirectoryFragment: Creating new fragment for directory: content://com.android.providers.downloads.documents/document/downloads
+12-31 09:16:41.095  1954  1981 I ActivityTaskManager: Displayed com.android.documentsui/.picker.PickActivity: +263ms
+12-31 09:16:41.184  4076  4076 D AbstractActionHandler: Creating new directory loader for: content://com.android.providers.downloads.documents/document/downloads
+12-31 09:16:41.206  5656  5677 I E2E     :   ok    bring it back
+12-31 09:16:41.312  4076  4076 D AbstractActionHandler: Loader has finished for: content://com.android.providers.downloads.documents/document/downloads
+12-31 09:16:45.118  5656  5677 I E2E     :   ok    the file is offered
+12-31 09:16:45.163  6509  6509 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:16:45.165  6509  6509 I AndroidRuntime: Using default boot image
+12-31 09:16:45.165  6509  6509 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:16:45.202  6509  6509 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:16:45.295  6509  6509 D AndroidRuntime: Shutting down VM
+12-31 09:16:45.299  4076  4076 D PickerActionHandler: onFinished() [content://com.android.providers.downloads.documents/document/2]
+12-31 09:16:47.372  1954  2185 W NotificationService: Toast already killed. pkg=com.urujlabs.thumbolt callback=android.app.ITransientNotification$Stub$Proxy@5b4e08b
+12-31 09:16:48.379  5656  5677 I E2E     :   ok    back in the app
+12-31 09:16:49.770  1954  2185 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10116
+12-31 09:16:53.368  5656  5677 I E2E     :   ok    as tall as before again: 948
+12-31 09:16:53.383  5656  5677 I E2E     :   ok    and the same look: 99 of 100 points
+12-31 09:16:53.393  1954  2288 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:16:55.097  5656  5677 I E2E     :   ok    what it learned stayed
+12-31 09:16:55.131  6534  6534 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:16:55.132  6534  6534 I AndroidRuntime: Using default boot image
+12-31 09:16:55.133  6534  6534 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:16:55.168  6534  6534 D AndroidRuntime: Calling main entry com.android.commands.locksettings.LockSettingsCmd
+12-31 09:16:55.320  6534  6534 D AndroidRuntime: Shutting down VM
+12-31 09:16:55.335  5656  5677 I E2E     : ALL GOOD
+12-31 09:16:55.342  1954  1971 I ActivityManager: Force stopping com.urujlabs.thumbolt.pairtest appid=10116 user=0: finished inst
+12-31 09:16:55.343  1954  1971 I ActivityManager: Killing 5656:com.urujlabs.thumbolt.pairtest/u0a116 (adj 0): stop com.urujlabs.thumbolt.pairtest
+12-31 09:16:55.343  1954  1971 W ActivityTaskManager: Force removing ActivityRecord{5582531 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity t13 f}: app died, no saved state
+12-31 09:16:55.354  5642  5642 D AndroidRuntime: Shutting down VM
+12-31 09:16:55.743  6569  6569 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:16:55.744  6569  6569 I AndroidRuntime: Using default boot image
+12-31 09:16:55.744  6569  6569 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:16:55.783  6569  6569 D AndroidRuntime: Calling main entry com.android.commands.locksettings.LockSettingsCmd
+12-31 09:16:55.785  6569  6569 D AndroidRuntime: Shutting down VM
+12-31 09:16:55.808  1954  1995 W PackageManager: Not removing non-existent package com.uruj.keyboard
+12-31 09:16:55.819  1954  1982 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10119 user=-1: deletePackageX
+12-31 09:16:55.820  1954  1982 I ActivityManager: Killing 5707:com.urujlabs.thumbolt/u0a119 (adj 0): stop com.urujlabs.thumbolt
+12-31 09:16:55.825  1954  1982 W ActivityManager: Scheduling restart of crashed service com.urujlabs.thumbolt/.ime.KeyboardService in 1000ms
+12-31 09:16:55.826  1954  1982 W ActivityTaskManager: Force removing ActivityRecord{f5fd428 u0 com.urujlabs.thumbolt/.ui.MainActivity t14 f}: app died, no saved state
+12-31 09:16:55.909  1954  1982 I ActivityManager:   Force stopping service ServiceRecord{fd9d380 u0 com.urujlabs.thumbolt/.ime.KeyboardService}
+12-31 09:16:55.937  1954  1995 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10119 user=0: pkg removed
+12-31 09:16:55.960  1954  1982 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.android.gallery3d/.app.PackagesMonitor
+12-31 09:16:55.990  1954  1954 I ConditionProviders: Disallowing condition provider com.urujlabs.thumbolt
+12-31 09:16:56.008  1954  1973 E PackageManager: failed to find package com.urujlabs.thumbolt
+12-31 09:16:56.011  1954  1973 E OverlayManager: Failed to change enabled overlays for com.urujlabs.thumbolt user 0
+12-31 09:16:56.012  1954  1982 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-31 09:16:56.025  1954  1981 I InputMethodManagerService: Input method uninstalled, disabling: ComponentInfo{com.urujlabs.thumbolt/com.urujlabs.thumbolt.ime.KeyboardService}
+12-31 09:16:56.031  1954  2064 D WifiConfigManager: Remove all networks for app ApplicationInfo{7fbbcdc com.urujlabs.thumbolt}
+12-31 09:16:56.091  1954  1981 I InputMethodManagerService: Current input method removed: com.urujlabs.thumbolt/.ime.KeyboardService
+12-31 09:16:56.178  2877  6601 I MediaProvider: Begin Intent { act=android.intent.action.PACKAGE_FULLY_REMOVED dat=package:com.urujlabs.thumbolt flg=0x5000010 cmp=com.android.providers.media/.MediaService (has extras) }
+12-31 09:16:56.178  2877  6601 I MediaProvider: End Intent { act=android.intent.action.PACKAGE_FULLY_REMOVED dat=package:com.urujlabs.thumbolt flg=0x5000010 cmp=com.android.providers.media/.MediaService (has extras) }
+12-31 09:16:56.254  1954  2064 E PasspointManager: No app ops listener found for com.urujlabs.thumbolt
