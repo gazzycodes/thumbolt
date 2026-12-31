@@ -1,0 +1,12 @@
+    <boolean name="drafts" value="true" />
+    <boolean name="historyPaused" value="false" />
+    <boolean name="historySeen" value="true" />
+    <boolean name="moneyHereSet" value="true" />
+    <float name="height" value="1.12" />
+    <string name="history">all</string>
+    <string name="languages">en</string>
+    <string name="look">lava</string>
+    <string name="moneyHere"></string>
+</map>
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>

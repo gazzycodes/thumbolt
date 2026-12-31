@@ -1,0 +1,11 @@
+445a9420f5df4191bea66484b4342913  files/kept/clip.txt
+394e52168c49bd029eecc92c3f169f70  files/kept/copies.txt
+917b9dafa8faad19a68e094be69048ab  files/kept/drafts.txt
+10302634adfdd54750fe31ae9ed8d6f9  files/kept/follow.txt
+9ad1f143b53a7facfed7f5d19b6dda42  files/kept/next.txt
+d41d8cd98f00b204e9800998ecf8427e  files/kept/now.txt
+dbddc58a2a797d14ab7431220cca9625  files/kept/touch.txt
+6d820724dee868f89b4aad1d472cfc88  files/kept/words.txt
+cfcd208495d565ef66e7dff9f98764da  no_backup/history-key
+57e2db238d8cdf6c5f92a1f37a1db9e1  no_backup/history/1798708571099-b4f54ab6.h
+9696e1e99d5c9eec0bd6735108765483  no_backup/record/now
