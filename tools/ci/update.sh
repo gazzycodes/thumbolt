@@ -16,5 +16,5 @@ for from in 134 202; do
   adb pull /sdcard/Android/data/$K.pairtest/files/shots $out/from-$from >/dev/null 2>&1 || true; adb shell rm -rf /sdcard/Android/data/$K.pairtest/files/shots /sdcard/Download/keyboard-backup*.json
   adb shell locksettings clear --old 1379 >/dev/null 2>&1; adb uninstall com.uruj.keyboard >/dev/null 2>&1; adb uninstall $K >/dev/null 2>&1; sleep 3
 done
-adb logcat -d -b crash > $out/crash.txt || true; adb logcat -d | grep -E "E2E|AndroidRuntime|uruj" | tail -500 > $out/log.txt || true
+adb logcat -d -b crash > $out/crash.txt || true; adb logcat -d | grep -E "E2E|AndroidRuntime|uruj|[Dd]ocuments" | tail -1500 > $out/log.txt || true
 exit $bad
