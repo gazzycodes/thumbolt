@@ -1,0 +1,719 @@
+12-31 09:10:48.211  1689  1716 I PackageManager.DexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/vmdl1691408587.tmp/base.apk pkg=com.urujlabs.thumbolt.pairtest isa=x86 dexoptFlags=boot_complete,debuggable,public target-filter=quicken oatDir=/data/app/vmdl1691408587.tmp/oat sharedLibraries=null
+12-31 09:10:48.322  1798  4710 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt.pairtest flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-31 09:10:48.324  1798  4711 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt.pairtest flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-31 09:10:48.333  1965  1965 D ImsResolver: maybeAddedImsService, packageName: com.urujlabs.thumbolt.pairtest
+12-31 09:10:48.346  2186  4712 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt.pairtest flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-31 09:10:48.359  2186  4712 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://thIPqpEyD4es8aoJwNC_DQIj_eDQkfzDIYpPUxFb1AOyHlcZS-WC0Gtq2PChnR8fBa_9QI_RuE37UpdTrjFUaA==@com.urujlabs.thumbolt.pairtest/ was not found. Marking affiliation data as stale...
+12-31 09:10:48.360  2186  4715 I FontLog : Package com.urujlabs.thumbolt.pairtest has no metadata [CONTEXT service_id=132 ]
+12-31 09:10:51.587  4809  4809 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:10:51.628  4809  4809 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-31 09:10:51.631  1689  2028 I ActivityManager: Force stopping com.urujlabs.thumbolt.pairtest appid=10077 user=0: start instr
+12-31 09:10:51.642  1689  2028 I ActivityManager: Start proc 4819:com.urujlabs.thumbolt.pairtest/u0a77 for added application com.urujlabs.thumbolt.pairtest
+12-31 09:10:51.665  1689  1700 D VoldConnector: SND -> {39 volume mkdirs /storage/emulated/0/Android/data/com.urujlabs.thumbolt.pairtest/files/}
+12-31 09:10:51.675  4819  4836 I E2E     : Android 26, ?
+12-31 09:10:51.815  4848  4848 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:10:51.863  4848  4848 D AndroidRuntime: Calling main entry com.android.commands.locksettings.LockSettingsCmd
+12-31 09:10:52.008  4848  4848 D AndroidRuntime: Shutting down VM
+12-31 09:10:52.036  4819  4836 I E2E     : - the earlier name, lived with
+12-31 09:10:52.213  4864  4864 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:10:52.254  4864  4864 D AndroidRuntime: Calling main entry com.android.commands.pm.Pm
+12-31 09:10:52.396  1689  1716 I PackageManager.DexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/vmdl1866398550.tmp/base.apk pkg=com.uruj.keyboard isa=x86 dexoptFlags=boot_complete,public target-filter=quicken oatDir=/data/app/vmdl1866398550.tmp/oat sharedLibraries=null
+12-31 09:10:52.668  4864  4864 I Pm      : Package com.uruj.keyboard installed in 412 ms
+12-31 09:10:52.671  1689  3728 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-31 09:10:52.675  1689  1704 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-31 09:10:52.675  1689  1704 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-31 09:10:52.675  1689  1704 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-31 09:10:52.678  1965  1965 D ImsResolver: maybeAddedImsService, packageName: com.uruj.keyboard
+12-31 09:10:52.681  2186  4790 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.uruj.keyboard flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-31 09:10:52.682  4864  4864 I AndroidRuntime: VM exiting with result code 0.
+12-31 09:10:52.682  2186  4715 I FontLog : Package com.uruj.keyboard has no metadata [CONTEXT service_id=132 ]
+12-31 09:10:52.695  1798  4711 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.uruj.keyboard flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-31 09:10:52.696  1798  4711 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.uruj.keyboard flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-31 09:10:52.701  2186  4790 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://hyodnlmDliEgLU_nJBNu_t5hIz0oTV3D4swLy14tjzKZ3d6WWcfs0vMuPOc4ZpJhOXOAmAvDXCCRDRVGCCp0uA==@com.uruj.keyboard/ was not found. Marking affiliation data as stale...
+12-31 09:10:52.724  4819  4836 I E2E     :         Success, 0.134
+12-31 09:10:52.890  4892  4892 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:10:52.932  4892  4892 D AndroidRuntime: Calling main entry com.android.commands.ime.Ime
+12-31 09:10:52.933  4892  4892 D AndroidRuntime: Shutting down VM
+12-31 09:10:53.072  4903  4903 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:10:53.121  4903  4903 D AndroidRuntime: Calling main entry com.android.commands.ime.Ime
+12-31 09:10:53.125  4903  4903 D AndroidRuntime: Shutting down VM
+12-31 09:10:53.134  1689  2796 I ActivityManager: Start proc 4914:com.uruj.keyboard/u0a78 for service com.uruj.keyboard/.ime.KeyboardService
+12-31 09:10:53.850  4819  4836 I E2E     :   ok    com.uruj.keyboard is the keyboard
+12-31 09:10:53.851  1689  2028 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10077
+12-31 09:10:53.866  4819  4819 I E2E     : field made, again=false
+12-31 09:10:54.674  1689  1711 I ActivityManager: Displayed com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity: +698ms
+12-31 09:10:59.741  4914  4914 I zygote  : Deoptimizing java.util.List com.uruj.keyboard.core.Fixer.suggest(java.lang.String, java.util.List, int) due to JIT inline cache
+12-31 09:10:59.744  4914  4914 I zygote  : Deoptimizing void com.uruj.keyboard.ime.Strip.refresh() due to JIT inline cache
+12-31 09:11:01.737  4914  4914 I zygote  : Deoptimizing java.util.List com.uruj.keyboard.core.Fixer.suggest(java.lang.String, java.util.List, int) due to JIT inline cache
+12-31 09:11:11.683  4914  4914 I zygote  : Deoptimizing java.util.List com.uruj.keyboard.ime.EmojiIdeas.of(java.lang.String, java.util.List) due to JIT inline cache
+12-31 09:11:31.807  4819  4836 I E2E     :   ok    it types: Chaloge kal chaloge kal chaloge kal chaloge kal 
+12-31 09:11:31.834  1689  3728 I ActivityManager: START u0 {flg=0x10000000 cmp=com.uruj.keyboard/.ui.MainActivity (has extras)} from uid 0
+12-31 09:11:32.019  4914  4914 I zygote  : Deoptimizing void com.uruj.keyboard.ime.Kit.tap(android.view.View, java.lang.String, kotlin.jvm.functions.Function0) due to JIT inline cache
+12-31 09:11:32.612  1689  1711 I ActivityManager: Displayed com.uruj.keyboard/.ui.MainActivity: +726ms
+12-31 09:11:34.644  4819  4836 I E2E     :   ok    keys made tall
+12-31 09:11:35.254  1689  2028 I ActivityManager: START u0 {flg=0x10000000 cmp=com.uruj.keyboard/.ui.MainActivity (has extras)} from uid 0
+12-31 09:11:35.266  4914  5063 I zygote  : Deoptimizing void com.uruj.keyboard.ime.KeyArt.drawLabel(android.graphics.Canvas, com.uruj.keyboard.ime.KeyArt$Shape, int, float) due to JIT inline cache
+12-31 09:11:35.307  4914  4914 I chatty  : uid=10078(u0_a78) com.uruj.keyboard identical 2 lines
+12-31 09:11:35.624  4914  4914 I chatty  : uid=10078(u0_a78) com.uruj.keyboard identical 1 line
+12-31 09:11:36.898  5066  5066 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:11:36.941  5066  5066 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:11:37.341  5066  5066 D AndroidRuntime: Shutting down VM
+12-31 09:11:38.230  5076  5076 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:11:38.270  5076  5076 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:11:38.680  5076  5076 D AndroidRuntime: Shutting down VM
+12-31 09:11:39.589  4914  4914 I chatty  : uid=10078(u0_a78) com.uruj.keyboard identical 2 lines
+12-31 09:11:39.909  4819  4836 I E2E     :   ok    another theme picked
+12-31 09:11:40.810  1689  2028 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10077
+12-31 09:11:42.460  1689  2822 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10077
+12-31 09:11:46.209  4914  4914 I zygote  : Deoptimizing void com.uruj.keyboard.ime.Writer.suggest() due to JIT inline cache
+12-31 09:11:46.953  4914  4914 I zygote  : Deoptimizing void com.uruj.keyboard.ime.Writer.next() due to JIT inline cache
+12-31 09:11:51.395  4914  4953 I zygote  : Deoptimizing com.uruj.keyboard.core.Fixer$Fix com.uruj.keyboard.core.Fixer.look(java.lang.String, java.util.List, com.uruj.keyboard.core.Fixer$Level, boolean) due to JIT inline cache
+12-31 09:11:52.262  4914  4914 I zygote  : Deoptimizing void com.uruj.keyboard.ime.Writer.suggest() due to JIT inline cache
+12-31 09:11:56.182  4819  4836 I E2E     : - brought over to 0.202
+12-31 09:11:56.295  5109  5109 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:11:56.334  5109  5109 D AndroidRuntime: Calling main entry com.android.commands.pm.Pm
+12-31 09:11:56.484  1689  1716 I PackageManager.DexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/vmdl748564489.tmp/base.apk pkg=com.urujlabs.thumbolt isa=x86 dexoptFlags=boot_complete,public target-filter=quicken oatDir=/data/app/vmdl748564489.tmp/oat sharedLibraries=null
+12-31 09:11:56.763  5109  5109 I Pm      : Package com.urujlabs.thumbolt installed in 427 ms
+12-31 09:11:56.764  5109  5109 I AndroidRuntime: VM exiting with result code 0.
+12-31 09:11:56.767  1689  1700 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-31 09:11:56.767  1689  1704 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-31 09:11:56.767  1689  1704 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-31 09:11:56.767  1689  1704 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-31 09:11:56.803  1965  1965 D ImsResolver: maybeAddedImsService, packageName: com.urujlabs.thumbolt
+12-31 09:11:56.803  4819  4836 I E2E     :         Success, 0.202
+12-31 09:11:56.805  2186  5137 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-31 09:11:56.809  1798  5133 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-31 09:11:56.810  2186  5136 I FontLog : Package com.urujlabs.thumbolt has no metadata [CONTEXT service_id=132 ]
+12-31 09:11:56.810  1798  5139 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-31 09:11:56.823  2186  5137 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://hyodnlmDliEgLU_nJBNu_t5hIz0oTV3D4swLy14tjzKZ3d6WWcfs0vMuPOc4ZpJhOXOAmAvDXCCRDRVGCCp0uA==@com.urujlabs.thumbolt/ was not found. Marking affiliation data as stale...
+12-31 09:11:56.824  1689  1955 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:11:56.852  1689  3317 I ActivityManager: Start proc 5152:com.urujlabs.thumbolt/u0a79 for activity com.urujlabs.thumbolt/.ui.MainActivity
+12-31 09:11:57.985  1689  1711 I ActivityManager: Displayed com.urujlabs.thumbolt/.ui.MainActivity: +1s144ms
+12-31 09:12:00.038  4819  4836 I E2E     :   ok    the move starts
+12-31 09:12:00.103  4819  4836 I E2E     :   ok    it knows what is there
+12-31 09:12:02.375  4819  4836 I E2E     :   ok    everything is here
+12-31 09:12:02.490  5186  5186 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:12:02.536  5186  5186 D AndroidRuntime: Calling main entry com.android.commands.ime.Ime
+12-31 09:12:02.538  5186  5186 D AndroidRuntime: Shutting down VM
+12-31 09:12:02.664  5196  5196 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:12:02.705  5196  5196 D AndroidRuntime: Calling main entry com.android.commands.ime.Ime
+12-31 09:12:02.708  5196  5196 D AndroidRuntime: Shutting down VM
+12-31 09:12:03.436  4819  4836 I E2E     :   ok    com.urujlabs.thumbolt is the keyboard
+12-31 09:12:03.554  5212  5212 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:12:03.596  5212  5212 D AndroidRuntime: Calling main entry com.android.commands.pm.Pm
+12-31 09:12:03.599  1689  1704 I ActivityManager: Force stopping com.uruj.keyboard appid=10078 user=-1: deletePackageX
+12-31 09:12:03.599  1689  1704 I ActivityManager: Killing 4914:com.uruj.keyboard/u0a78 (adj 200): stop com.uruj.keyboard
+12-31 09:12:03.599  1689  1704 W ActivityManager: Scheduling restart of crashed service com.uruj.keyboard/.ime.KeyboardService in 1000ms
+12-31 09:12:03.600  1689  1704 I ActivityManager:   Force finishing activity ActivityRecord{bbdec6d u0 com.uruj.keyboard/.ui.MainActivity t7}
+12-31 09:12:03.601  1689  1704 I ActivityManager:   Force stopping service ServiceRecord{9c18397 u0 com.uruj.keyboard/.ime.KeyboardService}
+12-31 09:12:03.701  1831  1854 E RecentsTaskLoader: Unexpected null component name or activity info: ComponentInfo{com.uruj.keyboard/com.uruj.keyboard.ui.MainActivity}, null
+12-31 09:12:03.703  1831  1854 E RecentsTaskLoader: Unexpected null component name or activity info: ComponentInfo{com.uruj.keyboard/com.uruj.keyboard.ui.MainActivity}, null
+12-31 09:12:03.719  5212  5212 I AndroidRuntime: VM exiting with result code 0.
+12-31 09:12:03.720  1689  1716 I ActivityManager: Force stopping com.uruj.keyboard appid=10078 user=0: pkg removed
+12-31 09:12:03.732  1689  1704 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-31 09:12:03.732  1689  1704 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-31 09:12:03.732  1689  1704 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-31 09:12:03.750  1689  1704 I ActivityManager: Start proc 5226:com.android.documentsui/u0a11 for broadcast com.android.documentsui/.PackageReceiver
+12-31 09:12:03.754  1798  1798 I GeofencerStateMachine: removeGeofences: removeRequest=RemoveGeofencingRequest[REMOVE_ALL packageName=com.uruj.keyboard]
+12-31 09:12:03.852  2186  2973 I Icing   : doRemovePackageData com.uruj.keyboard
+12-31 09:12:03.853  1689  1703 I InputMethodManagerService: Input method uninstalled, disabling: ComponentInfo{com.uruj.keyboard/com.uruj.keyboard.ime.KeyboardService}
+12-31 09:12:03.990  5225  5225 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:12:03.992  1689  1836 I ActivityManager: Start proc 5292:com.android.mtp/u0a8 for content provider com.android.mtp/.MtpDocumentsProvider
+12-31 09:12:04.053  5225  5225 D AndroidRuntime: Calling main entry com.android.commands.pm.Pm
+12-31 09:12:04.057  5225  5225 I AndroidRuntime: VM exiting with result code 0.
+12-31 09:12:04.062  4819  4836 I E2E     :   ok    the old one is gone
+12-31 09:12:04.075  4819  4836 I E2E     :   ok    this is 0.202
+12-31 09:12:04.084  1689  2020 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:12:05.605  4819  4836 I E2E     :   ok    the history asks what to keep
+12-31 09:12:09.404  4819  4836 I E2E     :         asks for the lock: true
+12-31 09:12:09.531  5423  5423 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:12:09.572  5423  5423 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:12:09.735  5423  5423 D AndroidRuntime: Shutting down VM
+12-31 09:12:10.487  5453  5453 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:12:10.535  5453  5453 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:12:10.539  5453  5453 D AndroidRuntime: Shutting down VM
+12-31 09:12:14.550  1689  2822 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10077
+12-31 09:12:20.330  5152  5152 I zygote  : Deoptimizing java.util.List com.urujlabs.thumbolt.core.Fixer.suggest(java.lang.String, java.util.List, int) due to JIT inline cache
+12-31 09:12:21.638  5152  5152 I zygote  : Deoptimizing java.util.List com.urujlabs.thumbolt.core.Fixer.suggest(java.lang.String, java.util.List, int) due to JIT inline cache
+12-31 09:12:25.463  5152  5152 I zygote  : Deoptimizing void com.urujlabs.thumbolt.ime.Writer.suggest() due to JIT inline cache
+12-31 09:12:27.962  5152  5152 I zygote  : Deoptimizing void com.urujlabs.thumbolt.ime.Writer.suggest() due to JIT inline cache
+12-31 09:12:31.136  5152  5152 I zygote  : Deoptimizing void com.urujlabs.thumbolt.ime.Writer.suggest() due to JIT inline cache
+12-31 09:12:32.758  4819  4836 I E2E     :   ok    typed for the history: The river was cold 
+12-31 09:12:35.762  1689  2796 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10077
+12-31 09:12:45.523  1689  3317 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:12:45.617  5152  5152 I zygote  : Deoptimizing android.widget.TextView com.urujlabs.thumbolt.ime.Kit.text(java.lang.CharSequence, java.lang.Number, int, boolean, int) due to JIT inline cache
+12-31 09:12:49.681  4819  4836 I E2E     :   ok    and it is in the history
+12-31 09:12:52.683  4819  4836 I E2E     : ALL GOOD
+12-31 09:12:52.690  1689  3728 I ActivityManager: Force stopping com.urujlabs.thumbolt.pairtest appid=10077 user=0: finished inst
+12-31 09:12:52.690  1689  3728 I ActivityManager: Killing 4819:com.urujlabs.thumbolt.pairtest/u0a77 (adj 0): stop com.urujlabs.thumbolt.pairtest
+12-31 09:12:52.690  4809  4809 D AndroidRuntime: Shutting down VM
+12-31 09:12:52.695  1689  3728 I ActivityManager:   Force finishing activity ActivityRecord{dd46b69 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity t6}
+12-31 09:12:52.921  1689  5270 I ActivityManager: Force stopping com.urujlabs.thumbolt.pairtest appid=10077 user=0: from pid 5548
+12-31 09:12:53.313  1689  1716 I PackageManager.DexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/vmdl2116034114.tmp/base.apk pkg=com.urujlabs.thumbolt isa=x86 dexoptFlags=boot_complete,public target-filter=quicken oatDir=/data/app/vmdl2116034114.tmp/oat sharedLibraries=null
+12-31 09:12:53.540  1689  1704 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10079 user=-1: installPackageLI
+12-31 09:12:53.540  1689  1704 I ActivityManager: Killing 5152:com.urujlabs.thumbolt/u0a79 (adj 200): stop com.urujlabs.thumbolt
+12-31 09:12:53.540  1689  1704 W ActivityManager: Scheduling restart of crashed service com.urujlabs.thumbolt/.ime.KeyboardService in 1000ms
+12-31 09:12:53.545  1689  1704 I ActivityManager:   Force finishing activity ActivityRecord{7055eff u0 com.urujlabs.thumbolt/.ui.MainActivity t8}
+12-31 09:12:53.546  1689  1704 I ActivityManager:   Force stopping service ServiceRecord{691f6cf u0 com.urujlabs.thumbolt/.ime.KeyboardService}
+12-31 09:12:53.564  1689  1716 I PackageManager: Package com.urujlabs.thumbolt codePath changed from /data/app/com.urujlabs.thumbolt-u5UMwEhMMhEXHn8yUHdugQ== to /data/app/com.urujlabs.thumbolt-v5XgJXiq57UdGm0eyti1PA==; Retaining data and using new
+12-31 09:12:53.565  1689  1716 W PackageManager: Code path for com.urujlabs.thumbolt changing from /data/app/com.urujlabs.thumbolt-u5UMwEhMMhEXHn8yUHdugQ== to /data/app/com.urujlabs.thumbolt-v5XgJXiq57UdGm0eyti1PA==
+12-31 09:12:53.565  1689  1716 W PackageManager: Resource path for com.urujlabs.thumbolt changing from /data/app/com.urujlabs.thumbolt-u5UMwEhMMhEXHn8yUHdugQ== to /data/app/com.urujlabs.thumbolt-v5XgJXiq57UdGm0eyti1PA==
+12-31 09:12:53.688  1689  1716 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10079 user=0: pkg removed
+12-31 09:12:53.690  1689  1704 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-31 09:12:53.690  1689  1704 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-31 09:12:53.690  1689  1704 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-31 09:12:53.703  1689  1704 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-31 09:12:53.703  1689  1704 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-31 09:12:53.703  1689  1704 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-31 09:12:53.703  1689  1704 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-31 09:12:53.703  1689  1704 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.apps.photos/.backgroundsignin.BackgroundSignInBroadcastReceiver
+12-31 09:12:53.703  1689  1704 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.apps.photos/.experiments.phenotype.full.PhenotypeAppUpgradeBroadcastReceiver
+12-31 09:12:53.703  1689  1704 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.apps.photos/.notificationchannels.AppUpdateBroadcastReceiver
+12-31 09:12:53.703  1689  1704 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-31 09:12:53.703  1689  1704 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-31 09:12:53.703  1689  1704 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-31 09:12:53.727  1965  1965 D ImsResolver: maybeAddedImsService, packageName: com.urujlabs.thumbolt
+12-31 09:12:53.750  2186  5577 I FontLog : Package com.urujlabs.thumbolt has no metadata [CONTEXT service_id=132 ]
+12-31 09:12:53.752  2186  5541 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-31 09:12:53.767  2186  5541 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://hyodnlmDliEgLU_nJBNu_t5hIz0oTV3D4swLy14tjzKZ3d6WWcfs0vMuPOc4ZpJhOXOAmAvDXCCRDRVGCCp0uA==@com.urujlabs.thumbolt/ was not found. Marking affiliation data as stale...
+12-31 09:12:57.857  5625  5625 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:12:57.899  5625  5625 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-31 09:12:57.901  1689  3239 I ActivityManager: Force stopping com.urujlabs.thumbolt.pairtest appid=10077 user=0: start instr
+12-31 09:12:57.912  1689  3239 I ActivityManager: Start proc 5635:com.urujlabs.thumbolt.pairtest/u0a77 for added application com.urujlabs.thumbolt.pairtest
+12-31 09:12:57.943  5635  5652 I E2E     : Android 26, 0.210
+12-31 09:12:57.953  5635  5652 I E2E     : - updated: 0.210
+12-31 09:12:57.962  5635  5652 I E2E     :   ok    a newer version
+12-31 09:12:57.973  5635  5652 I E2E     :   ok    it is still the keyboard
+12-31 09:12:57.974  1689  2796 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10077
+12-31 09:12:58.011  5635  5635 I E2E     : field made, again=false
+12-31 09:12:58.234  1689  2020 I ActivityManager: Start proc 5671:com.urujlabs.thumbolt/u0a79 for service com.urujlabs.thumbolt/.ime.KeyboardService
+12-31 09:12:58.899  1689  1711 I ActivityManager: Displayed com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity: +907ms
+12-31 09:13:03.391  5635  5652 I E2E     :   ok    as tall as before: 948 and 948
+12-31 09:13:03.416  5635  5652 I E2E     :   ok    and it looks the same: 99 of 100 points
+12-31 09:13:03.418  1689  5270 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10077
+12-31 09:13:05.359  5671  5671 I zygote  : Deoptimizing java.util.List com.urujlabs.thumbolt.core.Fixer.suggest(java.lang.String, java.util.List, int) due to JIT inline cache
+12-31 09:13:05.360  5671  5671 I zygote  : Deoptimizing void com.urujlabs.thumbolt.ime.Strip.refresh() due to JIT inline cache
+12-31 09:13:07.278  5671  5671 I zygote  : Deoptimizing java.util.List com.urujlabs.thumbolt.core.Fixer.suggest(java.lang.String, java.util.List, int) due to JIT inline cache
+12-31 09:13:08.535  5671  5671 I zygote  : Deoptimizing void com.urujlabs.thumbolt.ime.Strip.refresh() due to JIT inline cache
+12-31 09:13:11.670  5671  5671 I zygote  : Deoptimizing void com.urujlabs.thumbolt.ime.Writer.suggest() due to JIT inline cache
+12-31 09:13:12.301  5671  5671 I zygote  : Deoptimizing void com.urujlabs.thumbolt.ime.Strip.refresh() due to JIT inline cache
+12-31 09:13:13.367  5635  5652 I E2E     :   ok    it types: Hello there 
+12-31 09:13:14.976  5671  5671 I zygote  : Deoptimizing android.widget.TextView com.urujlabs.thumbolt.ime.Kit.text(java.lang.CharSequence, java.lang.Number, int, boolean, int) due to JIT inline cache
+12-31 09:13:14.977  5671  5671 I zygote  : Deoptimizing void com.urujlabs.thumbolt.ime.Kit.tap(android.view.View, java.lang.String, kotlin.jvm.functions.Function0) due to JIT inline cache
+12-31 09:13:15.361  5635  5652 I E2E     :   ok    the menu opens
+12-31 09:13:15.397  5635  5652 I E2E     :   ok    the draft is there
+12-31 09:13:15.873  1689  2796 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10077
+12-31 09:13:20.973  5635  5652 I E2E     :   ok    and the copy
+12-31 09:13:21.438  1689  3317 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:13:21.794  1689  1711 I ActivityManager: Displayed com.urujlabs.thumbolt/.ui.MainActivity: +347ms
+12-31 09:13:22.197  1436  1757 E SurfaceFlinger: Failed to find layer (Splash Screen com.urujlabs.thumbolt#0) in layer parent (no-parent).
+12-31 09:13:23.320  5635  5652 I E2E     :   ok    and what it learned
+12-31 09:13:23.822  1689  2029 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:13:27.965  5739  5739 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:13:28.006  5739  5739 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:13:28.014  5739  5739 D AndroidRuntime: Shutting down VM
+12-31 09:13:28.736  5749  5749 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:13:28.774  5749  5749 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:13:28.777  5749  5749 D AndroidRuntime: Shutting down VM
+12-31 09:13:29.477  5635  5652 I E2E     :   ok    and the history, behind the screen lock
+12-31 09:13:30.990  5635  5652 I E2E     : - nothing speaks of the move any more
+12-31 09:13:31.000  1689  2029 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:13:33.290  5782  5782 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:13:33.329  5782  5782 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:13:33.735  5782  5782 D AndroidRuntime: Shutting down VM
+12-31 09:13:34.627  5792  5792 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:13:34.667  5792  5792 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:13:35.026  5792  5792 D AndroidRuntime: Shutting down VM
+12-31 09:13:35.662  5802  5802 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:13:35.703  5802  5802 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:13:36.084  5802  5802 D AndroidRuntime: Shutting down VM
+12-31 09:13:36.974  5812  5812 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:13:37.017  5812  5812 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:13:37.381  5812  5812 D AndroidRuntime: Shutting down VM
+12-31 09:13:38.002  5823  5823 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:13:38.043  5823  5823 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:13:38.422  5823  5823 D AndroidRuntime: Shutting down VM
+12-31 09:13:39.287  5833  5833 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:13:39.328  5833  5833 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:13:39.666  5833  5833 D AndroidRuntime: Shutting down VM
+12-31 09:13:40.158  5635  5652 I E2E     :   ok    on the page home: nothing
+12-31 09:13:40.198  1689  2796 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:13:42.293  5847  5847 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:13:42.333  5847  5847 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:13:42.648  5847  5847 D AndroidRuntime: Shutting down VM
+12-31 09:13:43.254  5857  5857 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:13:43.296  5857  5857 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:13:43.610  5857  5857 D AndroidRuntime: Shutting down VM
+12-31 09:13:44.203  5867  5867 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:13:44.248  5867  5867 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:13:44.555  5867  5867 D AndroidRuntime: Shutting down VM
+12-31 09:13:45.149  5878  5878 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:13:45.191  5878  5878 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:13:45.500  5878  5878 D AndroidRuntime: Shutting down VM
+12-31 09:13:46.089  5889  5889 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:13:46.130  5889  5889 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:13:46.443  5889  5889 D AndroidRuntime: Shutting down VM
+12-31 09:13:47.033  5899  5899 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:13:47.074  5899  5899 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:13:47.387  5899  5899 D AndroidRuntime: Shutting down VM
+12-31 09:13:47.855  5635  5652 I E2E     :   ok    on the page about: nothing
+12-31 09:13:47.867  1689  3239 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:13:49.960  5913  5913 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:13:50.000  5913  5913 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:13:50.379  5913  5913 D AndroidRuntime: Shutting down VM
+12-31 09:13:51.256  5923  5923 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:13:51.297  5923  5923 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:13:51.643  5923  5923 D AndroidRuntime: Shutting down VM
+12-31 09:13:52.492  5933  5933 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:13:52.532  5933  5933 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:13:52.908  5933  5933 D AndroidRuntime: Shutting down VM
+12-31 09:13:53.751  5943  5943 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:13:53.791  5943  5943 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:13:54.155  5943  5943 D AndroidRuntime: Shutting down VM
+12-31 09:13:55.017  5954  5954 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:13:55.059  5954  5954 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:13:55.436  5954  5954 D AndroidRuntime: Shutting down VM
+12-31 09:13:56.299  5964  5964 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:13:56.339  5964  5964 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:13:56.672  5964  5964 D AndroidRuntime: Shutting down VM
+12-31 09:13:57.162  5635  5652 I E2E     :   ok    on the page privacy: nothing
+12-31 09:13:57.199  1689  3728 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:14:00.817  5978  5978 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:14:00.880  5978  5978 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:14:01.313  5978  5978 D AndroidRuntime: Shutting down VM
+12-31 09:14:02.908  5988  5988 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:14:03.014  5988  5988 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:14:03.444  5988  5988 D AndroidRuntime: Shutting down VM
+12-31 09:14:04.094  5998  5998 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:14:04.200  5998  5998 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:14:04.565  5998  5998 D AndroidRuntime: Shutting down VM
+12-31 09:14:06.318  6010  6010 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:14:06.424  6010  6010 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:14:06.876  6010  6010 D AndroidRuntime: Shutting down VM
+12-31 09:14:08.687  6022  6022 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:14:08.778  6022  6022 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:14:09.170  6022  6022 D AndroidRuntime: Shutting down VM
+12-31 09:14:10.585  6032  6032 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:14:10.626  6032  6032 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:14:10.940  6032  6032 D AndroidRuntime: Shutting down VM
+12-31 09:14:11.400  5635  5652 I E2E     :   ok    on the page guide: nothing
+12-31 09:14:11.410  1689  3239 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:14:13.469  6047  6047 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:14:13.509  6047  6047 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:14:13.824  6047  6047 D AndroidRuntime: Shutting down VM
+12-31 09:14:14.418  6057  6057 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:14:14.459  6057  6057 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:14:14.768  6057  6057 D AndroidRuntime: Shutting down VM
+12-31 09:14:15.356  6070  6070 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:14:15.396  6070  6070 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:14:15.711  6070  6070 D AndroidRuntime: Shutting down VM
+12-31 09:14:16.300  6081  6081 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:14:16.341  6081  6081 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:14:16.656  6081  6081 D AndroidRuntime: Shutting down VM
+12-31 09:14:17.245  6091  6091 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:14:17.288  6091  6091 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:14:17.600  6091  6091 D AndroidRuntime: Shutting down VM
+12-31 09:14:18.188  6103  6103 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:14:18.231  6103  6103 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:14:18.544  6103  6103 D AndroidRuntime: Shutting down VM
+12-31 09:14:19.005  5635  5652 I E2E     :   ok    on the page backup: nothing
+12-31 09:14:19.016  1689  3728 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:14:21.089  6120  6120 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:14:21.134  6120  6120 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:14:21.440  6120  6120 D AndroidRuntime: Shutting down VM
+12-31 09:14:22.028  6130  6130 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:14:22.068  6130  6130 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:14:22.384  6130  6130 D AndroidRuntime: Shutting down VM
+12-31 09:14:22.973  6140  6140 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:14:23.013  6140  6140 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:14:23.327  6140  6140 D AndroidRuntime: Shutting down VM
+12-31 09:14:23.922  6150  6150 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:14:23.962  6150  6150 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:14:24.271  6150  6150 D AndroidRuntime: Shutting down VM
+12-31 09:14:24.854  6163  6163 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:14:24.896  6163  6163 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:14:25.213  6163  6163 D AndroidRuntime: Shutting down VM
+12-31 09:14:25.801  6176  6176 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:14:25.841  6176  6176 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:14:26.156  6176  6176 D AndroidRuntime: Shutting down VM
+12-31 09:14:26.616  5635  5652 I E2E     :   ok    on the page move: nothing
+12-31 09:14:26.617  5635  5652 I E2E     : - a backup, there and back
+12-31 09:14:26.628  1689  3239 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:14:28.210  1689  3728 I ActivityManager: START u0 {act=android.intent.action.CREATE_DOCUMENT cat=[android.intent.category.OPENABLE] typ=application/json cmp=com.android.documentsui/.picker.PickActivity (has extras)} from uid 10079
+12-31 09:14:28.630  5635  5652 I E2E     :   ok    save
+12-31 09:14:29.474  1689  1711 I ActivityManager: Displayed com.android.documentsui/.picker.PickActivity: +1s255ms
+12-31 09:14:33.061  5226  6193 W DirectoryLoader: 	at com.android.documentsui.DirectoryLoader.loadInBackground(DirectoryLoader.java:120)
+12-31 09:14:33.061  5226  6193 W DirectoryLoader: 	at com.android.documentsui.DirectoryLoader.loadInBackground(DirectoryLoader.java:87)
+12-31 09:14:33.061  5226  6193 W DirectoryLoader: 	at com.android.documentsui.ProviderExecutor.run(ProviderExecutor.java:104)
+12-31 09:14:36.062  5635  5652 I E2E     :   ok    a file with the settings, 260 letters
+12-31 09:14:36.062  5635  5652 I E2E     :   ok    nothing in it that is no setting
+12-31 09:14:36.072  1689  2029 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:14:38.682  1689  2029 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10077
+12-31 09:14:41.938  5635  5652 I E2E     :   ok    made low: 812
+12-31 09:14:41.948  1689  2029 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:14:43.706  1689  2536 I ActivityManager: START u0 {act=android.intent.action.OPEN_DOCUMENT cat=[android.intent.category.OPENABLE] typ=*/* cmp=com.android.documentsui/.picker.PickActivity} from uid 10079
+12-31 09:14:43.972  1689  1711 I ActivityManager: Displayed com.android.documentsui/.picker.PickActivity: +249ms
+12-31 09:14:44.115  5635  5652 I E2E     :   ok    bring it back
+12-31 09:14:48.053  5635  5652 I E2E     :   ok    the file is offered
+12-31 09:14:48.175  6228  6228 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:14:48.216  6228  6228 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:14:48.299  6228  6228 D AndroidRuntime: Shutting down VM
+12-31 09:14:51.339  5635  5652 I E2E     :   ok    back in the app
+12-31 09:14:52.780  1689  2536 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10077
+12-31 09:14:56.308  5635  5652 I E2E     :   ok    as tall as before again: 948
+12-31 09:14:56.334  5635  5652 I E2E     :   ok    and the same look: 99 of 100 points
+12-31 09:14:56.344  1689  3728 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:14:58.090  5635  5652 I E2E     :   ok    what it learned stayed
+12-31 09:14:58.202  6251  6251 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:14:58.243  6251  6251 D AndroidRuntime: Calling main entry com.android.commands.locksettings.LockSettingsCmd
+12-31 09:14:58.257  6251  6251 D AndroidRuntime: Shutting down VM
+12-31 09:14:58.293  5635  5652 I E2E     : ALL GOOD
+12-31 09:14:58.298  1689  2029 I ActivityManager: Force stopping com.urujlabs.thumbolt.pairtest appid=10077 user=0: finished inst
+12-31 09:14:58.299  1689  2029 I ActivityManager: Killing 5635:com.urujlabs.thumbolt.pairtest/u0a77 (adj 0): stop com.urujlabs.thumbolt.pairtest
+12-31 09:14:58.303  1689  2029 I ActivityManager:   Force finishing activity ActivityRecord{51236ae u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity t9}
+12-31 09:14:58.321  5625  5625 D AndroidRuntime: Shutting down VM
+12-31 09:14:58.739  6274  6274 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:14:58.779  6274  6274 D AndroidRuntime: Calling main entry com.android.commands.locksettings.LockSettingsCmd
+12-31 09:14:58.792  6274  6274 D AndroidRuntime: Shutting down VM
+12-31 09:14:58.890  1689  1704 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10079 user=-1: deletePackageX
+12-31 09:14:58.890  1689  1704 I ActivityManager: Killing 5671:com.urujlabs.thumbolt/u0a79 (adj 0): stop com.urujlabs.thumbolt
+12-31 09:14:58.891  1689  1704 W ActivityManager: Scheduling restart of crashed service com.urujlabs.thumbolt/.ime.KeyboardService in 1000ms
+12-31 09:14:58.891  1689  1704 W ActivityManager: Force removing ActivityRecord{6d60bd0 u0 com.urujlabs.thumbolt/.ui.MainActivity t10}: app died, no saved state
+12-31 09:14:58.892  1689  1704 I WindowManager: Failed to capture screenshot of Token{39c97c9 ActivityRecord{6d60bd0 u0 com.urujlabs.thumbolt/.ui.MainActivity t10 f}} appWin=Window{d4284df u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity} drawState=4
+12-31 09:14:58.894  1689  1704 I ActivityManager:   Force stopping service ServiceRecord{925d427 u0 com.urujlabs.thumbolt/.ime.KeyboardService}
+12-31 09:14:59.009  1831  2125 E RecentsTaskLoader: Unexpected null component name or activity info: ComponentInfo{com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}, null
+12-31 09:14:59.011  1831  2125 E RecentsTaskLoader: Unexpected null component name or activity info: ComponentInfo{com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}, null
+12-31 09:14:59.018  1831  2125 E RecentsTaskLoader: Unexpected null component name or activity info: ComponentInfo{com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}, null
+12-31 09:14:59.164  1689  1716 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10079 user=0: pkg removed
+12-31 09:14:59.170  1689  1704 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-31 09:14:59.170  1689  1704 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-31 09:14:59.171  1689  1704 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-31 09:14:59.204  1798  1798 I GeofencerStateMachine: removeGeofences: removeRequest=RemoveGeofencingRequest[REMOVE_ALL packageName=com.urujlabs.thumbolt]
+12-31 09:14:59.262  2186  6330 I Icing   : doRemovePackageData com.urujlabs.thumbolt
+12-31 09:14:59.322  1689  1703 I InputMethodManagerService: Input method uninstalled, disabling: ComponentInfo{com.urujlabs.thumbolt/com.urujlabs.thumbolt.ime.KeyboardService}
+12-31 09:14:59.340  1689  1703 I InputMethodManagerService: Current input method removed: com.urujlabs.thumbolt/.ime.KeyboardService
+12-31 09:15:02.265  6345  6345 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:15:02.307  6345  6345 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-31 09:15:02.309  1689  2029 I ActivityManager: Force stopping com.urujlabs.thumbolt.pairtest appid=10077 user=0: start instr
+12-31 09:15:02.320  1689  2029 I ActivityManager: Start proc 6356:com.urujlabs.thumbolt.pairtest/u0a77 for added application com.urujlabs.thumbolt.pairtest
+12-31 09:15:02.347  6356  6373 I E2E     : Android 26, ?
+12-31 09:15:02.475  6383  6383 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:15:02.518  6383  6383 D AndroidRuntime: Calling main entry com.android.commands.locksettings.LockSettingsCmd
+12-31 09:15:02.631  6383  6383 D AndroidRuntime: Shutting down VM
+12-31 09:15:02.682  6356  6373 I E2E     : - 0.202, lived with
+12-31 09:15:02.794  6394  6394 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:15:02.837  6394  6394 D AndroidRuntime: Calling main entry com.android.commands.pm.Pm
+12-31 09:15:02.993  1689  1716 I PackageManager.DexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/vmdl2112322057.tmp/base.apk pkg=com.urujlabs.thumbolt isa=x86 dexoptFlags=boot_complete,public target-filter=quicken oatDir=/data/app/vmdl2112322057.tmp/oat sharedLibraries=null
+12-31 09:15:03.269  6394  6394 I Pm      : Package com.urujlabs.thumbolt installed in 431 ms
+12-31 09:15:03.270  6394  6394 I AndroidRuntime: VM exiting with result code 0.
+12-31 09:15:03.275  1689  1704 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-31 09:15:03.276  1689  1704 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-31 09:15:03.277  1689  1704 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-31 09:15:03.278  1689  1704 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-31 09:15:03.288  1798  6320 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-31 09:15:03.290  1798  6309 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-31 09:15:03.303  6356  6373 I E2E     :         Success, 0.202
+12-31 09:15:03.304  2186  6245 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-31 09:15:03.310  2186  6322 I FontLog : Package com.urujlabs.thumbolt has no metadata [CONTEXT service_id=132 ]
+12-31 09:15:03.317  1965  1965 D ImsResolver: maybeAddedImsService, packageName: com.urujlabs.thumbolt
+12-31 09:15:03.327  2186  6245 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://hyodnlmDliEgLU_nJBNu_t5hIz0oTV3D4swLy14tjzKZ3d6WWcfs0vMuPOc4ZpJhOXOAmAvDXCCRDRVGCCp0uA==@com.urujlabs.thumbolt/ was not found. Marking affiliation data as stale...
+12-31 09:15:03.488  6417  6417 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:15:03.528  6417  6417 D AndroidRuntime: Calling main entry com.android.commands.ime.Ime
+12-31 09:15:03.529  6417  6417 D AndroidRuntime: Shutting down VM
+12-31 09:15:03.658  6429  6429 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:15:03.698  6429  6429 D AndroidRuntime: Calling main entry com.android.commands.ime.Ime
+12-31 09:15:03.700  6429  6429 D AndroidRuntime: Shutting down VM
+12-31 09:15:03.711  1689  2029 I ActivityManager: Start proc 6438:com.urujlabs.thumbolt/u0a80 for service com.urujlabs.thumbolt/.ime.KeyboardService
+12-31 09:15:04.422  6356  6373 I E2E     :   ok    com.urujlabs.thumbolt is the keyboard
+12-31 09:15:04.423  1689  5270 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10077
+12-31 09:15:04.434  6356  6356 I E2E     : field made, again=false
+12-31 09:15:05.026  1689  1711 I ActivityManager: Displayed com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity: +584ms
+12-31 09:15:05.360  1436  2034 E SurfaceFlinger: Failed to find layer (Splash Screen com.urujlabs.thumbolt.pairtest#0) in layer parent (no-parent).
+12-31 09:15:09.894  6438  6438 I zygote  : Deoptimizing java.util.List com.urujlabs.thumbolt.core.Fixer.suggest(java.lang.String, java.util.List, int) due to JIT inline cache
+12-31 09:15:09.895  6438  6438 I zygote  : Deoptimizing void com.urujlabs.thumbolt.ime.Strip.refresh() due to JIT inline cache
+12-31 09:15:11.765  6438  6438 I zygote  : Deoptimizing java.util.List com.urujlabs.thumbolt.core.Fixer.suggest(java.lang.String, java.util.List, int) due to JIT inline cache
+12-31 09:15:21.704  6438  6438 I zygote  : Deoptimizing java.util.List com.urujlabs.thumbolt.ime.EmojiIdeas.of(java.lang.String, java.util.List) due to JIT inline cache
+12-31 09:15:41.872  6356  6373 I E2E     :   ok    it types: Chaloge kal chaloge kal chaloge kal chaloge kal 
+12-31 09:15:41.900  1689  2006 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:15:42.502  6438  6478 I chatty  : uid=10080(u0_a80) com.urujlabs.thumbolt identical 1 line
+12-31 09:15:42.577  1689  1711 I ActivityManager: Displayed com.urujlabs.thumbolt/.ui.MainActivity: +642ms
+12-31 09:15:44.588  6356  6373 I E2E     :   ok    keys made tall
+12-31 09:15:45.199  1689  2029 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:15:45.209  6438  6534 I zygote  : Deoptimizing void com.urujlabs.thumbolt.ime.KeyArt.drawLabel(android.graphics.Canvas, com.urujlabs.thumbolt.ime.KeyArt$Shape, int, float) due to JIT inline cache
+12-31 09:15:45.580  6438  6438 I chatty  : uid=10080(u0_a80) com.urujlabs.thumbolt identical 5 lines
+12-31 09:15:46.837  6536  6536 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:15:46.878  6536  6536 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:15:47.289  6536  6536 D AndroidRuntime: Shutting down VM
+12-31 09:15:48.178  6546  6546 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:15:48.218  6546  6546 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:15:48.634  6546  6546 D AndroidRuntime: Shutting down VM
+12-31 09:15:49.560  6438  6438 I chatty  : uid=10080(u0_a80) com.urujlabs.thumbolt identical 2 lines
+12-31 09:15:49.882  6356  6373 I E2E     :   ok    another theme picked
+12-31 09:15:50.783  1689  2029 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10077
+12-31 09:15:52.463  6356  6373 I E2E     :   ok    this is 0.202
+12-31 09:15:52.497  1689  2006 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:15:54.196  6356  6373 I E2E     :   ok    the history asks what to keep
+12-31 09:15:54.277  6438  6438 I zygote  : Deoptimizing com.urujlabs.thumbolt.ime.Wrap com.urujlabs.thumbolt.ime.Kit.wrap(java.util.List, java.lang.Number) due to JIT inline cache
+12-31 09:15:58.035  6356  6373 I E2E     :         asks for the lock: true
+12-31 09:15:58.151  6580  6580 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:15:58.190  6580  6580 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:15:58.200  6580  6580 D AndroidRuntime: Shutting down VM
+12-31 09:15:58.952  6590  6590 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:15:58.993  6590  6590 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:15:58.996  6590  6590 D AndroidRuntime: Shutting down VM
+12-31 09:16:03.012  1689  1827 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10077
+12-31 09:16:10.666  6438  6438 I zygote  : Deoptimizing void com.urujlabs.thumbolt.ime.Writer.next() due to JIT inline cache
+12-31 09:16:13.678  6438  6438 I zygote  : Deoptimizing void com.urujlabs.thumbolt.ime.Writer.suggest() due to JIT inline cache
+12-31 09:16:16.110  6438  6438 I zygote  : Deoptimizing void com.urujlabs.thumbolt.ime.Writer.suggest() due to JIT inline cache
+12-31 09:16:19.270  6438  6438 I zygote  : Deoptimizing void com.urujlabs.thumbolt.ime.Writer.suggest() due to JIT inline cache
+12-31 09:16:20.899  6356  6373 I E2E     :   ok    typed for the history: The river was cold 
+12-31 09:16:23.904  1689  3317 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10077
+12-31 09:16:37.972  6356  6373 I E2E     :         left: half a thought
+12-31 09:16:40.974  1689  1836 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10077
+12-31 09:16:50.839  1689  1985 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:16:50.932  6438  6438 I zygote  : Deoptimizing android.widget.TextView com.urujlabs.thumbolt.ime.Kit.text(java.lang.CharSequence, java.lang.Number, int, boolean, int) due to JIT inline cache
+12-31 09:16:55.016  6356  6373 I E2E     :   ok    and it is in the history
+12-31 09:16:58.018  6356  6373 I E2E     : ALL GOOD
+12-31 09:16:58.021  1689  1955 I ActivityManager: Force stopping com.urujlabs.thumbolt.pairtest appid=10077 user=0: finished inst
+12-31 09:16:58.021  1689  1955 I ActivityManager: Killing 6356:com.urujlabs.thumbolt.pairtest/u0a77 (adj 0): stop com.urujlabs.thumbolt.pairtest
+12-31 09:16:58.022  1689  1955 I ActivityManager:   Force finishing activity ActivityRecord{fc71b9d u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity t11}
+12-31 09:16:58.023  6345  6345 D AndroidRuntime: Shutting down VM
+12-31 09:16:58.254  1689  2006 I ActivityManager: Force stopping com.urujlabs.thumbolt.pairtest appid=10077 user=0: from pid 6674
+12-31 09:16:58.577  1689  1716 I PackageManager.DexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/vmdl1538197160.tmp/base.apk pkg=com.urujlabs.thumbolt isa=x86 dexoptFlags=boot_complete,public target-filter=quicken oatDir=/data/app/vmdl1538197160.tmp/oat sharedLibraries=null
+12-31 09:16:58.813  1689  1704 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10080 user=-1: installPackageLI
+12-31 09:16:58.813  1689  1704 I ActivityManager: Killing 6438:com.urujlabs.thumbolt/u0a80 (adj 200): stop com.urujlabs.thumbolt
+12-31 09:16:58.813  1689  1704 W ActivityManager: Scheduling restart of crashed service com.urujlabs.thumbolt/.ime.KeyboardService in 1000ms
+12-31 09:16:58.819  1689  1704 I ActivityManager:   Force finishing activity ActivityRecord{426c0df u0 com.urujlabs.thumbolt/.ui.MainActivity t12}
+12-31 09:16:58.820  1689  1704 I ActivityManager:   Force stopping service ServiceRecord{46dbbdc u0 com.urujlabs.thumbolt/.ime.KeyboardService}
+12-31 09:16:58.855  1689  1716 I PackageManager: Package com.urujlabs.thumbolt codePath changed from /data/app/com.urujlabs.thumbolt-mSwI-Tot8uJmQQQ711U2xw== to /data/app/com.urujlabs.thumbolt-HClic0zN4PZr5pJTc2wHHQ==; Retaining data and using new
+12-31 09:16:58.856  1689  1716 W PackageManager: Code path for com.urujlabs.thumbolt changing from /data/app/com.urujlabs.thumbolt-mSwI-Tot8uJmQQQ711U2xw== to /data/app/com.urujlabs.thumbolt-HClic0zN4PZr5pJTc2wHHQ==
+12-31 09:16:58.856  1689  1716 W PackageManager: Resource path for com.urujlabs.thumbolt changing from /data/app/com.urujlabs.thumbolt-mSwI-Tot8uJmQQQ711U2xw== to /data/app/com.urujlabs.thumbolt-HClic0zN4PZr5pJTc2wHHQ==
+12-31 09:16:58.933  1689  1716 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10080 user=0: pkg removed
+12-31 09:16:58.949  1689  1704 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-31 09:16:58.962  1689  1704 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-31 09:16:58.962  1689  1704 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-31 09:16:58.962  1689  1704 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-31 09:16:58.962  1689  1704 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-31 09:16:58.962  1689  1704 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-31 09:16:58.962  1689  1704 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-31 09:16:58.962  1689  1704 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.apps.photos/.backgroundsignin.BackgroundSignInBroadcastReceiver
+12-31 09:16:58.962  1689  1704 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.apps.photos/.experiments.phenotype.full.PhenotypeAppUpgradeBroadcastReceiver
+12-31 09:16:58.962  1689  1704 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.apps.photos/.notificationchannels.AppUpdateBroadcastReceiver
+12-31 09:16:58.962  1689  1704 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-31 09:16:58.965  1689  1704 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-31 09:16:58.965  1689  1704 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-31 09:16:58.988  2186  6713 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-31 09:16:58.999  2186  6713 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://hyodnlmDliEgLU_nJBNu_t5hIz0oTV3D4swLy14tjzKZ3d6WWcfs0vMuPOc4ZpJhOXOAmAvDXCCRDRVGCCp0uA==@com.urujlabs.thumbolt/ was not found. Marking affiliation data as stale...
+12-31 09:16:59.006  1965  1965 D ImsResolver: maybeAddedImsService, packageName: com.urujlabs.thumbolt
+12-31 09:16:59.010  2186  6718 I FontLog : Package com.urujlabs.thumbolt has no metadata [CONTEXT service_id=132 ]
+12-31 09:17:03.096  6739  6739 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:17:03.137  6739  6739 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-31 09:17:03.139  1689  4981 I ActivityManager: Force stopping com.urujlabs.thumbolt.pairtest appid=10077 user=0: start instr
+12-31 09:17:03.150  1689  4981 I ActivityManager: Start proc 6749:com.urujlabs.thumbolt.pairtest/u0a77 for added application com.urujlabs.thumbolt.pairtest
+12-31 09:17:03.180  6749  6766 I E2E     : Android 26, 0.210
+12-31 09:17:03.188  6749  6766 I E2E     : - updated: 0.210
+12-31 09:17:03.199  6749  6766 I E2E     :   ok    a newer version
+12-31 09:17:03.209  6749  6766 I E2E     :   ok    it is still the keyboard
+12-31 09:17:03.210  1689  2944 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10077
+12-31 09:17:03.225  6749  6749 I E2E     : field made, again=false
+12-31 09:17:03.349  1689  6696 I ActivityManager: Start proc 6786:com.urujlabs.thumbolt/u0a80 for service com.urujlabs.thumbolt/.ime.KeyboardService
+12-31 09:17:03.901  1689  1711 I ActivityManager: Displayed com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity: +671ms
+12-31 09:17:08.668  6749  6766 I E2E     :   ok    as tall as before: 948 and 948
+12-31 09:17:08.695  6749  6766 I E2E     :   ok    and it looks the same: 99 of 100 points
+12-31 09:17:08.696  1689  4981 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10077
+12-31 09:17:10.638  6786  6786 I zygote  : Deoptimizing java.util.List com.urujlabs.thumbolt.core.Fixer.suggest(java.lang.String, java.util.List, int) due to JIT inline cache
+12-31 09:17:10.641  6786  6786 I zygote  : Deoptimizing void com.urujlabs.thumbolt.ime.Strip.refresh() due to JIT inline cache
+12-31 09:17:12.470  6786  6786 I zygote  : Deoptimizing void com.urujlabs.thumbolt.ime.Writer.suggest() due to JIT inline cache
+12-31 09:17:18.571  6749  6766 I E2E     :   ok    it types: Hello there 
+12-31 09:17:20.165  6786  6786 I zygote  : Deoptimizing android.widget.TextView com.urujlabs.thumbolt.ime.Kit.text(java.lang.CharSequence, java.lang.Number, int, boolean, int) due to JIT inline cache
+12-31 09:17:20.165  6786  6786 I zygote  : Deoptimizing void com.urujlabs.thumbolt.ime.Kit.tap(android.view.View, java.lang.String, kotlin.jvm.functions.Function0) due to JIT inline cache
+12-31 09:17:20.571  6749  6766 I E2E     :   ok    the menu opens
+12-31 09:17:20.596  6749  6766 I E2E     :   ok    the draft is there
+12-31 09:17:21.063  1689  1701 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10077
+12-31 09:17:26.123  6749  6766 I E2E     :   ok    and the copy
+12-31 09:17:26.579  1689  2006 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:17:27.045  1689  1711 I ActivityManager: Displayed com.urujlabs.thumbolt/.ui.MainActivity: +458ms
+12-31 09:17:28.572  6749  6766 I E2E     :   ok    and what it learned
+12-31 09:17:29.061  1689  6696 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:17:33.194  6854  6854 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:17:33.234  6854  6854 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:17:33.364  6854  6854 D AndroidRuntime: Shutting down VM
+12-31 09:17:34.118  6864  6864 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:17:34.157  6864  6864 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:17:34.160  6864  6864 D AndroidRuntime: Shutting down VM
+12-31 09:17:34.973  6749  6766 I E2E     :   ok    and the history, behind the screen lock
+12-31 09:17:36.482  6749  6766 I E2E     : - nothing speaks of the move any more
+12-31 09:17:36.492  1689  2028 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:17:38.808  6892  6892 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:17:38.849  6892  6892 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:17:39.207  6892  6892 D AndroidRuntime: Shutting down VM
+12-31 09:17:39.839  6902  6902 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:17:39.886  6902  6902 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:17:40.283  6902  6902 D AndroidRuntime: Shutting down VM
+12-31 09:17:40.891  6912  6912 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:17:40.930  6912  6912 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:17:41.291  6912  6912 D AndroidRuntime: Shutting down VM
+12-31 09:17:42.165  6922  6922 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:17:42.204  6922  6922 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:17:42.609  6922  6922 D AndroidRuntime: Shutting down VM
+12-31 09:17:43.478  6933  6933 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:17:43.517  6933  6933 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:17:43.908  6933  6933 D AndroidRuntime: Shutting down VM
+12-31 09:17:44.736  6943  6943 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:17:44.777  6943  6943 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:17:45.127  6943  6943 D AndroidRuntime: Shutting down VM
+12-31 09:17:45.653  6749  6766 I E2E     :   ok    on the page home: nothing
+12-31 09:17:45.694  1689  6696 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:17:47.783  6957  6957 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:17:47.824  6957  6957 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:17:48.128  6957  6957 D AndroidRuntime: Shutting down VM
+12-31 09:17:48.722  6967  6967 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:17:48.762  6967  6967 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:17:49.071  6967  6967 D AndroidRuntime: Shutting down VM
+12-31 09:17:49.680  6977  6977 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:17:49.728  6977  6977 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:17:50.030  6977  6977 D AndroidRuntime: Shutting down VM
+12-31 09:17:50.617  6987  6987 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:17:50.657  6987  6987 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:17:50.972  6987  6987 D AndroidRuntime: Shutting down VM
+12-31 09:17:51.559  6998  6998 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:17:51.598  6998  6998 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:17:51.913  6998  6998 D AndroidRuntime: Shutting down VM
+12-31 09:17:52.500  7008  7008 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:17:52.541  7008  7008 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:17:52.855  7008  7008 D AndroidRuntime: Shutting down VM
+12-31 09:17:53.316  6749  6766 I E2E     :   ok    on the page about: nothing
+12-31 09:17:53.327  1689  2028 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:17:55.409  7022  7022 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:17:55.449  7022  7022 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:17:55.827  7022  7022 D AndroidRuntime: Shutting down VM
+12-31 09:17:56.710  7032  7032 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:17:56.750  7032  7032 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:17:57.112  7032  7032 D AndroidRuntime: Shutting down VM
+12-31 09:17:57.969  7042  7042 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:17:58.009  7042  7042 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:17:58.360  7042  7042 D AndroidRuntime: Shutting down VM
+12-31 09:17:59.247  7052  7052 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:17:59.288  7052  7052 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:17:59.663  7052  7052 D AndroidRuntime: Shutting down VM
+12-31 09:18:00.549  7062  7062 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:00.591  7062  7062 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:00.949  7062  7062 D AndroidRuntime: Shutting down VM
+12-31 09:18:01.829  7072  7072 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:01.869  7072  7072 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:02.225  7072  7072 D AndroidRuntime: Shutting down VM
+12-31 09:18:02.727  6749  6766 I E2E     :   ok    on the page privacy: nothing
+12-31 09:18:02.749  1689  2796 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:18:06.615  7088  7088 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:06.684  7088  7088 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:07.081  7088  7088 D AndroidRuntime: Shutting down VM
+12-31 09:18:08.570  7098  7098 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:08.709  7098  7098 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:09.101  7098  7098 D AndroidRuntime: Shutting down VM
+12-31 09:18:10.638  7108  7108 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:10.710  7108  7108 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:11.136  7108  7108 D AndroidRuntime: Shutting down VM
+12-31 09:18:12.750  7118  7118 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:12.844  7118  7118 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:13.233  7118  7118 D AndroidRuntime: Shutting down VM
+12-31 09:18:14.819  7129  7129 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:14.859  7129  7129 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:15.164  7129  7129 D AndroidRuntime: Shutting down VM
+12-31 09:18:15.749  7139  7139 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:15.788  7139  7139 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:16.095  7139  7139 D AndroidRuntime: Shutting down VM
+12-31 09:18:16.555  6749  6766 I E2E     :   ok    on the page guide: nothing
+12-31 09:18:18.626  7155  7155 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:18.667  7155  7155 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:18.978  7155  7155 D AndroidRuntime: Shutting down VM
+12-31 09:18:19.561  7165  7165 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:19.602  7165  7165 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:19.904  7165  7165 D AndroidRuntime: Shutting down VM
+12-31 09:18:20.490  7175  7175 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:20.529  7175  7175 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:20.829  7175  7175 D AndroidRuntime: Shutting down VM
+12-31 09:18:21.420  7185  7185 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:21.462  7185  7185 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:21.772  7185  7185 D AndroidRuntime: Shutting down VM
+12-31 09:18:22.364  7195  7195 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:22.405  7195  7195 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:22.715  7195  7195 D AndroidRuntime: Shutting down VM
+12-31 09:18:23.307  7205  7205 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:23.348  7205  7205 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:23.657  7205  7205 D AndroidRuntime: Shutting down VM
+12-31 09:18:24.121  6749  6766 I E2E     :   ok    on the page backup: nothing
+12-31 09:18:16.565  1689  2796 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:18:24.132  1689  1701 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:18:26.192  7219  7219 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:26.233  7219  7219 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:26.548  7219  7219 D AndroidRuntime: Shutting down VM
+12-31 09:18:27.136  7229  7229 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:27.175  7229  7229 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:27.491  7229  7229 D AndroidRuntime: Shutting down VM
+12-31 09:18:28.083  7239  7239 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:28.124  7239  7239 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:28.433  7239  7239 D AndroidRuntime: Shutting down VM
+12-31 09:18:29.018  7249  7249 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:29.058  7249  7249 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:29.360  7249  7249 D AndroidRuntime: Shutting down VM
+12-31 09:18:29.957  7259  7259 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:29.997  7259  7259 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:30.304  7259  7259 D AndroidRuntime: Shutting down VM
+12-31 09:18:30.887  7269  7269 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:30.925  7269  7269 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:31.231  7269  7269 D AndroidRuntime: Shutting down VM
+12-31 09:18:31.689  6749  6766 I E2E     :   ok    on the page move: nothing
+12-31 09:18:31.690  6749  6766 I E2E     : - a backup, there and back
+12-31 09:18:31.701  1689  2006 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:18:33.282  1689  2028 I ActivityManager: START u0 {act=android.intent.action.CREATE_DOCUMENT cat=[android.intent.category.OPENABLE] typ=application/json cmp=com.android.documentsui/.picker.PickActivity (has extras)} from uid 10080
+12-31 09:18:33.572  1689  1711 I ActivityManager: Displayed com.android.documentsui/.picker.PickActivity: +271ms
+12-31 09:18:33.625  5226  5226 I chatty  : uid=10011(u0_a11) com.android.documentsui identical 3 lines
+12-31 09:18:33.688  6749  6766 I E2E     :   ok    save
+12-31 09:18:38.216  6786  6810 I chatty  : uid=10080(u0_a80) com.urujlabs.thumbolt identical 1 line
+12-31 09:18:41.111  6749  6766 I E2E     :   ok    a file with the settings, 260 letters
+12-31 09:18:41.112  6749  6766 I E2E     :   ok    nothing in it that is no setting
+12-31 09:18:41.121  1689  4981 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:18:43.717  1689  4981 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10077
+12-31 09:18:46.954  6749  6766 I E2E     :   ok    made low: 812
+12-31 09:18:46.966  1689  2944 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:18:48.750  1689  4981 I ActivityManager: START u0 {act=android.intent.action.OPEN_DOCUMENT cat=[android.intent.category.OPENABLE] typ=*/* cmp=com.android.documentsui/.picker.PickActivity} from uid 10080
+12-31 09:18:49.066  1689  1711 I ActivityManager: Displayed com.android.documentsui/.picker.PickActivity: +297ms
+12-31 09:18:49.165  6749  6766 I E2E     :   ok    bring it back
+12-31 09:18:53.114  6749  6766 I E2E     :   ok    the file is offered
+12-31 09:18:53.232  7306  7306 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:53.273  7306  7306 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:53.363  7306  7306 D AndroidRuntime: Shutting down VM
+12-31 09:18:56.408  6749  6766 I E2E     :   ok    back in the app
+12-31 09:18:57.854  1689  2028 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10077
+12-31 09:19:01.401  6749  6766 I E2E     :   ok    as tall as before again: 948
+12-31 09:19:01.430  6749  6766 I E2E     :   ok    and the same look: 99 of 100 points
+12-31 09:19:01.441  1689  2006 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:19:03.174  6749  6766 I E2E     :   ok    what it learned stayed
+12-31 09:19:03.286  7330  7330 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:19:03.326  7330  7330 D AndroidRuntime: Calling main entry com.android.commands.locksettings.LockSettingsCmd
+12-31 09:19:03.345  7330  7330 D AndroidRuntime: Shutting down VM
+12-31 09:19:03.378  6749  6766 I E2E     : ALL GOOD
+12-31 09:19:03.389  1689  2028 I ActivityManager: Force stopping com.urujlabs.thumbolt.pairtest appid=10077 user=0: finished inst
+12-31 09:19:03.389  1689  2028 I ActivityManager: Killing 6749:com.urujlabs.thumbolt.pairtest/u0a77 (adj 0): stop com.urujlabs.thumbolt.pairtest
+12-31 09:19:03.389  6739  6739 D AndroidRuntime: Shutting down VM
+12-31 09:19:03.397  1689  2028 I ActivityManager:   Force finishing activity ActivityRecord{20ea3f6 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity t13}
+12-31 09:19:03.808  7346  7346 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:19:03.849  7346  7346 D AndroidRuntime: Calling main entry com.android.commands.locksettings.LockSettingsCmd
+12-31 09:19:03.861  7346  7346 D AndroidRuntime: Shutting down VM
+12-31 09:19:03.940  1689  1704 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10080 user=-1: deletePackageX
+12-31 09:19:03.940  1689  1704 I ActivityManager: Killing 6786:com.urujlabs.thumbolt/u0a80 (adj 0): stop com.urujlabs.thumbolt
+12-31 09:19:03.941  1689  1704 W ActivityManager: Scheduling restart of crashed service com.urujlabs.thumbolt/.ime.KeyboardService in 1000ms
+12-31 09:19:03.946  1689  1704 W ActivityManager: Force removing ActivityRecord{287d54 u0 com.urujlabs.thumbolt/.ui.MainActivity t14}: app died, no saved state
+12-31 09:19:03.952  1689  1704 I WindowManager: Failed to capture screenshot of Token{a6524fd ActivityRecord{287d54 u0 com.urujlabs.thumbolt/.ui.MainActivity t14 f}} appWin=Window{dc8f433 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity} drawState=4
+12-31 09:19:04.028  1689  1704 I ActivityManager:   Force stopping service ServiceRecord{ee81c73 u0 com.urujlabs.thumbolt/.ime.KeyboardService}
+12-31 09:19:04.055  1831  2125 E RecentsTaskLoader: Unexpected null component name or activity info: ComponentInfo{com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}, null
+12-31 09:19:04.055  1831  2125 E RecentsTaskLoader: Unexpected null component name or activity info: ComponentInfo{com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}, null
+12-31 09:19:04.088  1831  2125 E RecentsTaskLoader: Unexpected null component name or activity info: ComponentInfo{com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}, null
+12-31 09:19:04.166  1689  1716 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10080 user=0: pkg removed
+12-31 09:19:04.204  1689  1704 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-31 09:19:04.205  1689  1704 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-31 09:19:04.205  1689  1704 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-31 09:19:04.257  1798  1798 I GeofencerStateMachine: removeGeofences: removeRequest=RemoveGeofencingRequest[REMOVE_ALL packageName=com.urujlabs.thumbolt]
+12-31 09:19:04.357  2186  6724 I Icing   : doRemovePackageData com.urujlabs.thumbolt
+12-31 09:19:04.362  1689  1703 I InputMethodManagerService: Input method uninstalled, disabling: ComponentInfo{com.urujlabs.thumbolt/com.urujlabs.thumbolt.ime.KeyboardService}
+12-31 09:19:04.381  1689  1703 I InputMethodManagerService: Current input method removed: com.urujlabs.thumbolt/.ime.KeyboardService

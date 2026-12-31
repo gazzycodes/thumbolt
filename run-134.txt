@@ -1,0 +1,26 @@
+Android 26, ?
+- the earlier name, lived with
+        Success, 0.134
+  ok    com.uruj.keyboard is the keyboard
+  ok    it types: Chaloge kal chaloge kal chaloge kal chaloge kal 
+  ok    keys made tall
+  ok    another theme picked
+- brought over to 0.202
+        Success, 0.202
+  ok    the move starts
+  ok    it knows what is there
+  ok    everything is here
+  ok    com.urujlabs.thumbolt is the keyboard
+  ok    the old one is gone
+  ok    this is 0.202
+  ok    the history asks what to keep
+        asks for the lock: true
+  ok    typed for the history: The river was cold 
+  ok    and it is in the history
+ALL GOOD
+INSTRUMENTATION_CODE: 0
+Success
+- what the update did to the settings
+  ok    not one of them changed
+- and to the files
+  ok    not one of them changed
