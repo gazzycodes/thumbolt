@@ -1,0 +1,400 @@
+12-31 14:35:04.129  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:04.211  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:04.295  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:04.295  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:04.385  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:04.532  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:04.532  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:04.631  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:04.702  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:04.780  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:04.884  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:04.996  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:04.997  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:05.080  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:05.185  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:05.246  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:05.323  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:05.397  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:05.500  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:07.903  1920  4397 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10086
+12-31 14:35:07.947  1920  4397 D AutofillSession: Starting partition for view id 1073741948: STARTED_SESSION
+12-31 14:35:08.045  1920  1936 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:35:09.280  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:09.433  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:09.509  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:09.596  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:09.598  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:09.686  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:09.777  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:09.851  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:09.924  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:10.024  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:10.116  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:10.117  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:10.215  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:10.309  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:10.400  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:10.494  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:10.494  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:10.607  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:10.691  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:10.765  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:10.861  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:10.864  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:10.943  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:11.033  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:11.126  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:11.211  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:13.637  1920  4063 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10086
+12-31 14:35:13.705  1920  3588 D AutofillSession: Starting partition for view id 1073741950: STARTED_SESSION
+12-31 14:35:13.782  1920  1936 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:35:13.818  1920  2766 W ActivityManager: Scheduling restart of crashed service com.urujlabs.thumbolt.test/org.chromium.content.app.SandboxedProcessService4 in 1000ms
+12-31 14:35:13.963  5361  5974 I chatty  : uid=10087(com.urujlabs.thumbolt.test) identical 2 lines
+12-31 14:35:15.044  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:15.979  5293  5293 I chatty  : uid=10086(com.urujlabs.thumbolt) identical 11 lines
+12-31 14:35:15.980  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:16.078  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:16.913  5293  5293 I chatty  : uid=10086(com.urujlabs.thumbolt) identical 11 lines
+12-31 14:35:17.003  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:19.768  5361  5361 I E2E     : field made, again=true
+12-31 14:35:20.075  1920  1936 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:35:20.925  1920  2772 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10086
+12-31 14:35:20.992  1920  1937 I ActivityManager: Start proc 6171:com.android.chrome:sandboxed_process5/u0i5 for webview_service com.urujlabs.thumbolt.test/org.chromium.content.app.SandboxedProcessService5
+12-31 14:35:25.235  5293  5309 I E2E     :   ok    sideways, the keys fill their window and stay clear of the phone's bar
+12-31 14:35:25.302  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:25.415  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:25.489  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:25.568  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:25.643  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:25.735  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:25.830  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:25.832  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:25.999  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:25.999  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:26.111  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:26.197  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:26.289  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:26.289  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:26.424  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:26.434  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:26.599  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:26.600  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:26.713  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:26.798  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:26.909  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:26.910  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:26.997  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:27.146  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:27.149  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:27.216  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:29.780  5361  5361 I E2E     : field made, again=true
+12-31 14:35:30.695  1920  1967 I WindowManager: Screen frozen for +1s180ms due to Window{8d771ca u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}
+12-31 14:35:30.714  5293  5309 I E2E     :   ok    16 random mixes of 59 switches, sizes, hands and directions all type right
+12-31 14:35:30.868  5293  5309 I E2E     : - panels
+12-31 14:35:31.046  1920  4063 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10086
+12-31 14:35:31.557  1920  4063 D AutofillSession: Starting partition for view id 1073741953: STARTED_SESSION
+12-31 14:35:31.823  1920  4063 D AutofillSession: cancelCurrentRequest(): id = 180
+12-31 14:35:31.854  1920  1936 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:35:34.214  5361  5361 I E2E     : field made, again=true
+12-31 14:35:34.322  1920  5334 E InputMethodManagerService: SOFT_INPUT_STATE_ALWAYS_VISIBLE is ignored because there is no focused view that also returns true from View#onCheckIsTextEditor()
+12-31 14:35:35.481  1920  1967 I WindowManager: Screen frozen for +1s419ms due to Window{c01625c u0 InputMethod}
+12-31 14:35:35.663  1920  1936 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:35:37.562  5293  5309 I E2E     :   ok    the emoji list is still there after a turn: emoji
+12-31 14:35:37.769  5361  5361 I E2E     : field made, again=true
+12-31 14:35:38.242  1920  1936 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:35:38.877  1920  1967 I WindowManager: Screen frozen for +1s309ms due to Window{c01625c u0 InputMethod}
+12-31 14:35:41.068  5293  5309 I E2E     :   ok    the emoji list is still there after a turn: emoji
+12-31 14:35:41.370  5293  5309 I E2E     :   ok    and closes when asked
+12-31 14:35:41.372  1920  2084 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10086
+12-31 14:35:41.383  1920  2084 D AutofillSession: Starting partition for view id 1073741959: STARTED_SESSION
+12-31 14:35:41.395  1920  5732 D AutofillSession: cancelCurrentRequest(): id = 184
+12-31 14:35:41.407  1920  1936 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:35:44.362  5293  5309 I E2E     :   ok    home opens
+12-31 14:35:45.159  5293  5309 I E2E     :   ok    emoji opens
+12-31 14:35:45.958  5293  5309 I E2E     :   ok    clipboard opens
+12-31 14:35:46.766  5293  5309 I E2E     :   ok    drafts opens
+12-31 14:35:47.578  5293  5309 I E2E     :   ok    shortcuts opens
+12-31 14:35:48.362  5293  5309 I E2E     :   ok    edit opens
+12-31 14:35:50.844  5293  5309 I E2E     :   ok    looks opens
+12-31 14:35:51.657  5293  5309 I E2E     :   ok    size opens
+12-31 14:35:52.459  5293  5309 I E2E     :   ok    guide opens
+12-31 14:35:53.265  5293  5309 I E2E     :   ok    languages opens
+12-31 14:35:54.102  5293  5309 I E2E     :   ok    correct opens
+12-31 14:35:54.895  5293  5309 I E2E     :   ok    money opens
+12-31 14:35:55.024  5293  5309 I E2E     :   ok    a box that starts over leaves a fresh menu open
+12-31 14:35:55.317  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:55.449  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:55.510  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:55.635  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:55.698  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:57.254  5293  5309 I E2E     :   ok    emoji found by name
+12-31 14:35:57.477  5293  5309 I E2E     :   ok    searching types nothing into the app
+12-31 14:35:57.478  5293  5309 I E2E     : - a backup comes back
+12-31 14:35:57.629  1920  5732 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10086
+12-31 14:35:57.639  1920  5732 D AutofillSession: Starting partition for view id 1073741960: STARTED_SESSION
+12-31 14:35:57.648  1920  2084 D AutofillSession: cancelCurrentRequest(): id = 186
+12-31 14:35:57.700  1920  1936 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:35:58.995  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:59.139  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:59.209  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:59.285  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:59.429  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:59.430  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:59.518  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:59.679  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:59.680  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:59.744  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:35:59.901  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:00.964  5293  5309 I E2E     :   ok    an erase empties what the thumbs taught
+12-31 14:36:01.568  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:01.689  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:01.820  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:01.837  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:01.905  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:02.001  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:02.093  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:02.184  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:02.265  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:02.363  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:02.451  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:02.452  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:02.545  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:02.650  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:02.713  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:02.875  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:02.876  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:02.958  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:03.031  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:03.112  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:03.225  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:03.326  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:05.904  5293  5309 I E2E     :   ok    taught again: 22 touches
+12-31 14:36:06.120  5293  5309 I E2E     :   ok    + taller: 872 after 748
+12-31 14:36:06.154  5293  5309 I E2E     :   ok    a backup of the version before is taken
+12-31 14:36:06.214  1754  1754 D SurfaceFlinger: duplicate layer name: changing Surface(name=c01625c InputMethod)/@0x6759416 - animation-leash to Surface(name=c01625c InputMethod)/@0x6759416 - animation-leash#1
+12-31 14:36:06.849  5293  5309 I E2E     :   ok    + as tall as before: 748
+12-31 14:36:06.850  5293  5309 I E2E     :   ok    + and nothing learned was lost: 22 of 22
+12-31 14:36:06.923  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:07.023  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:07.136  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:07.215  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:07.296  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:07.374  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:07.445  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:07.525  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:07.614  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:07.699  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:07.823  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:09.967  5293  5309 I E2E     :   ok    + and it types
+12-31 14:36:09.968  5293  5309 I E2E     : - sideways
+12-31 14:36:10.390  5361  5361 I E2E     : field made, again=true
+12-31 14:36:10.603  1920  2772 E InputMethodManagerService: SOFT_INPUT_STATE_ALWAYS_VISIBLE is ignored because there is no focused view that also returns true from View#onCheckIsTextEditor()
+12-31 14:36:11.038  1920  1936 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:36:11.625  1920  4036 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10086
+12-31 14:36:11.711  1920  2771 D AutofillSession: Starting partition for view id 1073741962: STARTED_SESSION
+12-31 14:36:11.836  1920  1936 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:36:13.630  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:13.748  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:13.840  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:13.935  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:14.038  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:14.137  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:14.138  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:14.261  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:14.402  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:14.405  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:14.461  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:14.622  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:16.823  5293  5309 I E2E     :   ok    typing with the phone sideways
+12-31 14:36:17.003  5361  5361 I E2E     : field made, again=true
+12-31 14:36:17.372  1920  1936 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:36:17.733  1920  1967 I WindowManager: Screen frozen for +907ms due to Window{c01625c u0 InputMethod}
+12-31 14:36:18.328  5293  5309 I E2E     : - a long hard session
+12-31 14:36:18.486  1920  3339 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10086
+12-31 14:36:18.497  1920  4036 D AutofillSession: Starting partition for view id 1073741964: STARTED_SESSION
+12-31 14:36:18.583  1920  1936 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:36:19.816  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:19.825  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:20.020  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:20.200  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:20.436  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:20.618  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:20.773  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:21.012  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:21.314  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:21.490  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:21.693  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:21.821  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:22.083  5293  5293 D AutofillManager: No AutofillClient for com.urujlabs.thumbolt on context com.urujlabs.thumbolt.ime.KeyboardService@7ee4cfb
+12-31 14:36:22.712  1920  4063 W ActivityManager: Scheduling restart of crashed service com.urujlabs.thumbolt.test/org.chromium.content.app.SandboxedProcessService5 in 1000ms
+12-31 14:36:45.596  5293  5309 I E2E     :   ok    122 wild touches, still standing
+12-31 14:36:45.703  5293  5309 I E2E     :   ok    no finger left behind
+12-31 14:36:45.840  5293  5309 I E2E     : memory: TOTAL    95180    81056     3580        0   102451    77480    24970
+12-31 14:36:45.843  5293  5309 I E2E     : ALL GOOD
+12-31 14:36:45.875  1920  2084 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10086 user=0: finished inst
+12-31 14:36:45.875  1920  2084 I ActivityManager: Killing 5293:com.urujlabs.thumbolt/u0a86 (adj 0): stop com.urujlabs.thumbolt
+12-31 14:36:45.876  1920  2084 W ActivityManager: Scheduling restart of crashed service com.urujlabs.thumbolt/.ime.KeyboardService in 1000ms
+12-31 14:36:45.877  1920  2084 I ActivityManager:   Force finishing activity ActivityRecord{635515e u0 com.urujlabs.thumbolt/.ui.MainActivity t7}
+12-31 14:36:45.882  1920  2084 I ActivityManager:   Force stopping service ServiceRecord{e3ad4e3 u0 com.urujlabs.thumbolt/.ime.KeyboardService}
+12-31 14:36:45.882  5280  5280 D AndroidRuntime: Shutting down VM
+12-31 14:36:45.892  1754  2199 W SurfaceFlinger: Attempting to destroy on removed layer: AppWindowToken{c29020c token=Token{32793f ActivityRecord{635515e u0 com.urujlabs.thumbolt/.ui.MainActivity t7}}}#0
+12-31 14:36:45.933  1920  1936 W WindowManager: Failed to report 'resized' to the client of Window{c01625c u0 InputMethod}, removing this window.
+12-31 14:36:48.196  1920  2771 I ActivityManager: Force stopping com.urujlabs.thumbolt.test appid=10087 user=0: from pid 6233
+12-31 14:36:48.196  1920  2771 I ActivityManager: Killing 5361:com.urujlabs.thumbolt.test/u0a87 (adj 0): stop com.urujlabs.thumbolt.test
+12-31 14:36:48.197  1920  2771 W ActivityManager: Force removing ActivityRecord{e420f7a u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity t6}: app died, no saved state
+12-31 14:36:48.470  6235  6235 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 14:36:48.647  6235  6235 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 14:36:48.676  1920  1941 D AutofillManagerService: Close system dialogs
+12-31 14:36:48.692  6235  6235 D AndroidRuntime: Shutting down VM
+12-31 14:36:50.863  1920  5732 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity} from uid 2000
+12-31 14:36:50.947  1920  1937 I ActivityManager: Start proc 6274:com.urujlabs.thumbolt.test/u0a87 for activity com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity
+12-31 14:36:51.130  6274  6274 I E2E     : field made, again=false
+12-31 14:36:51.486  1920  1937 I ActivityManager: Start proc 6294:com.urujlabs.thumbolt/u0a86 for service com.urujlabs.thumbolt/.ime.KeyboardService
+12-31 14:36:51.613  1920  1936 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:36:51.969  1920  1943 I ActivityManager: Displayed com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity: +986ms
+12-31 14:36:52.178  1754  1755 W SurfaceFlinger: Attempting to set client state on removed layer: Splash Screen com.urujlabs.thumbolt.test#0
+12-31 14:36:52.178  1754  1755 W SurfaceFlinger: Attempting to destroy on removed layer: Splash Screen com.urujlabs.thumbolt.test#0
+12-31 14:36:54.046  1754  1754 D SurfaceFlinger: duplicate layer name: changing Surface(name=2f79d75 InputMethod)/@0xa33062d - animation-leash to Surface(name=2f79d75 InputMethod)/@0xa33062d - animation-leash#1
+12-31 14:36:59.287  6334  6334 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 14:36:59.324  6334  6334 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 14:36:59.328  6334  6334 D AndroidRuntime: Shutting down VM
+12-31 14:37:02.400  6344  6344 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 14:37:02.437  6344  6344 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 14:37:02.443  6344  6344 D AndroidRuntime: Shutting down VM
+12-31 14:37:02.560  6356  6356 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 14:37:02.634  6356  6356 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 14:37:02.823  6356  6356 D AndroidRuntime: Shutting down VM
+12-31 14:37:03.118  6366  6366 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 14:37:03.221  6366  6366 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 14:37:03.375  6366  6366 D AndroidRuntime: Shutting down VM
+12-31 14:37:03.591  6377  6377 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 14:37:03.643  6377  6377 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 14:37:03.746  6377  6377 D AndroidRuntime: Shutting down VM
+12-31 14:37:03.951  6387  6387 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 14:37:04.055  6387  6387 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 14:37:04.199  6387  6387 D AndroidRuntime: Shutting down VM
+12-31 14:37:04.436  6397  6397 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 14:37:04.586  6397  6397 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 14:37:04.762  6397  6397 D AndroidRuntime: Shutting down VM
+12-31 14:37:04.939  6407  6407 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 14:37:05.024  6407  6407 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 14:37:05.138  6407  6407 D AndroidRuntime: Shutting down VM
+12-31 14:37:09.583  1920  1990 W InputDispatcher: channel '2f79d75 InputMethod (server)' ~ Consumer closed input channel or an error occurred.  events=0x9
+12-31 14:37:09.583  1920  1990 E InputDispatcher: channel '2f79d75 InputMethod (server)' ~ Channel is unrecoverably broken and will be disposed!
+12-31 14:37:09.583  1920  2771 I WindowManager: WIN DEATH: Window{2f79d75 u0 InputMethod}
+12-31 14:37:09.583  1920  2771 W InputDispatcher: Attempted to unregister already unregistered input channel '2f79d75 InputMethod (server)'
+12-31 14:37:09.586  1920  1920 W InputMethodManagerService: Session failed to close due to remote exception
+12-31 14:37:09.586  1920  1920 W InputMethodManagerService: android.os.DeadObjectException
+12-31 14:37:09.586  1920  1920 W InputMethodManagerService: 	at android.os.BinderProxy.transactNative(Native Method)
+12-31 14:37:09.586  1920  1920 W InputMethodManagerService: 	at android.os.BinderProxy.transact(Binder.java:1127)
+12-31 14:37:09.586  1920  1920 W InputMethodManagerService: 	at com.android.internal.view.IInputMethodSession$Stub$Proxy.finishSession(IInputMethodSession.java:309)
+12-31 14:37:09.586  1920  1920 W InputMethodManagerService: 	at com.android.server.InputMethodManagerService.finishSessionLocked(InputMethodManagerService.java:2130)
+12-31 14:37:09.586  1920  1920 W InputMethodManagerService: 	at com.android.server.InputMethodManagerService.clearClientSessionLocked(InputMethodManagerService.java:2121)
+12-31 14:37:09.586  1920  1920 W InputMethodManagerService: 	at com.android.server.InputMethodManagerService.clearCurMethodLocked(InputMethodManagerService.java:2147)
+12-31 14:37:09.586  1920  1920 W InputMethodManagerService: 	at com.android.server.InputMethodManagerService.onServiceDisconnected(InputMethodManagerService.java:2174)
+12-31 14:37:09.586  1920  1920 W InputMethodManagerService: 	at android.app.LoadedApk$ServiceDispatcher.doDeath(LoadedApk.java:1749)
+12-31 14:37:09.586  1920  1920 W InputMethodManagerService: 	at android.app.LoadedApk$ServiceDispatcher$RunConnection.run(LoadedApk.java:1764)
+12-31 14:37:09.586  1920  1920 W InputMethodManagerService: 	at android.os.Handler.handleCallback(Handler.java:873)
+12-31 14:37:09.586  1920  1920 W InputMethodManagerService: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-31 14:37:09.586  1920  1920 W InputMethodManagerService: 	at android.os.Looper.loop(Looper.java:193)
+12-31 14:37:09.586  1920  1920 W InputMethodManagerService: 	at com.android.server.SystemServer.run(SystemServer.java:454)
+12-31 14:37:09.586  1920  1920 W InputMethodManagerService: 	at com.android.server.SystemServer.main(SystemServer.java:294)
+12-31 14:37:09.586  1920  1920 W InputMethodManagerService: 	at java.lang.reflect.Method.invoke(Native Method)
+12-31 14:37:09.586  1920  1920 W InputMethodManagerService: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:493)
+12-31 14:37:09.586  1920  1920 W InputMethodManagerService: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:838)
+12-31 14:37:09.587  1920  5334 I ActivityManager: Process com.urujlabs.thumbolt (pid 6294) has died: vis  BFGS
+12-31 14:37:09.587  1920  5334 W ActivityManager: Scheduling restart of crashed service com.urujlabs.thumbolt/.ime.KeyboardService in 1000ms
+12-31 14:37:10.599  1920  1937 I ActivityManager: Start proc 6425:com.urujlabs.thumbolt/u0a86 for service com.urujlabs.thumbolt/.ime.KeyboardService
+12-31 14:37:11.951  1754  1754 E SurfaceFlinger: [InputMethod#0] rejecting buffer: bufWidth=1080, bufHeight=1000, front.active.{w=1080, h=874}
+12-31 14:37:14.612  1920  1990 W InputDispatcher: channel '348db4b InputMethod (server)' ~ Consumer closed input channel or an error occurred.  events=0x9
+12-31 14:37:14.612  1920  1990 E InputDispatcher: channel '348db4b InputMethod (server)' ~ Channel is unrecoverably broken and will be disposed!
+12-31 14:37:14.613  1920  6424 I ActivityManager: Process com.urujlabs.thumbolt (pid 6425) has died: vis  BFGS
+12-31 14:37:14.613  1920  6424 W ActivityManager: Scheduling restart of crashed service com.urujlabs.thumbolt/.ime.KeyboardService in 4000ms
+12-31 14:37:14.616  1920  1920 W InputMethodManagerService: Session failed to close due to remote exception
+12-31 14:37:14.616  1920  1920 W InputMethodManagerService: android.os.DeadObjectException
+12-31 14:37:14.616  1920  1920 W InputMethodManagerService: 	at android.os.BinderProxy.transactNative(Native Method)
+12-31 14:37:14.616  1920  1920 W InputMethodManagerService: 	at android.os.BinderProxy.transact(Binder.java:1127)
+12-31 14:37:14.616  1920  1920 W InputMethodManagerService: 	at com.android.internal.view.IInputMethodSession$Stub$Proxy.finishSession(IInputMethodSession.java:309)
+12-31 14:37:14.616  1920  1920 W InputMethodManagerService: 	at com.android.server.InputMethodManagerService.finishSessionLocked(InputMethodManagerService.java:2130)
+12-31 14:37:14.616  1920  1920 W InputMethodManagerService: 	at com.android.server.InputMethodManagerService.clearClientSessionLocked(InputMethodManagerService.java:2121)
+12-31 14:37:14.616  1920  1920 W InputMethodManagerService: 	at com.android.server.InputMethodManagerService.clearCurMethodLocked(InputMethodManagerService.java:2147)
+12-31 14:37:14.616  1920  1920 W InputMethodManagerService: 	at com.android.server.InputMethodManagerService.onServiceDisconnected(InputMethodManagerService.java:2174)
+12-31 14:37:14.616  1920  1920 W InputMethodManagerService: 	at android.app.LoadedApk$ServiceDispatcher.doDeath(LoadedApk.java:1749)
+12-31 14:37:14.616  1920  1920 W InputMethodManagerService: 	at android.app.LoadedApk$ServiceDispatcher$RunConnection.run(LoadedApk.java:1764)
+12-31 14:37:14.616  1920  1920 W InputMethodManagerService: 	at android.os.Handler.handleCallback(Handler.java:873)
+12-31 14:37:14.616  1920  1920 W InputMethodManagerService: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-31 14:37:14.616  1920  1920 W InputMethodManagerService: 	at android.os.Looper.loop(Looper.java:193)
+12-31 14:37:14.616  1920  1920 W InputMethodManagerService: 	at com.android.server.SystemServer.run(SystemServer.java:454)
+12-31 14:37:14.616  1920  1920 W InputMethodManagerService: 	at com.android.server.SystemServer.main(SystemServer.java:294)
+12-31 14:37:14.616  1920  1920 W InputMethodManagerService: 	at java.lang.reflect.Method.invoke(Native Method)
+12-31 14:37:14.616  1920  1920 W InputMethodManagerService: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:493)
+12-31 14:37:14.616  1920  1920 W InputMethodManagerService: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:838)
+12-31 14:37:14.617  1920  2681 I WindowManager: WIN DEATH: Window{348db4b u0 InputMethod}
+12-31 14:37:14.617  1920  2681 W InputDispatcher: Attempted to unregister already unregistered input channel '348db4b InputMethod (server)'
+12-31 14:37:18.626  1920  1937 I ActivityManager: Start proc 6462:com.urujlabs.thumbolt/u0a86 for service com.urujlabs.thumbolt/.ime.KeyboardService
+12-31 14:37:20.082  1754  1754 D SurfaceFlinger: duplicate layer name: changing Surface(name=d7ddb2b InputMethod)/@0xf8e65d - animation-leash to Surface(name=d7ddb2b InputMethod)/@0xf8e65d - animation-leash#1
+12-31 14:37:22.643  1920  1990 W InputDispatcher: channel 'd7ddb2b InputMethod (server)' ~ Consumer closed input channel or an error occurred.  events=0x9
+12-31 14:37:22.643  1920  1990 E InputDispatcher: channel 'd7ddb2b InputMethod (server)' ~ Channel is unrecoverably broken and will be disposed!
+12-31 14:37:22.645  1920  3588 I WindowManager: WIN DEATH: Window{d7ddb2b u0 InputMethod}
+12-31 14:37:22.646  1920  3588 W InputDispatcher: Attempted to unregister already unregistered input channel 'd7ddb2b InputMethod (server)'
+12-31 14:37:22.649  1920  2763 I ActivityManager: Process com.urujlabs.thumbolt (pid 6462) has died: vis  BFGS
+12-31 14:37:22.649  1920  1920 W InputMethodManagerService: Session failed to close due to remote exception
+12-31 14:37:22.649  1920  1920 W InputMethodManagerService: android.os.DeadObjectException
+12-31 14:37:22.649  1920  1920 W InputMethodManagerService: 	at android.os.BinderProxy.transactNative(Native Method)
+12-31 14:37:22.649  1920  1920 W InputMethodManagerService: 	at android.os.BinderProxy.transact(Binder.java:1127)
+12-31 14:37:22.649  1920  1920 W InputMethodManagerService: 	at com.android.internal.view.IInputMethodSession$Stub$Proxy.finishSession(IInputMethodSession.java:309)
+12-31 14:37:22.649  1920  1920 W InputMethodManagerService: 	at com.android.server.InputMethodManagerService.finishSessionLocked(InputMethodManagerService.java:2130)
+12-31 14:37:22.649  1920  1920 W InputMethodManagerService: 	at com.android.server.InputMethodManagerService.clearClientSessionLocked(InputMethodManagerService.java:2121)
+12-31 14:37:22.649  1920  1920 W InputMethodManagerService: 	at com.android.server.InputMethodManagerService.clearCurMethodLocked(InputMethodManagerService.java:2147)
+12-31 14:37:22.649  1920  1920 W InputMethodManagerService: 	at com.android.server.InputMethodManagerService.onServiceDisconnected(InputMethodManagerService.java:2174)
+12-31 14:37:22.649  1920  1920 W InputMethodManagerService: 	at android.app.LoadedApk$ServiceDispatcher.doDeath(LoadedApk.java:1749)
+12-31 14:37:22.649  1920  1920 W InputMethodManagerService: 	at android.app.LoadedApk$ServiceDispatcher$RunConnection.run(LoadedApk.java:1764)
+12-31 14:37:22.649  1920  1920 W InputMethodManagerService: 	at android.os.Handler.handleCallback(Handler.java:873)
+12-31 14:37:22.649  1920  1920 W InputMethodManagerService: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-31 14:37:22.649  1920  1920 W InputMethodManagerService: 	at android.os.Looper.loop(Looper.java:193)
+12-31 14:37:22.649  1920  1920 W InputMethodManagerService: 	at com.android.server.SystemServer.run(SystemServer.java:454)
+12-31 14:37:22.649  1920  1920 W InputMethodManagerService: 	at com.android.server.SystemServer.main(SystemServer.java:294)
+12-31 14:37:22.649  1920  1920 W InputMethodManagerService: 	at java.lang.reflect.Method.invoke(Native Method)
+12-31 14:37:22.649  1920  1920 W InputMethodManagerService: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:493)
+12-31 14:37:22.649  1920  1920 W InputMethodManagerService: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:838)
+12-31 14:37:22.649  1920  2763 W ActivityManager: Scheduling restart of crashed service com.urujlabs.thumbolt/.ime.KeyboardService in 16000ms
+12-31 14:37:26.954  1920  1935 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10086 user=-1: installPackageLI
+12-31 14:37:26.954  1920  1935 I ActivityManager:   Force stopping service ServiceRecord{af1a4e4 u0 com.urujlabs.thumbolt/.ime.KeyboardService}
+12-31 14:37:26.973  1920  1948 I PackageManager: Update package com.urujlabs.thumbolt code path from /data/app/com.urujlabs.thumbolt-KyN4nQyBZd9GzynVHOupUQ== to /data/app/com.urujlabs.thumbolt-kiHXNquRS7ZqLoljCxtR8Q==; Retain data and using new
+12-31 14:37:26.973  1920  1948 I PackageManager: Update package com.urujlabs.thumbolt resource path from /data/app/com.urujlabs.thumbolt-KyN4nQyBZd9GzynVHOupUQ== to /data/app/com.urujlabs.thumbolt-kiHXNquRS7ZqLoljCxtR8Q==; Retain data and using new
+12-31 14:37:26.996  1920  1948 I PackageManager.DexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/com.urujlabs.thumbolt-kiHXNquRS7ZqLoljCxtR8Q==/base.apk pkg=com.urujlabs.thumbolt isa=x86_64 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/com.urujlabs.thumbolt-kiHXNquRS7ZqLoljCxtR8Q==/oat classLoaderContext=PCL[]
+12-31 14:37:26.996  1765  1765 V installed: DexInv: --- BEGIN '/data/app/com.urujlabs.thumbolt-kiHXNquRS7ZqLoljCxtR8Q==/base.apk' ---
+12-31 14:37:27.006  6507  6507 I dex2oat : /system/bin/dex2oat --input-vdex-fd=-1 --output-vdex-fd=10 --compiler-filter=speed-profile --classpath-dir=/data/app/com.urujlabs.thumbolt-kiHXNquRS7ZqLoljCxtR8Q== --class-loader-context=PCL[] --generate-mini-debug-info --compact-dex-level=none --compilation-reason=install
+12-31 14:37:27.360  1765  1765 V installed: DexInv: --- END '/data/app/com.urujlabs.thumbolt-kiHXNquRS7ZqLoljCxtR8Q==/base.apk' (success) ---
+12-31 14:37:27.387  1920  1948 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10086 user=0: pkg removed
+12-31 14:37:27.401  1920  1935 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-31 14:37:27.402  1920  1935 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-31 14:37:27.402  1920  1935 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-31 14:37:27.402  1920  1935 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-31 14:37:27.402  1920  1935 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-31 14:37:27.402  1920  1935 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-31 14:37:27.402  1920  1935 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-31 14:37:27.402  1920  1935 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-31 14:37:27.402  1920  1935 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-31 14:37:27.402  1920  1935 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-31 14:37:27.402  1920  1935 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-31 14:37:27.402  1920  1935 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.apps.photos/.account.full.FetchAccountPropertiesAppUpgradeBroadcastReceiver
+12-31 14:37:27.414  1920  1935 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.apps.photos/.account.full.SyncAccountsForLoginBroadcastReceiver
+12-31 14:37:27.414  1920  1935 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.apps.photos/.experiments.phenotype.full.PhenotypeAppUpgradeBroadcastReceiver
+12-31 14:37:27.414  1920  1935 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.apps.photos/.notificationchannels.AppUpdateBroadcastReceiver
+12-31 14:37:27.414  1920  1935 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-31 14:37:27.414  1920  1935 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-31 14:37:27.414  1920  1935 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-31 14:37:27.414  1920  1935 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-31 14:37:27.442  2202  2202 D ImsResolver: maybeAddedImsService, packageName: com.urujlabs.thumbolt
+12-31 14:37:27.447  1920  1936 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:37:27.447  1920  1934 D AutofillManagerServiceImpl: Set component for user 0 as AutofillServiceInfo[ServiceInfo{2ca88fd com.google.android.gms.autofill.service.AutofillService}, settings:com.google.android.gms.autofill.ui.AutofillSettingsActivity, hasCompatPckgs:false]
+12-31 14:37:27.452  1920  1934 W InputMethodManagerService: Illegal subtype state: old subtype = null, new subtype = android.view.inputmethod.InputMethodSubtype@129f21f2
+12-31 14:37:27.466  2450  6545 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-31 14:37:27.474  2450  6544 I FontLog : Package com.urujlabs.thumbolt has no metadata [CONTEXT service_id=132 ]
+12-31 14:37:27.497  2450  6545 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://QdrZ7WSs_Y_Dq7dNMPOQXfX4FWAt9Kb6VChgn8snL-Z0tDev_COaYubvEk226BlLzM3yHIpqvcR0Xq1jfWMGJA==@com.urujlabs.thumbolt/ was not found. Marking affiliation data as stale...
+12-31 14:37:34.461  1920  2764 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10086 user=0: from pid 6602
+12-31 14:37:34.491  2998  2998 I GoogleInputMethod: performUserUnlock() : isUserInitiallyUnlocked = true
+12-31 14:37:34.619  2998  2998 I LatinIme: onActivate() : EditorInfo = Package = com.urujlabs.thumbolt.test : Type = Text : Learning = Enable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : Incognito = Disable
+12-31 14:37:34.720  2998  2998 W Conv2QueryExtension: Conv2Query not enabled due to current app [com.urujlabs.thumbolt.test] not in whitelist
