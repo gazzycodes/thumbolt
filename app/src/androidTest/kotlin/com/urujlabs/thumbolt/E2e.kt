@@ -44,8 +44,9 @@ class E2e : Instrumentation() {
     private fun open(kind: String, text: String? = null, keep: Boolean = false, dark: Boolean = false, bars: Boolean = true) {
         val i = Intent().setComponent(ComponentName(context.packageName, "com.urujlabs.thumbolt.FieldActivity")).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK).putExtra("kind", kind).putExtra("keep", keep).putExtra("dark", dark).putExtra("hideBars", !bars); if (text != null) i.putExtra("text", text)
         targetContext.startActivity(i); val app = context.packageName
-        wait("the keyboard over $kind") { service?.deck != null && main { service!!.isInputViewShown && deck.isShown && deck.width > 0 && deck.editor.app == app && deck.board.keys.isNotEmpty() } }
-        SystemClock.sleep(900)
+        fun here() = service?.deck != null && main { service!!.isInputViewShown && deck.isShown && deck.width > 0 && deck.editor.app == app && deck.board.keys.isNotEmpty() }
+        // A slow phone can take the keyboard away again and bring it back while the page opens. It has to have stayed.
+        var since = 0L; wait("the keyboard over $kind") { val now = SystemClock.uptimeMillis(); if (!here()) since = 0L else if (since == 0L) since = now; since != 0L && now - since >= 1000 }
         // The window can still slide in; touches must wait until it stands still.
         var y = -1; wait("a still keyboard") { val o = IntArray(2); main { deck.getLocationOnScreen(o) }; val s = o[1] == y; y = o[1]; SystemClock.sleep(120); s }
         if (Build.VERSION.SDK_INT >= 30) { val gap = main { val o = IntArray(2); deck.getLocationOnScreen(o); val k = deck.board.find(Act.ENTER) ?: deck.board.keys.last(); val low = o[1] + deck.keyPlace(k)[1] + k.h / 2; deck.resources.displayMetrics.let { (deck.rootView.height + IntArray(2).also { x -> deck.rootView.getLocationOnScreen(x) }[1]) - deck.rootWindowInsets.getInsets(android.view.WindowInsets.Type.navigationBars()).bottom - low } }; if (gap < -2) check(false, "the bottom row stands clear of the phone's bar over $kind (${gap.toInt()} px; told ${deck.inset}, board ${deck.height} of ${deck.measuredHeight}, window ${deck.rootView.height})") }
@@ -105,7 +106,7 @@ class E2e : Instrumentation() {
      */
     /** How long the longest letter was really held. A busy test phone can stop the test's own hand, and a letter held that long gives its sign, as it should. */
     private var longest = 0L
-    private fun paced(s: String, gap: Long, hold: Long): Double { var n = 0; while (true) { open("plain"); val r = thumbs(s, gap, hold); if (longest < 240 || ++n == 3) return r; say("  the test's own hand stopped for $longest ms on a key, so once more") } }
+    private fun paced(s: String, gap: Long, hold: Long): Double { var n = 0; while (true) { open("plain"); val r = thumbs(s, gap, hold); if (longest < 240 || ++n == 8) return r; say("  the test's own hand stopped for $longest ms on a key, so once more"); SystemClock.sleep(3000) } }
     private fun thumbs(s: String, gap: Long, hold: Long, rest: Boolean = true): Double {
         longest = 0L
         val o = IntArray(2); main { deck.getLocationOnScreen(o) }
@@ -114,7 +115,7 @@ class E2e : Instrumentation() {
         while (i < s.length || ups.isNotEmpty()) {
             val now = SystemClock.uptimeMillis(); val nextDown = if (i < s.length) t0 + i * gap else Long.MAX_VALUE; val nextUp = ups.firstOrNull()?.t ?: Long.MAX_VALUE; val n = minOf(nextDown, nextUp)
             if (now < n) { SystemClock.sleep(minOf(n - now, 3)); continue }
-            if (nextUp <= nextDown) { longest = maxOf(longest, now - ups.first().from); lift(ups.removeFirst().id) } else { val id = (0..9).first { x -> down.none { it.id == x } }; press(id, place[i][0], place[i][1]); lands += SystemClock.uptimeMillis(); ups.addLast(Up(nextDown + hold, id, lands.last())); i++ }
+            if (nextUp <= nextDown) { val u = ups.removeFirst(); lift(u.id); longest = maxOf(longest, SystemClock.uptimeMillis() - u.from) } else { val id = (0..9).first { x -> down.none { it.id == x } }; press(id, place[i][0], place[i][1]); lands += SystemClock.uptimeMillis(); ups.addLast(Up(nextDown + hold, id, lands.last())); i++ }
         }
         if (rest) { waitForIdleSync(); SystemClock.sleep(350) }; return if (lands.size > 1) (lands.last() - lands.first()).toDouble() / (lands.size - 1) else 0.0
     }
