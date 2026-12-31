@@ -135,7 +135,9 @@ class MainActivity : Activity() {
     fun askText(q: String, start: String, many: Boolean = false, f: (String) -> Unit) { val e = EditText(this).apply { setText(start); setSelection(start.length); setTextColor(if (ink.dark) -1 else 0xFF000000.toInt()); if (!many) setSingleLine() else { minLines = 3; gravity = Gravity.TOP } }; AlertDialog.Builder(this, dialog()).setTitle(q).setView(FrameLayout(this).apply { setPadding(kit.dp(20), kit.dp(8), kit.dp(20), 0); addView(e) }).setPositiveButton("OK") { _, _ -> f(e.text.toString()) }.setNegativeButton("Cancel", null).show(); e.post { e.requestFocus(); keys(e) } }
     fun share(t: String) { startActivity(Intent.createChooser(Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, t), "Share this theme")) }
 
-    private var picked: ((Uri) -> Unit)? = null; private var writes = ""
+    private var picked: ((Uri) -> Unit)? = null
+    /** Outlives this page: with little memory, Android may make a new one while its file list is in front. */
+    private var writes by Held::writes; private object Held { var writes = "" }
     fun pickPhoto(done: () -> Unit) { picked = { u -> try {
         val o = BitmapFactory.Options().apply { inJustDecodeBounds = true }; contentResolver.openInputStream(u)!!.use { BitmapFactory.decodeStream(it, null, o) }; var n = 1; while (o.outWidth / n > 2200 || o.outHeight / n > 2200) n *= 2
         val b = contentResolver.openInputStream(u)!!.use { BitmapFactory.decodeStream(it, null, BitmapFactory.Options().apply { inSampleSize = n }) }!!; val f = File(createDeviceProtectedStorageContext().filesDir, "photo.jpg"); FileOutputStream(f).use { b.compress(Bitmap.CompressFormat.JPEG, 90, it) }; cached = null; settings.set("photoAt", System.currentTimeMillis()); done()
@@ -154,7 +156,7 @@ class MainActivity : Activity() {
     }
     fun ask(i: Intent, ok: () -> Unit) { after = ok; start(i, 3) }
     private fun start(i: Intent, code: Int) { try { @Suppress("DEPRECATION") startActivityForResult(i, code) } catch (_: Exception) { say("No app on this phone can do that") } }
-    @Deprecated("The plain way works on every version this app supports") override fun onActivityResult(q: Int, r: Int, d: Intent?) { @Suppress("DEPRECATION") super.onActivityResult(q, r, d); if (q == 3) { if (r == RESULT_OK) after?.invoke(); after = null; return }; val u = d?.data ?: return; if (r != RESULT_OK) return; if (q == 1) picked?.invoke(u) else if (q == 2) try { contentResolver.openOutputStream(u)!!.use { it.write(writes.toByteArray()) }; say("Saved") } catch (_: Exception) { say("It could not be saved there") } }
+    @Deprecated("The plain way works on every version this app supports") override fun onActivityResult(q: Int, r: Int, d: Intent?) { @Suppress("DEPRECATION") super.onActivityResult(q, r, d); if (q == 3) { if (r == RESULT_OK) after?.invoke(); after = null; return }; val u = d?.data ?: return; if (r != RESULT_OK) return; if (q == 1) picked?.invoke(u) ?: say("Please pick it once more") else if (q == 2) try { require(writes.isNotEmpty()); contentResolver.openOutputStream(u)!!.use { it.write(writes.toByteArray()) }; writes = ""; say("Saved") } catch (_: Exception) { say("It could not be saved there") } }
     fun askMic() { if (checkSelfPermission(Manifest.permission.RECORD_AUDIO) != android.content.pm.PackageManager.PERMISSION_GRANTED) requestPermissions(arrayOf(Manifest.permission.RECORD_AUDIO), 7) }
     override fun onRequestPermissionsResult(c: Int, p: Array<out String>, r: IntArray) { super.onRequestPermissionsResult(c, p, r); if (c == 7) { again(); if (r.firstOrNull() == 0) say("Voice is ready. Tap the microphone on the keyboard") } }
 }

@@ -53,6 +53,15 @@ class UpdateTest {
         for (k in listOf("languages", "shortcuts", "rows", "myLooks", "muted", "always", "money", "bottom")) x.put(k, 5); assertTrue(s.restore(o.toString())); Settings(c).let { listOf(it.languages, it.shortcuts, it.rowApps, it.mine, it.muted, it.always, it.money, it.bottom) }
         x.put("height", 99); assertTrue(s.restore(o.toString())); assertEquals(Settings.SPEC["height"]!!.max, Settings(c).num("height"), 0.001f)
     }
+    /** With little memory, Android may throw the page away while its file list is in front, and make a new one for the answer. */
+    @Test fun theFileListOutlivesThePage() {
+        val was = lived().backup(); val uri = android.net.Uri.parse("content://files/backup"); val told = { org.robolectric.shadows.ShadowToast.getTextOfLatestToast() }
+        fun answer(code: Int, asks: (MainActivity) -> Unit): MainActivity { val one = Robolectric.buildActivity(MainActivity::class.java).setup(); asks(one.get()); one.recreate(); val a = one.get(); MainActivity::class.java.getDeclaredMethod("onActivityResult", Int::class.java, Int::class.java, android.content.Intent::class.java).apply { isAccessible = true }.invoke(a, code, android.app.Activity.RESULT_OK, android.content.Intent().setData(uri)); Shots.idle(); return a }
+        val out = java.io.ByteArrayOutputStream(); org.robolectric.Shadows.shadowOf(c.contentResolver).registerOutputStream(uri, out)
+        answer(2) { it.saveFile("keyboard-backup.json", was) }; assertEquals("the whole backup, not an empty file", was, out.toString()); assertEquals("Saved", told())
+        org.robolectric.Shadows.shadowOf(c.contentResolver).registerInputStream(uri, was.byteInputStream()); Settings(c).set("height", 0.8f); val a = answer(1) { it.open(BackupPage(it)); it.openFile { t -> Settings(c).restore(t) } }
+        assertTrue("brought back, or asked to pick again: ${told()}", Settings(c).num("height") > 1.1f || told() == "Please pick it once more"); assertFalse(a.isFinishing)
+    }
     @Test fun nothingOffersTheMoveAnyMore() {
         lived(); val a = Robolectric.buildActivity(MainActivity::class.java).setup().get()
         fun text() = all(a.window.decorView).filterIsInstance<android.widget.TextView>().joinToString("/") { it.text }
