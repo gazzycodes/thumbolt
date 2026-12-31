@@ -1,0 +1,400 @@
+12-31 14:36:57.914   516   531 D CoreBackPreview: Window{e94d8a2 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@7fb0468, mPriority=0}
+12-31 14:36:58.525  7028  7028 D InputMethodManager: showSoftInput() view=android.widget.EditText{b2ad5d2 VFED..CL. .F...... 40,160-1040,286 #1267 aid=1073741969} flags=0 reason=SHOW_SOFT_INPUT
+12-31 14:36:59.824  7028  7028 D InputMethodManager: showSoftInput() view=android.widget.EditText{b2ad5d2 VFED..CL. .F...... 40,160-1040,286 #1267 aid=1073741969} flags=0 reason=SHOW_SOFT_INPUT
+12-31 14:37:00.731  6911  6930 I E2E     :   ok    the emoji list is still there after a turn: emoji
+12-31 14:37:01.032  6911  6930 I E2E     :   ok    and closes when asked
+12-31 14:37:01.033   516   530 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10174
+12-31 14:37:01.038   516   516 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073741975@997349484
+12-31 14:37:01.038   516  1868 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:37:01.042   516   530 D AutofillSession: createPendingIntent for request 104
+12-31 14:37:01.042   516   530 D ContentCapturePerUserService: Notified activity assist data for activity: Token{915f13d ActivityRecord{67d32 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity} t9}} without a session Id
+12-31 14:37:01.043   516  1868 D CoreBackPreview: Window{e94d8a2 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@16960f3, mPriority=0}
+12-31 14:37:01.053   516   877 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@e12ea64, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 14:37:01.053   516   530 D CoreBackPreview: Window{e94d8a2 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@45a81b0, mPriority=0}
+12-31 14:37:01.060  6349  6349 W AutofillChimeraService: Pending fill request while another request in the same session was triggered. [CONTEXT service_id=177 ]
+12-31 14:37:01.065   516   516 D AutofillSession: clearPendingIntentLocked
+12-31 14:37:01.065   516   516 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsResponseLocked called for:1073741975@997349484
+12-31 14:37:01.065   516   516 D AutofillInlineSuggestionsRequestSession: maybeNotifyFillUiEventLoked(): hasSuggestionToShow=false, mPreviousHasNonPinSuggestionShow=false
+12-31 14:37:01.065   516   516 D AutofillInlineSuggestionsRequestSession: Send inline response: 0
+12-31 14:37:01.065   516   534 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:37:01.065  1599  1599 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:997349484
+12-31 14:37:01.140  7028  7028 D InputMethodManager: showSoftInput() view=android.widget.EditText{cb05782 VFED..CL. .F...... 40,160-1040,286 #1267 aid=1073741975} flags=0 reason=SHOW_SOFT_INPUT
+12-31 14:37:01.537  7028  7028 D InputMethodManager: showSoftInput() view=android.widget.EditText{cb05782 VFED..CL. .F....ID 40,160-1040,286 #1267 aid=1073741975} flags=0 reason=SHOW_SOFT_INPUT
+12-31 14:37:02.238  7028  7028 D InputMethodManager: showSoftInput() view=android.widget.EditText{cb05782 VFED..CL. .F...... 40,160-1040,286 #1267 aid=1073741975} flags=0 reason=SHOW_SOFT_INPUT
+12-31 14:37:03.538  7028  7028 D InputMethodManager: showSoftInput() view=android.widget.EditText{cb05782 VFED..CL. .F...... 40,160-1040,286 #1267 aid=1073741975} flags=0 reason=SHOW_SOFT_INPUT
+12-31 14:37:03.937  6911  6930 I E2E     :   ok    home opens
+12-31 14:37:04.696  6911  6930 I E2E     :   ok    emoji opens
+12-31 14:37:05.421  6911  6930 I E2E     :   ok    clipboard opens
+12-31 14:37:06.169  6911  6930 I E2E     :   ok    drafts opens
+12-31 14:37:06.891  6911  6930 I E2E     :   ok    shortcuts opens
+12-31 14:37:07.651  6911  6930 I E2E     :   ok    edit opens
+12-31 14:37:09.971  6911  6930 I E2E     :   ok    looks opens
+12-31 14:37:10.710  6911  6930 I E2E     :   ok    size opens
+12-31 14:37:11.439  6911  6930 I E2E     :   ok    guide opens
+12-31 14:37:12.177  6911  6930 I E2E     :   ok    languages opens
+12-31 14:37:12.905  6911  6930 I E2E     :   ok    correct opens
+12-31 14:37:13.640  6911  6930 I E2E     :   ok    money opens
+12-31 14:37:13.730  6911  6930 I E2E     :   ok    a box that starts over leaves a fresh menu open
+12-31 14:37:16.055  6911  6930 I E2E     :   ok    emoji found by name
+12-31 14:37:16.276  6911  6930 I E2E     :   ok    searching types nothing into the app
+12-31 14:37:16.277  6911  6930 I E2E     : - a backup comes back
+12-31 14:37:16.428   516  2302 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10174
+12-31 14:37:16.431   516   516 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073741976@2094573978
+12-31 14:37:16.432   516  2302 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:37:16.443   516  2302 D AutofillSession: createPendingIntent for request 105
+12-31 14:37:16.443   516   531 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@e12ea64, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 14:37:16.443   516  2302 D ContentCapturePerUserService: Notified activity assist data for activity: Token{915f13d ActivityRecord{67d32 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity} t9}} without a session Id
+12-31 14:37:16.444   516  2302 D CoreBackPreview: Window{e94d8a2 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@96a2a55, mPriority=0}
+12-31 14:37:16.453  6349  6349 W AutofillChimeraService: Pending fill request while another request in the same session was triggered. [CONTEXT service_id=177 ]
+12-31 14:37:16.456   516   516 D AutofillSession: clearPendingIntentLocked
+12-31 14:37:16.456   516   516 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsResponseLocked called for:1073741976@2094573978
+12-31 14:37:16.456   516   516 D AutofillInlineSuggestionsRequestSession: maybeNotifyFillUiEventLoked(): hasSuggestionToShow=false, mPreviousHasNonPinSuggestionShow=false
+12-31 14:37:16.456   516   516 D AutofillInlineSuggestionsRequestSession: Send inline response: 0
+12-31 14:37:16.464  1599  1599 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:2094573978
+12-31 14:37:16.466   516   534 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:37:16.481   516  1868 D CoreBackPreview: Window{e94d8a2 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@136b2f, mPriority=0}
+12-31 14:37:16.531  7028  7028 D InputMethodManager: showSoftInput() view=android.widget.EditText{54d54da VFED..CL. .F...... 40,160-1040,286 #1267 aid=1073741976} flags=0 reason=SHOW_SOFT_INPUT
+12-31 14:37:16.930  7028  7028 D InputMethodManager: showSoftInput() view=android.widget.EditText{54d54da VFED..CL. .F....ID 40,160-1040,286 #1267 aid=1073741976} flags=0 reason=SHOW_SOFT_INPUT
+12-31 14:37:17.630  7028  7028 D InputMethodManager: showSoftInput() view=android.widget.EditText{54d54da VFED..CL. .F...... 40,160-1040,286 #1267 aid=1073741976} flags=0 reason=SHOW_SOFT_INPUT
+12-31 14:37:17.833   516   530 V ActivityTaskManager: Sending to IME proc com.google.android.inputmethod.latin new config {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 128 - 1080, 2337) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.521 fontWeightAdjustment=0}
+12-31 14:37:17.835  1587  1587 I InputMethodEntryManager: InputMethodEntryManager.startLoadingInputMethodEntrySettings():739 Start loading input method entry settings: [LanguageTagVariantTuple{languageTag=en-US, variant=qwerty}]
+12-31 14:37:17.836  1587  1587 I InputMethodEntryManager: InputMethodEntryManager.updateInputMethodEntrySettingsLoadingTask():826 update loading task with resetImplicitlyEnabledEntries is false
+12-31 14:37:17.842  1587  1587 I InputMethodEntryManager: InputMethodEntryManager$5.onSuccess():845 Success load entries: [LanguageTagVariantTuple{languageTag=en-US, variant=qwerty}], resetImplicitlyEnabledEntries=false
+12-31 14:37:17.843  1587  1587 I DictionarySuperpacksManager: DictionarySuperpacksManager$1.onEnabledInputMethodEntriesChanged():61 onEnabledInputMethodEntriesChanged
+12-31 14:37:18.930  7028  7028 D InputMethodManager: showSoftInput() view=android.widget.EditText{54d54da VFED..CL. .F...... 40,160-1040,286 #1267 aid=1073741976} flags=0 reason=SHOW_SOFT_INPUT
+12-31 14:37:21.504  6911  6930 I E2E     :   ok    an erase empties what the thumbs taught
+12-31 14:37:25.324  6911  6930 I E2E     :   ok    taught again: 22 touches
+12-31 14:37:25.510  6911  6930 I E2E     :   ok    + taller: 987 after 863
+12-31 14:37:25.515  6911  6930 I E2E     :   ok    a backup of the version before is taken
+12-31 14:37:26.143  6911  6930 I E2E     :   ok    + as tall as before: 863
+12-31 14:37:26.144  6911  6930 I E2E     :   ok    + and nothing learned was lost: 22 of 22
+12-31 14:37:29.533  6911  6930 I E2E     :   ok    + and it types
+12-31 14:37:29.534  6911  6930 I E2E     : - sideways
+12-31 14:37:29.733   516   536 I ActivityTaskManager: Config changes=20000480 {1.0 310mcc260mnc [en_US] ldltr sw411dp w866dp h363dp 420dpi nrml long land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(128, 0 - 2400, 1017) mMaxBounds=Rect(0, 0 - 2400, 1080) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} as.3 s.524 fontWeightAdjustment=0}
+12-31 14:37:29.734   516   536 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 128 - 1080, 2337) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.524 fontWeightAdjustment=0} unchanged for IME proc com.urujlabs.thumbolt
+12-31 14:37:29.737   516   536 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 128 - 1080, 2337) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.524 fontWeightAdjustment=0} unchanged for IME proc com.google.android.inputmethod.latin
+12-31 14:37:29.738   516   536 V ActivityTaskManager: Sending to IME proc com.urujlabs.thumbolt new config {1.0 310mcc260mnc [en_US] ldltr sw411dp w866dp h363dp 420dpi nrml long land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(128, 0 - 2400, 1017) mMaxBounds=Rect(0, 0 - 2400, 1080) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} as.3 s.558 fontWeightAdjustment=0}
+12-31 14:37:29.738   516   536 V ActivityTaskManager: Sending to IME proc com.google.android.inputmethod.latin new config {1.0 310mcc260mnc [en_US] ldltr sw411dp w866dp h363dp 420dpi nrml long land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(128, 0 - 2400, 1017) mMaxBounds=Rect(0, 0 - 2400, 1080) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} as.3 s.559 fontWeightAdjustment=0}
+12-31 14:37:29.739  3934  3934 D b/254119092: TaskbarManager#mComponentCallbacks.onConfigurationChanged: {1.0 310mcc260mnc [en_US] ldltr sw411dp w866dp h363dp 420dpi nrml long land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(128, 0 - 2400, 1017) mMaxBounds=Rect(0, 0 - 2400, 1080) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} as.3 s.524 fontWeightAdjustment=0}
+12-31 14:37:29.739  3934  3934 D b/254119092: ComponentCallbacks#onConfigurationChanged() configDiffForRecreate={CONFIG_ORIENTATION, CONFIG_SCREEN_SIZE, CONFIG_WINDOW_CONFIGURATION}
+12-31 14:37:29.739  3934  3934 D b/254119092: DisplayController#onConfigurationChanged: {1.0 310mcc260mnc [en_US] ldltr sw411dp w866dp h363dp 420dpi nrml long land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(128, 0 - 2400, 1017) mMaxBounds=Rect(0, 0 - 2400, 1080) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} as.3 s.524 fontWeightAdjustment=0}
+12-31 14:37:29.740  1587  1587 I InputMethodEntryManager: InputMethodEntryManager.startLoadingInputMethodEntrySettings():739 Start loading input method entry settings: [LanguageTagVariantTuple{languageTag=en-US, variant=qwerty}]
+12-31 14:37:29.744  1587  1587 I InputMethodEntryManager: InputMethodEntryManager.updateInputMethodEntrySettingsLoadingTask():826 update loading task with resetImplicitlyEnabledEntries is false
+12-31 14:37:29.747  1587  1587 I InputMethodEntryManager: InputMethodEntryManager$5.onSuccess():845 Success load entries: [LanguageTagVariantTuple{languageTag=en-US, variant=qwerty}], resetImplicitlyEnabledEntries=false
+12-31 14:37:29.747  1587  1587 I DictionarySuperpacksManager: DictionarySuperpacksManager$1.onEnabledInputMethodEntriesChanged():61 onEnabledInputMethodEntriesChanged
+12-31 14:37:29.781   516   530 D CoreBackPreview: Window{e94d8a2 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@4c4073d, mPriority=0}
+12-31 14:37:29.781   516   530 D CoreBackPreview: Window{e94d8a2 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}: Setting back callback null
+12-31 14:37:29.790   516  2302 W InputManager-JNI: Input channel object 'e94d8a2 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity (client)' was disposed without first being removed with the input manager!
+12-31 14:37:29.792  7028  7028 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-31 14:37:29.792  7028  7028 I E2E     : field made, again=true
+12-31 14:37:29.838   516  2302 D CoreBackPreview: Window{f59e0f5 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@616bcfb, mPriority=0}
+12-31 14:37:29.961   516   516 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073741976@988738435
+12-31 14:37:29.975   516  2302 I WindowManager: finishDrawing of orientation change: Window{15bebf7 u0 InputMethod} 219ms
+12-31 14:37:29.982   516   531 I WindowManager: finishDrawing of relaunch: Window{f59e0f5 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity} 243ms
+12-31 14:37:29.983   516   531 D AutofillSession: createPendingIntent for request 106
+12-31 14:37:29.983   516   531 D ContentCapturePerUserService: Notified activity assist data for activity: Token{915f13d ActivityRecord{67d32 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity} t9}} without a session Id
+12-31 14:37:29.983  7028  7028 W InputMethodManager: Ignoring showSoftInput() as view=android.widget.EditText{e635530 VFED..CL. .F...... 40,160-2232,286 #1267 aid=1073741976} is not served.
+12-31 14:37:29.999   516   537 I WindowManager: Screen frozen for +309ms due to Window{f59e0f5 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}
+12-31 14:37:30.148   516  1868 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:37:30.168   516  2296 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@e12ea64, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 14:37:30.204  6349  6349 W AutofillChimeraService: Pending fill request while another request in the same session was triggered. [CONTEXT service_id=177 ]
+12-31 14:37:30.216   516   516 D AutofillSession: clearPendingIntentLocked
+12-31 14:37:30.217   516   516 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsResponseLocked called for:1073741976@988738435
+12-31 14:37:30.217   516   516 D AutofillInlineSuggestionsRequestSession: maybeNotifyFillUiEventLoked(): hasSuggestionToShow=false, mPreviousHasNonPinSuggestionShow=false
+12-31 14:37:30.217   516   516 D AutofillInlineSuggestionsRequestSession: Send inline response: 0
+12-31 14:37:30.218  1599  1599 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:988738435
+12-31 14:37:30.233   516   534 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:37:30.249   516  1848 D CoreBackPreview: Window{f59e0f5 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@90efdd5, mPriority=0}
+12-31 14:37:30.317   516   531 D CoreBackPreview: Window{f59e0f5 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@2070b78, mPriority=0}
+12-31 14:37:30.317   516   531 D CoreBackPreview: Window{f59e0f5 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@94ea251, mPriority=0}
+12-31 14:37:30.379  7028  7028 D InputMethodManager: showSoftInput() view=android.widget.EditText{e635530 VFED..CL. .F...... 40,160-2232,286 #1267 aid=1073741976} flags=0 reason=SHOW_SOFT_INPUT
+12-31 14:37:31.039  7028  7028 D InputMethodManager: showSoftInput() view=android.widget.EditText{e635530 VFED..CL. .F...... 40,160-2232,286 #1267 aid=1073741976} flags=0 reason=SHOW_SOFT_INPUT
+12-31 14:37:31.186   516  1848 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10174
+12-31 14:37:31.192   516   516 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073741978@887439087
+12-31 14:37:31.193   516   876 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:37:31.200   516  1848 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@e12ea64, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 14:37:31.203   516   876 D AutofillSession: createPendingIntent for request 107
+12-31 14:37:31.203   516   876 D ContentCapturePerUserService: Notified activity assist data for activity: Token{915f13d ActivityRecord{67d32 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity} t9}} without a session Id
+12-31 14:37:31.213   516   876 D CoreBackPreview: Window{f59e0f5 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@f25e7f9, mPriority=0}
+12-31 14:37:31.215  6349  6349 W AutofillChimeraService: Pending fill request while another request in the same session was triggered. [CONTEXT service_id=177 ]
+12-31 14:37:31.219   516   516 D AutofillSession: clearPendingIntentLocked
+12-31 14:37:31.219   516   516 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsResponseLocked called for:1073741978@887439087
+12-31 14:37:31.222   516   516 D AutofillInlineSuggestionsRequestSession: maybeNotifyFillUiEventLoked(): hasSuggestionToShow=false, mPreviousHasNonPinSuggestionShow=false
+12-31 14:37:31.222   516   516 D AutofillInlineSuggestionsRequestSession: Send inline response: 0
+12-31 14:37:31.223   516   534 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:37:31.223   516   876 D CoreBackPreview: Window{f59e0f5 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@367d33e, mPriority=0}
+12-31 14:37:31.227  1599  1599 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:887439087
+12-31 14:37:31.294  7028  7028 D InputMethodManager: showSoftInput() view=android.widget.EditText{70cbb19 VFED..CL. .F...... 40,160-2232,286 #1267 aid=1073741978} flags=0 reason=SHOW_SOFT_INPUT
+12-31 14:37:31.692  7028  7028 D InputMethodManager: showSoftInput() view=android.widget.EditText{70cbb19 VFED..CL. .F....ID 40,160-2232,286 #1267 aid=1073741978} flags=0 reason=SHOW_SOFT_INPUT
+12-31 14:37:32.339  7028  7028 W InputMethodManager: Ignoring showSoftInput() as view=android.widget.EditText{e635530 VFED..CL. .F....ID 40,160-2232,286 #1267 aid=1073741976} is not served.
+12-31 14:37:32.392  7028  7028 D InputMethodManager: showSoftInput() view=android.widget.EditText{70cbb19 VFED..CL. .F...... 40,160-2232,286 #1267 aid=1073741978} flags=0 reason=SHOW_SOFT_INPUT
+12-31 14:37:33.692  7028  7028 D InputMethodManager: showSoftInput() view=android.widget.EditText{70cbb19 VFED..CL. .F...... 40,160-2232,286 #1267 aid=1073741978} flags=0 reason=SHOW_SOFT_INPUT
+12-31 14:37:36.765  6911  6930 I E2E     :   ok    typing with the phone sideways
+12-31 14:37:36.813   516   536 I ActivityTaskManager: Config changes=20000480 {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 128 - 1080, 2337) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.562 fontWeightAdjustment=0}
+12-31 14:37:36.814   516   536 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w866dp h363dp 420dpi nrml long land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(128, 0 - 2400, 1017) mMaxBounds=Rect(0, 0 - 2400, 1080) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} as.3 s.562 fontWeightAdjustment=0} unchanged for IME proc com.urujlabs.thumbolt
+12-31 14:37:36.814   516   536 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w866dp h363dp 420dpi nrml long land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(128, 0 - 2400, 1017) mMaxBounds=Rect(0, 0 - 2400, 1080) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} as.3 s.562 fontWeightAdjustment=0} unchanged for IME proc com.google.android.inputmethod.latin
+12-31 14:37:36.815   516   536 V ActivityTaskManager: Sending to IME proc com.urujlabs.thumbolt new config {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 128 - 1080, 2337) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.596 fontWeightAdjustment=0}
+12-31 14:37:36.815   516   536 V ActivityTaskManager: Sending to IME proc com.google.android.inputmethod.latin new config {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 128 - 1080, 2337) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.597 fontWeightAdjustment=0}
+12-31 14:37:36.816  3934  3934 D b/254119092: TaskbarManager#mComponentCallbacks.onConfigurationChanged: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 128 - 1080, 2337) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.562 fontWeightAdjustment=0}
+12-31 14:37:36.816  3934  3934 D b/254119092: ComponentCallbacks#onConfigurationChanged() configDiffForRecreate={CONFIG_ORIENTATION, CONFIG_SCREEN_SIZE, CONFIG_WINDOW_CONFIGURATION}
+12-31 14:37:36.816  3934  3934 D b/254119092: DisplayController#onConfigurationChanged: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 128 - 1080, 2337) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.562 fontWeightAdjustment=0}
+12-31 14:37:36.821  1587  1587 I InputMethodEntryManager: InputMethodEntryManager.startLoadingInputMethodEntrySettings():739 Start loading input method entry settings: [LanguageTagVariantTuple{languageTag=en-US, variant=qwerty}]
+12-31 14:37:36.821  1587  1587 I InputMethodEntryManager: InputMethodEntryManager.updateInputMethodEntrySettingsLoadingTask():826 update loading task with resetImplicitlyEnabledEntries is false
+12-31 14:37:36.822  1587  1587 I InputMethodEntryManager: InputMethodEntryManager$5.onSuccess():845 Success load entries: [LanguageTagVariantTuple{languageTag=en-US, variant=qwerty}], resetImplicitlyEnabledEntries=false
+12-31 14:37:36.823  1587  1587 I DictionarySuperpacksManager: DictionarySuperpacksManager$1.onEnabledInputMethodEntriesChanged():61 onEnabledInputMethodEntriesChanged
+12-31 14:37:36.849   516  2302 D CoreBackPreview: Window{f59e0f5 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@8a04d76, mPriority=0}
+12-31 14:37:36.865   516  2302 D CoreBackPreview: Window{f59e0f5 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}: Setting back callback null
+12-31 14:37:36.877   516  2296 W InputManager-JNI: Input channel object 'f59e0f5 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity (client)' was disposed without first being removed with the input manager!
+12-31 14:37:36.898  7028  7028 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-31 14:37:36.898  7028  7028 I E2E     : field made, again=true
+12-31 14:37:36.986   516   876 I WindowManager: finishDrawing of orientation change: Window{15bebf7 u0 InputMethod} 169ms
+12-31 14:37:37.011   516   531 D CoreBackPreview: Window{e5a2849 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@950026, mPriority=0}
+12-31 14:37:37.040   516   876 I WindowManager: finishDrawing of relaunch: Window{e5a2849 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity} 224ms
+12-31 14:37:37.055   516   516 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073741978@2010113093
+12-31 14:37:37.065   516   877 D AutofillSession: createPendingIntent for request 108
+12-31 14:37:37.066   516   877 D ContentCapturePerUserService: Notified activity assist data for activity: Token{915f13d ActivityRecord{67d32 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity} t9}} without a session Id
+12-31 14:37:37.066  7028  7028 W InputMethodManager: Ignoring showSoftInput() as view=android.widget.EditText{370b616 VFED..CL. .F...... 40,160-1040,286 #1267 aid=1073741978} is not served.
+12-31 14:37:37.228   516   530 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@e12ea64, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 14:37:37.231   516   874 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:37:37.239  6349  6349 W AutofillChimeraService: Pending fill request while another request in the same session was triggered. [CONTEXT service_id=177 ]
+12-31 14:37:37.247   516   516 D AutofillSession: clearPendingIntentLocked
+12-31 14:37:37.247   516   516 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsResponseLocked called for:1073741978@2010113093
+12-31 14:37:37.247   516   516 D AutofillInlineSuggestionsRequestSession: maybeNotifyFillUiEventLoked(): hasSuggestionToShow=false, mPreviousHasNonPinSuggestionShow=false
+12-31 14:37:37.247   516   516 D AutofillInlineSuggestionsRequestSession: Send inline response: 0
+12-31 14:37:37.248   516   534 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:37:37.248  1599  1599 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:2010113093
+12-31 14:37:37.492  7028  7028 D InputMethodManager: showSoftInput() view=android.widget.EditText{370b616 VFED..CL. .F...... 40,160-1040,286 #1267 aid=1073741978} flags=0 reason=SHOW_SOFT_INPUT
+12-31 14:37:37.547   516  1810 D CoreBackPreview: Window{e5a2849 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@5909247, mPriority=0}
+12-31 14:37:37.608   516   877 D CoreBackPreview: Window{e5a2849 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@e52b812, mPriority=0}
+12-31 14:37:37.608   516   877 D CoreBackPreview: Window{e5a2849 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@d3a0be3, mPriority=0}
+12-31 14:37:38.158  7028  7028 D InputMethodManager: showSoftInput() view=android.widget.EditText{370b616 VFED..CL. .F...... 40,160-1040,286 #1267 aid=1073741978} flags=0 reason=SHOW_SOFT_INPUT
+12-31 14:37:38.270  6911  6930 I E2E     : - a long hard session
+12-31 14:37:38.421   516   530 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10174
+12-31 14:37:38.430   516   516 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073741980@493263709
+12-31 14:37:38.431   516   530 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:37:38.456   516  1810 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@e12ea64, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 14:37:38.456   516  2296 D AutofillSession: createPendingIntent for request 109
+12-31 14:37:38.456   516  2296 D ContentCapturePerUserService: Notified activity assist data for activity: Token{915f13d ActivityRecord{67d32 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity} t9}} without a session Id
+12-31 14:37:38.456   516  2296 D CoreBackPreview: Window{e5a2849 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@fb549c2, mPriority=0}
+12-31 14:37:38.465  6349  6349 W AutofillChimeraService: Pending fill request while another request in the same session was triggered. [CONTEXT service_id=177 ]
+12-31 14:37:38.467   516   516 D AutofillSession: clearPendingIntentLocked
+12-31 14:37:38.467   516   516 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsResponseLocked called for:1073741980@493263709
+12-31 14:37:38.467   516   516 D AutofillInlineSuggestionsRequestSession: maybeNotifyFillUiEventLoked(): hasSuggestionToShow=false, mPreviousHasNonPinSuggestionShow=false
+12-31 14:37:38.467   516   516 D AutofillInlineSuggestionsRequestSession: Send inline response: 0
+12-31 14:37:38.467   516   534 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:37:38.470  1599  1599 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:493263709
+12-31 14:37:38.481   516  2296 D CoreBackPreview: Window{e5a2849 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@792400e, mPriority=0}
+12-31 14:37:38.528  7028  7028 D InputMethodManager: showSoftInput() view=android.widget.EditText{d25c6a1 VFED..CL. .F...... 40,160-1040,286 #1267 aid=1073741980} flags=0 reason=SHOW_SOFT_INPUT
+12-31 14:37:38.941  7028  7028 D InputMethodManager: showSoftInput() view=android.widget.EditText{d25c6a1 VFED..CL. .F...... 40,160-1040,286 #1267 aid=1073741980} flags=0 reason=SHOW_SOFT_INPUT
+12-31 14:37:39.456  7028  7028 W InputMethodManager: Ignoring showSoftInput() as view=android.widget.EditText{370b616 VFED..CL. .F....ID 40,160-1040,286 #1267 aid=1073741978} is not served.
+12-31 14:37:39.629  7028  7028 D InputMethodManager: showSoftInput() view=android.widget.EditText{d25c6a1 VFED..CL. .F...... 40,160-1040,286 #1267 aid=1073741980} flags=0 reason=SHOW_SOFT_INPUT
+12-31 14:37:40.929  7028  7028 D InputMethodManager: showSoftInput() view=android.widget.EditText{d25c6a1 VFED..CL. .F...... 40,160-1040,286 #1267 aid=1073741980} flags=0 reason=SHOW_SOFT_INPUT
+12-31 14:38:05.525  6911  6930 I E2E     :   ok    133 wild touches, still standing
+12-31 14:38:05.564  6911  6930 I E2E     :   ok    no finger left behind
+12-31 14:38:05.747  6911  6930 I E2E     : memory: TOTAL   138244   125460     5200       52   259672   166972   110727    45047
+12-31 14:38:05.749  6911  6930 I E2E     : ALL GOOD
+12-31 14:38:05.802  6894  6894 I AndroidRuntime: VM exiting with result code 0.
+12-31 14:38:05.820   516  2299 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10174 user=0: finished inst
+12-31 14:38:05.820   516  2299 I ActivityManager: Killing 6911:com.urujlabs.thumbolt/u0a174 (adj 0): stop com.urujlabs.thumbolt due to finished inst
+12-31 14:38:05.823   516  2299 W ActivityTaskManager: Force removing ActivityRecord{ee31e7a u0 com.urujlabs.thumbolt/.ui.MainActivity} t10 f}}: app died, no saved state
+12-31 14:38:05.824   516  2299 W InputManager-JNI: Input channel object 'bddaef6 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity (client)' was disposed without first being removed with the input manager!
+12-31 14:38:05.827   516   543 W UsageStatsService: Unexpected activity event reported! (com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity event : 23 instanceId : 188132005)
+12-31 14:38:05.867   516   516 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:38:05.867   516   516 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:38:05.875   516  1848 V ActivityManager: Got obituary of 6911:com.urujlabs.thumbolt
+12-31 14:38:05.875   516  1848 I WindowManager: WIN DEATH: Window{15bebf7 u0 InputMethod}
+12-31 14:38:05.876   516  1848 W InputManager-JNI: Input channel object '15bebf7 InputMethod (client)' was disposed without first being removed with the input manager!
+12-31 14:38:08.058   516  1891 I ActivityManager: Force stopping com.urujlabs.thumbolt.test appid=10175 user=0: from pid 13962
+12-31 14:38:08.060   516  1891 I ActivityManager: Killing 7028:com.urujlabs.thumbolt.test/u0a175 (adj 0): stop com.urujlabs.thumbolt.test due to from pid 13962
+12-31 14:38:08.060   516  1891 W ActivityTaskManager: Force removing ActivityRecord{67d32 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity} t9 f}}: app died, no saved state
+12-31 14:38:08.071   516  1891 W InputManager-JNI: Input channel object 'e5a2849 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity (client)' was disposed without first being removed with the input manager!
+12-31 14:38:08.072   516  1891 W InputManager-JNI: Input channel object 'Letterbox_left_ActivityRecord{67d32 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity} t9} (client)' was disposed without first being removed with the input manager!
+12-31 14:38:08.072   516  1891 W InputManager-JNI: Input channel object 'Letterbox_top_ActivityRecord{67d32 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity} t9} (client)' was disposed without first being removed with the input manager!
+12-31 14:38:08.072   516  1891 W InputManager-JNI: Input channel object 'Letterbox_right_ActivityRecord{67d32 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity} t9} (client)' was disposed without first being removed with the input manager!
+12-31 14:38:08.072   516  1891 W InputManager-JNI: Input channel object 'Letterbox_bottom_ActivityRecord{67d32 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity} t9} (client)' was disposed without first being removed with the input manager!
+12-31 14:38:08.080   516  1868 V ActivityManager: Got obituary of 7028:com.urujlabs.thumbolt.test
+12-31 14:38:08.085  1059  1059 D CarrierSvcBindHelper: onHandleForceStop: [com.urujlabs.thumbolt.test]
+12-31 14:38:08.146   516   534 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.google.android.apps.nexuslauncher/.NexusLauncherActivity (has extras)} from uid 0
+12-31 14:38:08.163   516   533 D AutofillManagerService: Close system dialogs
+12-31 14:38:08.163   516   533 D AutofillManagerService: Close system dialogs
+12-31 14:38:10.196   516  1868 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity} from uid 2000
+12-31 14:38:10.211   516   545 I ActivityManager: Start proc 13980:com.urujlabs.thumbolt.test/u0a175 for next-top-activity {com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}
+12-31 14:38:10.258   516   875 D CoreBackPreview: Window{e7a31b5 u0 Splash Screen com.urujlabs.thumbolt.test}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@54b38d8, mPriority=0}
+12-31 14:38:10.275 13980 13980 D nativeloader: Configuring classloader-namespace for other apk /system/framework/android.test.mock.jar. target_sdk_version=35, uses_libraries=ALL, library_path=/data/app/~~-glA3EJbmspdLtLuuNWywA==/com.urujlabs.thumbolt.test-8p-D0_lKz477Y2KBiIk1HQ==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.urujlabs.thumbolt.test
+12-31 14:38:10.276 13980 13980 D nativeloader: Configuring classloader-namespace for other apk /system/framework/android.test.runner.jar. target_sdk_version=35, uses_libraries=ALL, library_path=/data/app/~~-glA3EJbmspdLtLuuNWywA==/com.urujlabs.thumbolt.test-8p-D0_lKz477Y2KBiIk1HQ==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.urujlabs.thumbolt.test
+12-31 14:38:10.277 13980 13980 D nativeloader: Configuring classloader-namespace for other apk /data/app/~~-glA3EJbmspdLtLuuNWywA==/com.urujlabs.thumbolt.test-8p-D0_lKz477Y2KBiIk1HQ==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~-glA3EJbmspdLtLuuNWywA==/com.urujlabs.thumbolt.test-8p-D0_lKz477Y2KBiIk1HQ==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.urujlabs.thumbolt.test
+12-31 14:38:10.287 13980 13980 V GraphicsEnvironment: ANGLE Developer option for 'com.urujlabs.thumbolt.test' set to: 'default'
+12-31 14:38:10.287 13980 13980 V GraphicsEnvironment: ANGLE GameManagerService for com.urujlabs.thumbolt.test: false
+12-31 14:38:10.295 13980 13980 I E2E     : field made, again=false
+12-31 14:38:10.392   516  1868 D CoreBackPreview: Window{5bf225 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@ea6a9ab, mPriority=0}
+12-31 14:38:10.545   516   516 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073741824@1331955703
+12-31 14:38:11.247 13980 13980 W InputMethodManager: Ignoring showSoftInput() as view=android.widget.EditText{da7a3c VFED..CL. .F...... 40,160-1040,286 #1267 aid=1073741824} is not served.
+12-31 14:38:11.253   516   531 D AutofillSession: createPendingIntent for request 110
+12-31 14:38:11.253   516   531 D ContentCapturePerUserService: Notified activity assist data for activity: Token{e1a4743 ActivityRecord{3b8f1c0 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity} t11}} without a session Id
+12-31 14:38:11.253 13980 13980 W InputMethodManager: Ignoring showSoftInput() as view=android.widget.EditText{da7a3c VFED..CL. .F...... 40,160-1040,286 #1267 aid=1073741824} is not served.
+12-31 14:38:11.253   516   533 I ActivityTaskManager: Displayed com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity: +1s55ms
+12-31 14:38:11.320   516   545 I ActivityManager: Start proc 14009:com.urujlabs.thumbolt/u0a174 for service {com.urujlabs.thumbolt/com.urujlabs.thumbolt.ime.KeyboardService}
+12-31 14:38:11.406 14009 14009 D nativeloader: Configuring classloader-namespace for other apk /data/app/~~uE2QY3wMcgZ3upBBUrJzbg==/com.urujlabs.thumbolt-a1XlcmCgALaltViL6sXr2w==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~uE2QY3wMcgZ3upBBUrJzbg==/com.urujlabs.thumbolt-a1XlcmCgALaltViL6sXr2w==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.urujlabs.thumbolt
+12-31 14:38:11.418 14009 14009 V GraphicsEnvironment: ANGLE Developer option for 'com.urujlabs.thumbolt' set to: 'default'
+12-31 14:38:11.418 14009 14009 V GraphicsEnvironment: ANGLE GameManagerService for com.urujlabs.thumbolt: false
+12-31 14:38:11.595   516   531 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 128 - 1080, 2337) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.562 fontWeightAdjustment=0} unchanged for IME proc com.urujlabs.thumbolt
+12-31 14:38:11.595   516   531 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 128 - 1080, 2337) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.562 fontWeightAdjustment=0} unchanged for IME proc com.urujlabs.thumbolt
+12-31 14:38:11.597   516   531 D CoreBackPreview: Window{de2cbe5 u0 InputMethod}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@4eb7cc8, mPriority=0}
+12-31 14:38:11.610 13980 13980 D InputMethodManager: showSoftInput() view=android.widget.EditText{da7a3c VFED..CL. .F...... 40,160-1040,286 #1267 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+12-31 14:38:11.626   516  1860 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@bcec6ba, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 14:38:11.653  6349  6349 W AutofillChimeraService: Pending fill request while another request in the same session was triggered. [CONTEXT service_id=177 ]
+12-31 14:38:11.662   516   516 D AutofillSession: clearPendingIntentLocked
+12-31 14:38:11.662   516   516 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsResponseLocked called for:1073741824@1331955703
+12-31 14:38:11.665  1599  1599 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:1331955703
+12-31 14:38:11.667   516   534 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:38:11.701   516  1891 D CoreBackPreview: Window{5bf225 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@7ef2b36, mPriority=0}
+12-31 14:38:11.871   516  1891 W InputManager-JNI: Input channel object 'e7a31b5 Splash Screen com.urujlabs.thumbolt.test (client)' was disposed without first being removed with the input manager!
+12-31 14:38:11.875   516   531 D CoreBackPreview: Window{e7a31b5 u0 Splash Screen com.urujlabs.thumbolt.test EXITING}: Setting back callback null
+12-31 14:38:12.909 13980 13980 D InputMethodManager: showSoftInput() view=android.widget.EditText{da7a3c VFED..CL. .F...... 40,160-1040,286 #1267 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+12-31 14:38:26.825   516   531 I WindowManager: WIN DEATH: Window{de2cbe5 u0 InputMethod}
+12-31 14:38:26.825   516   531 W InputManager-JNI: Input channel object 'de2cbe5 InputMethod (client)' was disposed without first being removed with the input manager!
+12-31 14:38:26.826   516  1860 I ActivityManager: Process com.urujlabs.thumbolt (pid 14009) has died: vis BFGS
+12-31 14:38:26.829   516   516 W InputMethodManagerService: Session failed to close due to remote exception
+12-31 14:38:26.829   516   516 W InputMethodManagerService: android.os.DeadObjectException
+12-31 14:38:26.829   516   516 W InputMethodManagerService: 	at android.os.BinderProxy.transactNative(Native Method)
+12-31 14:38:26.829   516   516 W InputMethodManagerService: 	at android.os.BinderProxy.transact(BinderProxy.java:584)
+12-31 14:38:26.829   516   516 W InputMethodManagerService: 	at com.android.internal.view.IInputMethodSession$Stub$Proxy.finishSession(IInputMethodSession.java:358)
+12-31 14:38:26.829   516   516 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodManagerService.finishSessionLocked(InputMethodManagerService.java:3144)
+12-31 14:38:26.829   516   516 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodManagerService.clearClientSessionLocked(InputMethodManagerService.java:3116)
+12-31 14:38:26.829   516   516 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodManagerService.clearClientSessionsLocked(InputMethodManagerService.java:3177)
+12-31 14:38:26.829   516   516 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodBindingController.clearCurMethodAndSessions(InputMethodBindingController.java:367)
+12-31 14:38:26.829   516   516 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodBindingController.-$$Nest$mclearCurMethodAndSessions(Unknown Source:0)
+12-31 14:38:26.829   516   516 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodBindingController$2.onServiceDisconnected(InputMethodBindingController.java:338)
+12-31 14:38:26.829   516   516 W InputMethodManagerService: 	at android.app.LoadedApk$ServiceDispatcher.doDeath(LoadedApk.java:2208)
+12-31 14:38:26.829   516   516 W InputMethodManagerService: 	at android.app.LoadedApk$ServiceDispatcher$RunConnection.run(LoadedApk.java:2223)
+12-31 14:38:26.829   516   516 W InputMethodManagerService: 	at android.os.Handler.handleCallback(Handler.java:942)
+12-31 14:38:26.829   516   516 W InputMethodManagerService: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-31 14:38:26.829   516   516 W InputMethodManagerService: 	at android.os.Looper.loopOnce(Looper.java:201)
+12-31 14:38:26.829   516   516 W InputMethodManagerService: 	at android.os.Looper.loop(Looper.java:288)
+12-31 14:38:26.829   516   516 W InputMethodManagerService: 	at com.android.server.SystemServer.run(SystemServer.java:962)
+12-31 14:38:26.829   516   516 W InputMethodManagerService: 	at com.android.server.SystemServer.main(SystemServer.java:647)
+12-31 14:38:26.829   516   516 W InputMethodManagerService: 	at java.lang.reflect.Method.invoke(Native Method)
+12-31 14:38:26.829   516   516 W InputMethodManagerService: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-31 14:38:26.829   516   516 W InputMethodManagerService: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:914)
+12-31 14:38:26.829   516   516 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:38:26.835   516  1860 W ActivityManager: Scheduling restart of crashed service com.urujlabs.thumbolt/.ime.KeyboardService in 1000ms for connection
+12-31 14:38:27.854   516   545 I ActivityManager: Start proc 14121:com.urujlabs.thumbolt/u0a174 for service {com.urujlabs.thumbolt/com.urujlabs.thumbolt.ime.KeyboardService}
+12-31 14:38:27.907 14121 14121 D nativeloader: Configuring classloader-namespace for other apk /data/app/~~uE2QY3wMcgZ3upBBUrJzbg==/com.urujlabs.thumbolt-a1XlcmCgALaltViL6sXr2w==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~uE2QY3wMcgZ3upBBUrJzbg==/com.urujlabs.thumbolt-a1XlcmCgALaltViL6sXr2w==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.urujlabs.thumbolt
+12-31 14:38:27.917 14121 14121 V GraphicsEnvironment: ANGLE Developer option for 'com.urujlabs.thumbolt' set to: 'default'
+12-31 14:38:27.917 14121 14121 V GraphicsEnvironment: ANGLE GameManagerService for com.urujlabs.thumbolt: false
+12-31 14:38:28.004   516  1891 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 128 - 1080, 2337) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.562 fontWeightAdjustment=0} unchanged for IME proc com.urujlabs.thumbolt
+12-31 14:38:28.007   516  1891 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 128 - 1080, 2337) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.562 fontWeightAdjustment=0} unchanged for IME proc com.urujlabs.thumbolt
+12-31 14:38:28.012   516  1891 D CoreBackPreview: Window{973743a u0 InputMethod}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@d5798c7, mPriority=0}
+12-31 14:38:28.079   516  1891 D CoreBackPreview: Window{5bf225 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@fc2def4, mPriority=0}
+12-31 14:38:31.858   516  1860 I ActivityManager: Process com.urujlabs.thumbolt (pid 14121) has died: vis BFGS
+12-31 14:38:31.858   516   872 I WindowManager: WIN DEATH: Window{973743a u0 InputMethod}
+12-31 14:38:31.858   516   872 W InputManager-JNI: Input channel object '973743a InputMethod (client)' was disposed without first being removed with the input manager!
+12-31 14:38:31.861   516  1860 W ActivityManager: Scheduling restart of crashed service com.urujlabs.thumbolt/.ime.KeyboardService in 4000ms for connection
+12-31 14:38:31.862   516   516 W InputMethodManagerService: Session failed to close due to remote exception
+12-31 14:38:31.862   516   516 W InputMethodManagerService: android.os.DeadObjectException
+12-31 14:38:31.862   516   516 W InputMethodManagerService: 	at android.os.BinderProxy.transactNative(Native Method)
+12-31 14:38:31.862   516   516 W InputMethodManagerService: 	at android.os.BinderProxy.transact(BinderProxy.java:584)
+12-31 14:38:31.862   516   516 W InputMethodManagerService: 	at com.android.internal.view.IInputMethodSession$Stub$Proxy.finishSession(IInputMethodSession.java:358)
+12-31 14:38:31.862   516   516 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodManagerService.finishSessionLocked(InputMethodManagerService.java:3144)
+12-31 14:38:31.862   516   516 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodManagerService.clearClientSessionLocked(InputMethodManagerService.java:3116)
+12-31 14:38:31.862   516   516 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodManagerService.clearClientSessionsLocked(InputMethodManagerService.java:3177)
+12-31 14:38:31.862   516   516 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodBindingController.clearCurMethodAndSessions(InputMethodBindingController.java:367)
+12-31 14:38:31.862   516   516 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodBindingController.-$$Nest$mclearCurMethodAndSessions(Unknown Source:0)
+12-31 14:38:31.862   516   516 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodBindingController$2.onServiceDisconnected(InputMethodBindingController.java:338)
+12-31 14:38:31.862   516   516 W InputMethodManagerService: 	at android.app.LoadedApk$ServiceDispatcher.doDeath(LoadedApk.java:2208)
+12-31 14:38:31.862   516   516 W InputMethodManagerService: 	at android.app.LoadedApk$ServiceDispatcher$RunConnection.run(LoadedApk.java:2223)
+12-31 14:38:31.862   516   516 W InputMethodManagerService: 	at android.os.Handler.handleCallback(Handler.java:942)
+12-31 14:38:31.862   516   516 W InputMethodManagerService: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-31 14:38:31.862   516   516 W InputMethodManagerService: 	at android.os.Looper.loopOnce(Looper.java:201)
+12-31 14:38:31.862   516   516 W InputMethodManagerService: 	at android.os.Looper.loop(Looper.java:288)
+12-31 14:38:31.862   516   516 W InputMethodManagerService: 	at com.android.server.SystemServer.run(SystemServer.java:962)
+12-31 14:38:31.862   516   516 W InputMethodManagerService: 	at com.android.server.SystemServer.main(SystemServer.java:647)
+12-31 14:38:31.862   516   516 W InputMethodManagerService: 	at java.lang.reflect.Method.invoke(Native Method)
+12-31 14:38:31.862   516   516 W InputMethodManagerService: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-31 14:38:31.862   516   516 W InputMethodManagerService: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:914)
+12-31 14:38:31.863   516   516 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:38:35.870   516   545 I ActivityManager: Start proc 14161:com.urujlabs.thumbolt/u0a174 for service {com.urujlabs.thumbolt/com.urujlabs.thumbolt.ime.KeyboardService}
+12-31 14:38:35.904 14161 14161 D nativeloader: Configuring classloader-namespace for other apk /data/app/~~uE2QY3wMcgZ3upBBUrJzbg==/com.urujlabs.thumbolt-a1XlcmCgALaltViL6sXr2w==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~uE2QY3wMcgZ3upBBUrJzbg==/com.urujlabs.thumbolt-a1XlcmCgALaltViL6sXr2w==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.urujlabs.thumbolt
+12-31 14:38:35.906 14161 14161 V GraphicsEnvironment: ANGLE Developer option for 'com.urujlabs.thumbolt' set to: 'default'
+12-31 14:38:35.906 14161 14161 V GraphicsEnvironment: ANGLE GameManagerService for com.urujlabs.thumbolt: false
+12-31 14:38:35.938   516  1860 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 128 - 1080, 2337) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.562 fontWeightAdjustment=0} unchanged for IME proc com.urujlabs.thumbolt
+12-31 14:38:35.938   516  1860 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 128 - 1080, 2337) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.562 fontWeightAdjustment=0} unchanged for IME proc com.urujlabs.thumbolt
+12-31 14:38:35.938   516  1860 D CoreBackPreview: Window{aa0e754 u0 InputMethod}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@8ad6643, mPriority=0}
+12-31 14:38:35.987   516   752 D CoreBackPreview: Window{5bf225 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@f6da93e, mPriority=0}
+12-31 14:38:39.892   516   752 I ActivityManager: Process com.urujlabs.thumbolt (pid 14161) has died: vis BFGS
+12-31 14:38:39.892   516  2302 I WindowManager: WIN DEATH: Window{aa0e754 u0 InputMethod}
+12-31 14:38:39.892   516  2302 W InputManager-JNI: Input channel object 'aa0e754 InputMethod (client)' was disposed without first being removed with the input manager!
+12-31 14:38:39.894   516   752 W ActivityManager: Scheduling restart of crashed service com.urujlabs.thumbolt/.ime.KeyboardService in 16000ms for connection
+12-31 14:38:39.895   516   516 W InputMethodManagerService: Session failed to close due to remote exception
+12-31 14:38:39.895   516   516 W InputMethodManagerService: android.os.DeadObjectException
+12-31 14:38:39.895   516   516 W InputMethodManagerService: 	at android.os.BinderProxy.transactNative(Native Method)
+12-31 14:38:39.895   516   516 W InputMethodManagerService: 	at android.os.BinderProxy.transact(BinderProxy.java:584)
+12-31 14:38:39.895   516   516 W InputMethodManagerService: 	at com.android.internal.view.IInputMethodSession$Stub$Proxy.finishSession(IInputMethodSession.java:358)
+12-31 14:38:39.895   516   516 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodManagerService.finishSessionLocked(InputMethodManagerService.java:3144)
+12-31 14:38:39.895   516   516 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodManagerService.clearClientSessionLocked(InputMethodManagerService.java:3116)
+12-31 14:38:39.895   516   516 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodManagerService.clearClientSessionsLocked(InputMethodManagerService.java:3177)
+12-31 14:38:39.895   516   516 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodBindingController.clearCurMethodAndSessions(InputMethodBindingController.java:367)
+12-31 14:38:39.895   516   516 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodBindingController.-$$Nest$mclearCurMethodAndSessions(Unknown Source:0)
+12-31 14:38:39.895   516   516 W InputMethodManagerService: 	at com.android.server.inputmethod.InputMethodBindingController$2.onServiceDisconnected(InputMethodBindingController.java:338)
+12-31 14:38:39.895   516   516 W InputMethodManagerService: 	at android.app.LoadedApk$ServiceDispatcher.doDeath(LoadedApk.java:2208)
+12-31 14:38:39.895   516   516 W InputMethodManagerService: 	at android.app.LoadedApk$ServiceDispatcher$RunConnection.run(LoadedApk.java:2223)
+12-31 14:38:39.895   516   516 W InputMethodManagerService: 	at android.os.Handler.handleCallback(Handler.java:942)
+12-31 14:38:39.895   516   516 W InputMethodManagerService: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-31 14:38:39.895   516   516 W InputMethodManagerService: 	at android.os.Looper.loopOnce(Looper.java:201)
+12-31 14:38:39.895   516   516 W InputMethodManagerService: 	at android.os.Looper.loop(Looper.java:288)
+12-31 14:38:39.895   516   516 W InputMethodManagerService: 	at com.android.server.SystemServer.run(SystemServer.java:962)
+12-31 14:38:39.895   516   516 W InputMethodManagerService: 	at com.android.server.SystemServer.main(SystemServer.java:647)
+12-31 14:38:39.895   516   516 W InputMethodManagerService: 	at java.lang.reflect.Method.invoke(Native Method)
+12-31 14:38:39.895   516   516 W InputMethodManagerService: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-31 14:38:39.895   516   516 W InputMethodManagerService: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:914)
+12-31 14:38:39.895   516   516 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:38:43.974   516   544 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10174 user=-1: installPackageLI
+12-31 14:38:43.975   516   544 I ActivityManager:   Force stopping service ServiceRecord{6e1d8fe u0 com.urujlabs.thumbolt/.ime.KeyboardService}
+12-31 14:38:43.975   516   516 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:38:43.976   516   568 I PackageManager: Update package com.urujlabs.thumbolt code path from /data/app/~~uE2QY3wMcgZ3upBBUrJzbg==/com.urujlabs.thumbolt-a1XlcmCgALaltViL6sXr2w== to /data/app/~~21hfSrDY99LhuW8SUd4n3g==/com.urujlabs.thumbolt-RC95gm495fyPHg-sDPyO5Q==; Retain data and using new
+12-31 14:38:43.994   516   568 W ziparchive: Unable to open '/data/app/~~21hfSrDY99LhuW8SUd4n3g==/com.urujlabs.thumbolt-RC95gm495fyPHg-sDPyO5Q==/base.dm': No such file or directory
+12-31 14:38:43.994   516   568 I PackageDexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/~~21hfSrDY99LhuW8SUd4n3g==/com.urujlabs.thumbolt-RC95gm495fyPHg-sDPyO5Q==/base.apk pkg=com.urujlabs.thumbolt isa=x86_64 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/~~21hfSrDY99LhuW8SUd4n3g==/com.urujlabs.thumbolt-RC95gm495fyPHg-sDPyO5Q==/oat classLoaderContext=PCL[]{}
+12-31 14:38:43.994   444   588 V installd: DexInv: --- BEGIN '/data/app/~~21hfSrDY99LhuW8SUd4n3g==/com.urujlabs.thumbolt-RC95gm495fyPHg-sDPyO5Q==/base.apk' ---
+12-31 14:38:43.994   444   588 V installd: Running /apex/com.android.art/bin/dex2oat64 in=base.apk out=/data/app/~~21hfSrDY99LhuW8SUd4n3g==/com.urujlabs.thumbolt-RC95gm495fyPHg-sDPyO5Q==/oat/x86_64/base.odex
+12-31 14:38:44.006 14211 14211 W dex2oat64: /apex/com.android.art/bin/dex2oat64 --zip-fd=8 --zip-location=base.apk --oat-fd=9 --oat-location=/data/app/~~21hfSrDY99LhuW8SUd4n3g==/com.urujlabs.thumbolt-RC95gm495fyPHg-sDPyO5Q==/oat/x86_64/base.odex --input-vdex-fd=-1 --output-vdex-fd=10 --swap-fd=11 --classpath-dir=/data/app/~~21hfSrDY99LhuW8SUd4n3g==/com.urujlabs.thumbolt-RC95gm495fyPHg-sDPyO5Q== --class-loader-context=PCL[]{} --compact-dex-level=none --instruction-set=x86_64 --instruction-set-features=default --instruction-set-variant=x86_64 --compiler-filter=speed-profile --compilation-reason=install --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info --runtime-arg -Xtarget-sdk-version:35 --runtime-arg -Xhidden-api-policy:enabled --runtime-arg -Xms64m --runtime-arg -Xmx512m
+12-31 14:38:44.006 14211 14211 I dex2oat64: /apex/com.android.art/bin/dex2oat64 --input-vdex-fd=-1 --output-vdex-fd=10 --classpath-dir=/data/app/~~21hfSrDY99LhuW8SUd4n3g==/com.urujlabs.thumbolt-RC95gm495fyPHg-sDPyO5Q== --class-loader-context=PCL[]{} --compact-dex-level=none --compiler-filter=speed-profile --compilation-reason=install --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info
+12-31 14:38:44.109   444   588 V installd: DexInv: --- END '/data/app/~~21hfSrDY99LhuW8SUd4n3g==/com.urujlabs.thumbolt-RC95gm495fyPHg-sDPyO5Q==/base.apk' (success) ---
+12-31 14:38:44.112   516   568 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10174 user=0: pkg removed
+12-31 14:38:44.136   516   802 I SdkSandboxManager: No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10174, mPackageName='com.urujlabs.thumbolt'}
+12-31 14:38:44.136  1028  1028 D MediaPlayerList: Name of package changed: com.urujlabs.thumbolt
+12-31 14:38:44.137   516   802 I SdkSandboxManager: No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10174, mPackageName='com.urujlabs.thumbolt'}
+12-31 14:38:44.163  1059  1059 D CarrierSvcBindHelper: onPackageUpdateFinished: com.urujlabs.thumbolt
+12-31 14:38:44.167   516   516 I Telecom : CarModeTracker: Package com.urujlabs.thumbolt is not tracked.: SSH.oR@Akk
+12-31 14:38:44.168  1059  1059 D CarrierSvcBindHelper: onPackageModified: com.urujlabs.thumbolt
+12-31 14:38:44.175   516   543 W InputMethodManagerService: Illegal subtype state: old subtype = null, new subtype = android.view.inputmethod.InputMethodSubtype@129f21f2
+12-31 14:38:44.176   516   516 W AlarmManager: Package com.urujlabs.thumbolt, uid 10174 lost permission to set exact alarms!
+12-31 14:38:44.177  1059  1059 D ImsResolver: maybeAddedImsService, packageName: com.urujlabs.thumbolt
+12-31 14:38:44.199   516   565 E VerityUtils: Failed to measure fs-verity, errno 1: /data/app/~~21hfSrDY99LhuW8SUd4n3g==/com.urujlabs.thumbolt-RC95gm495fyPHg-sDPyO5Q==/base.apk
+12-31 14:38:44.255  6349 14254 I ProximityAuth: [RecentAppsMediator] Package added: (user=UserHandle{0}) com.urujlabs.thumbolt
+12-31 14:38:44.267  6349 14269 I FontLog : Package com.urujlabs.thumbolt has no metadata [CONTEXT service_id=132 ]
+12-31 14:38:44.312   516   565 E VerityUtils: Failed to measure fs-verity, errno 1: /data/app/~~21hfSrDY99LhuW8SUd4n3g==/com.urujlabs.thumbolt-RC95gm495fyPHg-sDPyO5Q==/base.apk
+12-31 14:38:44.333 12185 14255 W SQLiteLog: (28) double-quoted string literal: "com.urujlabs.thumbolt"
+12-31 14:38:51.209   516  1181 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10174 user=0: from pid 14314
+12-31 14:38:51.211  1059  1059 D CarrierSvcBindHelper: onHandleForceStop: [com.urujlabs.thumbolt]
+12-31 14:38:51.236  1587  1587 I GoogleInputMethodService: GoogleInputMethodService.initializeKeyboardTheme():1343 Apply keyboard theme: theme_border_bottom4dp_stylesheet_noshadow_gsans_pillkey_silkpopup_refinedkp_materiallight_phone_400_overlay_builtin_dynamic_color_light_base.binarypb:dynamic-light-fff0f0f3-ff76d1ff-ce191c6173d879ea127e4e40bfd70d3c_port
+12-31 14:38:51.243  1587  1587 I GoogleInputMethodService: GoogleInputMethodService.initializeKeyboardTheme():1343 Apply keyboard theme: theme_border_bottom4dp_stylesheet_noshadow_gsans_pillkey_silkpopup_refinedkp_materiallight_phone_400_overlay_builtin_dynamic_color_light_base.binarypb:dynamic-light-fff0f0f3-ff76d1ff-ce191c6173d879ea127e4e40bfd70d3c_port
+12-31 14:38:51.281   516  1860 D CoreBackPreview: Window{880da5a u0 InputMethod}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@86aa181, mPriority=0}
+12-31 14:38:51.286  1587  1587 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x2c001(Normal) imeOptions=0x40000001 privateImeOptions=null actionName=NONE actionLabel=null actionId=0 initialSelStart=7 initialSelEnd=7 initialCapsMode=0x0 hintText=null label=null packageName=com.urujlabs.thumbolt.test fieldId=4711 fieldName=null extras=null}, false)
+12-31 14:38:51.286  1587  1587 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-31 14:38:51.286  1587  1587 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-31 14:38:51.290  1587  1587 I GoogleInputMethodService: GoogleInputMethodService.onCreateInputView():1768 onCreateInputView()
+12-31 14:38:51.301  1587  1587 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1995 onStartInputView(EditorInfo{inputType=0x2c001(Normal) imeOptions=0x40000001 privateImeOptions=null actionName=NONE actionLabel=null actionId=0 initialSelStart=7 initialSelEnd=7 initialCapsMode=0x0 hintText=null label=null packageName=com.urujlabs.thumbolt.test fieldId=4711 fieldName=null extras=null}, false)
+12-31 14:38:51.302  1587  1587 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-31 14:38:51.343  1587  1587 I AndroidIME: AbstractIme.onActivate():86 LatinIme.onActivate() : EditorInfo = inputType=0x2c001(Normal) imeOptions=0x40000001 privateImeOptions=null actionName=NONE actionLabel=null actionId=0 initialSelStart=7 initialSelEnd=7 initialCapsMode=0x0 hintText=null label=null packageName=com.urujlabs.thumbolt.test fieldId=4711 fieldName=null extras=null, IncognitoMode = false, DeviceLocked = false
+12-31 14:38:51.345  1587  1587 I LatinIme: LatinIme.updateEnableInlineSuggestionsOnDecoderSideFlags():1003 inline flag updated to:false
+12-31 14:38:51.354  1587  1587 I GoogleInputMethodService: GoogleInputMethodService.lambda$setDecorViewApplyWindowInsetsListener$10():1155 update screenHeightWithoutNaviBar to: 2274
+12-31 14:38:51.354   516  2302 D CoreBackPreview: Window{5bf225 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@57a26b0, mPriority=0}
+12-31 14:38:51.354  1587  1587 I GoogleInputMethodService: GoogleInputMethodService.lambda$setDecorViewApplyWindowInsetsListener$10():1161 update max height when insets changes
+12-31 14:38:51.584  1587  1587 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = HEADER, shownType = SHOW_OPTIONAL
+12-31 14:38:51.584  1587  1587 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = true
+12-31 14:38:51.584  1587  1587 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = BODY, shownType = SHOW_MANDATORY
+12-31 14:38:51.584  1587  1587 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = true
+12-31 14:38:51.584  1587  1587 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = FLOATING_CANDIDATES, shownType = HIDE
+12-31 14:38:51.584  1587  1587 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = false
+12-31 14:38:52.189  1587  1587 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = HEADER, shownType = SHOW_MANDATORY_WITH_ANIMATION
+12-31 14:38:52.189  1587  1587 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = true
