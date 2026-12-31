@@ -1,0 +1,400 @@
+12-31 14:30:58.163  4895  4912 I E2E     :   ok    one more puts it all back
+12-31 14:30:58.164  1683  3735 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10077
+12-31 14:30:59.469  4895  4895 I zygote  : Deoptimizing void com.urujlabs.thumbolt.ime.Strip.offer(java.lang.String, java.util.List) due to JIT inline cache
+12-31 14:30:59.691  4895  4912 I E2E     :   ok    a good message stays as it is
+12-31 14:30:59.692  1683  1937 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10077
+12-31 14:30:59.710  1683  1937 I ActivityManager: Start proc 5587:com.android.chrome:sandboxed_process1/u0i1 for webview_service com.urujlabs.thumbolt.test/org.chromium.content.app.SandboxedProcessService1
+12-31 14:30:59.735  4895  4895 I zygote  : Deoptimizing void com.urujlabs.thumbolt.ime.Writer.clear() due to JIT inline cache
+12-31 14:31:00.000  4956  4972 I chatty  : uid=10078(u0_a78) com.urujlabs.thumbolt.test identical 2 lines
+12-31 14:31:02.493  4956  4972 I chatty  : uid=10078(u0_a78) com.urujlabs.thumbolt.test identical 22 lines
+12-31 14:31:05.503  4956  4972 I chatty  : uid=10078(u0_a78) com.urujlabs.thumbolt.test identical 4 lines
+12-31 14:31:05.976  4956  4972 I chatty  : uid=10078(u0_a78) com.urujlabs.thumbolt.test identical 2 lines
+12-31 14:31:06.509  4956  4972 I chatty  : uid=10078(u0_a78) com.urujlabs.thumbolt.test identical 6 lines
+12-31 14:31:06.768  4895  4912 I E2E     :   ok    in a web page too: The plan is definitely on
+12-31 14:31:06.769  4895  4912 I E2E     : - typing stays quick with everything on
+12-31 14:31:07.073  1683  2477 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10077
+12-31 14:31:07.377  4956  4972 I chatty  : uid=10078(u0_a78) com.urujlabs.thumbolt.test identical 2 lines
+12-31 14:31:12.611  1683  1937 W ActivityManager: Scheduling restart of crashed service com.urujlabs.thumbolt.test/org.chromium.content.app.SandboxedProcessService1 in 1000ms
+12-31 14:31:16.408  4895  4912 I E2E     :   held up at ThreadedRenderer.nSyncAndDrawFrame:-2 < ThreadedRenderer.draw:776 < ViewRootImpl.draw:2980 < ViewRootImpl.performDraw:2794 < ViewRootImpl.performTraversals:2347 < ViewRootImpl.doTraversal:1386 < ViewRootImpl$TraversalRunnable.run:6733 < Choreographer$CallbackRecord.run:911 < Choreographer.doCallbacks:723
+12-31 14:31:16.410  4895  4912 I chatty  : uid=10077(u0_a77) com.urujlabs.thumbolt identical 2 lines
+12-31 14:31:16.411  4895  4912 I E2E     :   held up at ThreadedRenderer.nSyncAndDrawFrame:-2 < ThreadedRenderer.draw:776 < ViewRootImpl.draw:2980 < ViewRootImpl.performDraw:2794 < ViewRootImpl.performTraversals:2347 < ViewRootImpl.doTraversal:1386 < ViewRootImpl$TraversalRunnable.run:6733 < Choreographer$CallbackRecord.run:911 < Choreographer.doCallbacks:723
+12-31 14:31:16.522  4895  4912 I E2E     :   of that really working: middle 237 us, 95 of 100 under 1078 us, most 2941 us
+12-31 14:31:16.523  4895  4912 I E2E     :   ok    touches, fixes included, are done well within one frame, but for two at most on a test machine whose clock is this coarse
+12-31 14:31:16.524  4895  4912 I E2E     :   slowest was touch 33, after "ation and th"; next [3380, 4839, 5507, 6534, 7341]
+12-31 14:31:16.784  4895  4912 I E2E     :   ok    111 letters at 193 words a minute, every one right
+12-31 14:31:16.786  4895  4912 I E2E     :   our part of a touch: middle 261 us, 95 of 100 under 3380 us, most 7341 us
+12-31 14:31:16.791  4895  4912 I E2E     :   ok    no touch waits for a fix
+12-31 14:31:16.792  4895  4912 I E2E     : - speed test
+12-31 14:31:17.106  1683  3735 I ActivityManager: START u0 {flg=0x14000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 10077
+12-31 14:31:17.522  1683  1719 I ActivityManager: Displayed com.urujlabs.thumbolt/.ui.MainActivity: +405ms
+12-31 14:31:18.311  4895  4912 I zygote  : Deoptimizing void com.urujlabs.thumbolt.E2e.wait(java.lang.String, long, kotlin.jvm.functions.Function0) due to JIT inline cache
+12-31 14:31:18.311  4895  4912 I E2E     :   ok    opened
+12-31 14:31:18.312  4895  4912 I E2E     :   ok    the keys are there at once
+12-31 14:31:22.550  1683  1717 W RemoteFillService: Not handling { when=-5ms what=3 target=com.android.internal.os.HandlerCaller$MyHandler } as service for ComponentInfo{com.google.android.gms/com.google.android.gms.autofill.service.AutofillService} is already destroyed
+12-31 14:31:22.742  4895  4983 I chatty  : uid=10077(u0_a77) com.urujlabs.thumbolt identical 3 lines
+12-31 14:31:23.374  4895  4912 I E2E     :   ok    nothing is offered while it counts: [Copies, Drafts, Shortcuts, Emoji]
+12-31 14:31:24.189  4895  4983 I chatty  : uid=10077(u0_a77) com.urujlabs.thumbolt identical 1 line
+12-31 14:31:24.301  4895  4983 I chatty  : uid=10077(u0_a77) com.urujlabs.thumbolt identical 2 lines
+12-31 14:31:27.374  4895  4983 I chatty  : uid=10077(u0_a77) com.urujlabs.thumbolt identical 9 lines
+12-31 14:31:28.307  4895  4912 I E2E     :   ok    a clean run ends with its last letter: [{"k":"Thumbolt","w":133.46473693847656,"c":"lines\/normal\/en","a":100,"e":0}] [Tap to choose what counts, 133, words a minute, 100%, of keys right at once, 14 of 14, words right at the end, 0, letters deleted on the way]
+12-31 14:31:28.307  4895  4912 I E2E     :   ok    the keys stay
+12-31 14:31:28.308  4895  4912 I E2E     :   ok    none of it is learned
+12-31 14:31:28.555  4895  4983 I chatty  : uid=10077(u0_a77) com.urujlabs.thumbolt identical 2 lines
+12-31 14:31:29.004  4895  4912 I E2E     :   ok    enter goes on to the next one
+12-31 14:31:29.148  4895  4983 I chatty  : uid=10077(u0_a77) com.urujlabs.thumbolt identical 1 line
+12-31 14:31:30.124  4895  4983 I chatty  : uid=10077(u0_a77) com.urujlabs.thumbolt identical 2 lines
+12-31 14:31:31.234  4895  4983 I chatty  : uid=10077(u0_a77) com.urujlabs.thumbolt identical 2 lines
+12-31 14:31:31.803  4895  4983 I chatty  : uid=10077(u0_a77) com.urujlabs.thumbolt identical 1 line
+12-31 14:31:33.237  4895  4983 I chatty  : uid=10077(u0_a77) com.urujlabs.thumbolt identical 2 lines
+12-31 14:31:33.811  4895  4983 I chatty  : uid=10077(u0_a77) com.urujlabs.thumbolt identical 2 lines
+12-31 14:31:34.689  4895  4983 I chatty  : uid=10077(u0_a77) com.urujlabs.thumbolt identical 2 lines
+12-31 14:31:35.490  4895  4983 I chatty  : uid=10077(u0_a77) com.urujlabs.thumbolt identical 5 lines
+12-31 14:31:36.446  4895  4912 I E2E     :   ok    it waits for the last letter
+12-31 14:31:37.137  4895  4983 I chatty  : uid=10077(u0_a77) com.urujlabs.thumbolt identical 10 lines
+12-31 14:31:38.183  4895  4912 I E2E     :   ok    a space ends it, and both slips are named: [Tap to choose what counts, 149, words a minute, 99%, of keys right at once, 12 of 14, words right at the end, 0, letters deleted on the way, Wrong at the end, nobody, noboy, d left out, outside, outsid, e left out]
+12-31 14:31:41.158  4895  4983 I chatty  : uid=10077(u0_a77) com.urujlabs.thumbolt identical 1 line
+12-31 14:31:41.568  4895  4983 I chatty  : uid=10077(u0_a77) com.urujlabs.thumbolt identical 2 lines
+12-31 14:31:41.978  4895  4983 I chatty  : uid=10077(u0_a77) com.urujlabs.thumbolt identical 1 line
+12-31 14:31:42.385  4895  4983 I chatty  : uid=10077(u0_a77) com.urujlabs.thumbolt identical 1 line
+12-31 14:31:42.612  4895  4983 I chatty  : uid=10077(u0_a77) com.urujlabs.thumbolt identical 2 lines
+12-31 14:31:43.197  4895  4983 I chatty  : uid=10077(u0_a77) com.urujlabs.thumbolt identical 1 line
+12-31 14:31:43.895  4895  4983 I chatty  : uid=10077(u0_a77) com.urujlabs.thumbolt identical 1 line
+12-31 14:31:44.455  4895  4983 I chatty  : uid=10077(u0_a77) com.urujlabs.thumbolt identical 2 lines
+12-31 14:31:45.262  4895  4983 I chatty  : uid=10077(u0_a77) com.urujlabs.thumbolt identical 1 line
+12-31 14:31:45.407  4895  4983 I chatty  : uid=10077(u0_a77) com.urujlabs.thumbolt identical 1 line
+12-31 14:31:45.976  4895  4983 I chatty  : uid=10077(u0_a77) com.urujlabs.thumbolt identical 1 line
+12-31 14:31:46.911  4895  4983 I chatty  : uid=10077(u0_a77) com.urujlabs.thumbolt identical 5 lines
+12-31 14:31:47.545  4895  4912 I E2E     :   ok    it says what is still to come: [Tap to choose what counts, Full stop still to come. Or press space to end, 150, words a minute
+12-31 14:31:47.545  4895  4912 I E2E     : 100% right, Start over]
+12-31 14:31:49.712  4895  4895 I zygote  : Deoptimizing void com.urujlabs.thumbolt.ui.SpeedPage.finish() due to JIT inline cache
+12-31 14:31:49.714  4895  4895 I zygote  : Deoptimizing void com.urujlabs.thumbolt.ui.SpeedPage.averages() due to JIT inline cache
+12-31 14:31:49.734  4895  4983 I chatty  : uid=10077(u0_a77) com.urujlabs.thumbolt identical 1 line
+12-31 14:31:49.771  4895  4912 I E2E     :   ok    a rest ends it, and the full stop is named: [Tap to choose what counts, 150, words a minute, 100%, of keys right at once, 14 of 15, words right at the end, 0, letters deleted on the way, Wrong at the end, bag., bag]
+12-31 14:31:50.279  4895  4912 I E2E     :   ok    the rest is not counted as time: 149.7326202392578, while typing 150
+12-31 14:31:50.370  5618  5618 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 14:31:50.405  5618  5618 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 14:31:50.408  1683  1702 D AutofillManagerService: onBackKeyPressed()
+12-31 14:31:50.410  5618  5618 D AndroidRuntime: Shutting down VM
+12-31 14:31:50.904  5629  5629 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 14:31:50.935  5629  5629 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 14:31:50.946  5629  5629 D AndroidRuntime: Shutting down VM
+12-31 14:31:50.969  4895  4912 I E2E     : - the wave of voice
+12-31 14:31:50.938  1683  1702 D AutofillManagerService: onBackKeyPressed()
+12-31 14:31:51.122  1683  3735 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10077
+12-31 14:31:57.285  4895  4912 I E2E     :   ok    the wave follows the sound
+12-31 14:32:02.791  4895  4912 I E2E     :   ok    it sinks to rest when nothing comes in (0.0)
+12-31 14:32:04.293  4895  4912 I E2E     :   ok    and then draws nothing
+12-31 14:32:06.368  4895  4912 I E2E     :   ok    stopping fades it out
+12-31 14:32:06.376  4895  4912 I E2E     :   ok    a new session starts with a clean line
+12-31 14:32:07.028  1683  1695 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10077
+12-31 14:32:08.569  4895  4912 I E2E     :   ok    spoken parts join like one sentence
+12-31 14:32:08.570  4895  4912 I E2E     : - switches in every mix
+12-31 14:32:08.975  1683  3379 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10077
+12-31 14:32:14.309  1683  1937 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10077
+12-31 14:32:18.759  4895  4895 I zygote  : Deoptimizing void com.urujlabs.thumbolt.ime.KeyArt.drawLabel(android.graphics.Canvas, com.urujlabs.thumbolt.ime.KeyArt$Shape, int, float) due to JIT inline cache
+12-31 14:32:18.938  1683  1937 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10077
+12-31 14:32:23.588  4956  4956 W AutofillManager: Session 1476893426 could not be restored
+12-31 14:32:23.588  4956  4956 I E2E     : field made, again=true
+12-31 14:32:23.630  1440  1440 D SurfaceFlinger: duplicate layer name: changing com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity to com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity#1
+12-31 14:32:24.164  1683  1745 I WindowManager: Screen frozen for +737ms due to Window{e9c281d u0 InputMethod}
+12-31 14:32:24.926  1683  5396 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10077
+12-31 14:32:24.942  1683  2049 I ActivityManager: Start proc 5645:com.android.chrome:sandboxed_process2/u0i2 for webview_service com.urujlabs.thumbolt.test/org.chromium.content.app.SandboxedProcessService2
+12-31 14:32:25.719  4956  4972 I chatty  : uid=10078(u0_a78) com.urujlabs.thumbolt.test identical 10 lines
+12-31 14:32:26.710  4956  4972 I chatty  : uid=10078(u0_a78) com.urujlabs.thumbolt.test identical 2 lines
+12-31 14:32:26.921  4956  4972 I chatty  : uid=10078(u0_a78) com.urujlabs.thumbolt.test identical 2 lines
+12-31 14:32:28.715  4956  4972 I chatty  : uid=10078(u0_a78) com.urujlabs.thumbolt.test identical 10 lines
+12-31 14:32:28.903  4895  4912 I E2E     :   ok    sideways, the keys fill their window and stay clear of the phone's bar
+12-31 14:32:32.251  4956  4972 I chatty  : uid=10078(u0_a78) com.urujlabs.thumbolt.test identical 6 lines
+12-31 14:32:32.886  4956  4956 I E2E     : field made, again=true
+12-31 14:32:33.009  1440  1440 E SurfaceFlinger: [InputMethod#0] rejecting buffer: bufWidth=1080, bufHeight=887, front.active.{w=2274, h=666}
+12-31 14:32:33.565  1683  1745 I WindowManager: Screen frozen for +1s124ms due to Window{64a9bca u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}
+12-31 14:32:33.903  1683  1937 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10077
+12-31 14:32:34.781  4956  4972 I chatty  : uid=10078(u0_a78) com.urujlabs.thumbolt.test identical 4 lines
+12-31 14:32:39.812  1683  1717 W RemoteFillService: Not handling { when=-5ms what=3 target=com.android.internal.os.HandlerCaller$MyHandler } as service for ComponentInfo{com.google.android.gms/com.google.android.gms.autofill.service.AutofillService} is already destroyed
+12-31 14:32:40.087  1683  2749 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10077
+12-31 14:32:44.648  1683  4002 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10077
+12-31 14:32:49.412  4956  4956 W AutofillManager: Session 1970322237 could not be restored
+12-31 14:32:49.412  4956  4956 I E2E     : field made, again=true
+12-31 14:32:49.863  1683  1745 I WindowManager: Screen frozen for +618ms due to Window{e9c281d u0 InputMethod}
+12-31 14:32:50.747  1683  2476 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10077
+12-31 14:32:51.874  4956  4972 I chatty  : uid=10078(u0_a78) com.urujlabs.thumbolt.test identical 10 lines
+12-31 14:32:52.495  4956  4972 I chatty  : uid=10078(u0_a78) com.urujlabs.thumbolt.test identical 2 lines
+12-31 14:32:52.699  4956  4972 I chatty  : uid=10078(u0_a78) com.urujlabs.thumbolt.test identical 2 lines
+12-31 14:32:54.553  1683  1717 W RemoteFillService: Not handling { when=-4ms what=3 target=com.android.internal.os.HandlerCaller$MyHandler } as service for ComponentInfo{com.google.android.gms/com.google.android.gms.autofill.service.AutofillService} is already destroyed
+12-31 14:32:54.363  4956  4972 I chatty  : uid=10078(u0_a78) com.urujlabs.thumbolt.test identical 10 lines
+12-31 14:32:54.730  4895  4912 I E2E     :   ok    sideways, the keys fill their window and stay clear of the phone's bar
+12-31 14:32:58.009  4956  4972 I chatty  : uid=10078(u0_a78) com.urujlabs.thumbolt.test identical 10 lines
+12-31 14:32:58.830  4956  4956 W AutofillManager: Session -874322111 could not be restored
+12-31 14:32:58.831  4956  4956 I E2E     : field made, again=true
+12-31 14:32:59.234  4956  4972 I chatty  : uid=10078(u0_a78) com.urujlabs.thumbolt.test identical 2 lines
+12-31 14:32:59.463  1683  1745 I WindowManager: Screen frozen for +1s169ms due to Window{8111d5 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}
+12-31 14:32:59.839  1683  2475 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10077
+12-31 14:33:00.497  4956  4972 I chatty  : uid=10078(u0_a78) com.urujlabs.thumbolt.test identical 2 lines
+12-31 14:33:05.515  1683  1717 W RemoteFillService: Not handling { when=-4ms what=3 target=com.android.internal.os.HandlerCaller$MyHandler } as service for ComponentInfo{com.google.android.gms/com.google.android.gms.autofill.service.AutofillService} is already destroyed
+12-31 14:33:05.834  1683  1899 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10077
+12-31 14:33:10.328  1683  4293 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10077
+12-31 14:33:15.527  4956  4956 W AutofillManager: Session -2003182383 could not be restored
+12-31 14:33:15.528  4956  4956 I E2E     : field made, again=true
+12-31 14:33:16.909  1683  1937 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10077
+12-31 14:33:17.591  4956  4972 I chatty  : uid=10078(u0_a78) com.urujlabs.thumbolt.test identical 8 lines
+12-31 14:33:18.676  4956  4972 I chatty  : uid=10078(u0_a78) com.urujlabs.thumbolt.test identical 2 lines
+12-31 14:33:18.891  4956  4972 I chatty  : uid=10078(u0_a78) com.urujlabs.thumbolt.test identical 2 lines
+12-31 14:33:20.663  1683  1717 W RemoteFillService: Not handling { when=-5ms what=3 target=com.android.internal.os.HandlerCaller$MyHandler } as service for ComponentInfo{com.google.android.gms/com.google.android.gms.autofill.service.AutofillService} is already destroyed
+12-31 14:33:20.590  4956  4972 I chatty  : uid=10078(u0_a78) com.urujlabs.thumbolt.test identical 10 lines
+12-31 14:33:20.907  4895  4912 I E2E     :   ok    sideways, the keys fill their window and stay clear of the phone's bar
+12-31 14:33:24.201  4956  4972 I chatty  : uid=10078(u0_a78) com.urujlabs.thumbolt.test identical 10 lines
+12-31 14:33:24.864  4956  4956 W AutofillManager: Session 1687669001 could not be restored
+12-31 14:33:24.864  4956  4956 I E2E     : field made, again=true
+12-31 14:33:24.952  1440  1440 E SurfaceFlinger: [InputMethod#0] rejecting buffer: bufWidth=1080, bufHeight=648, front.active.{w=2274, h=459}
+12-31 14:33:25.485  1683  1745 I WindowManager: Screen frozen for +974ms due to Window{b2789b9 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}
+12-31 14:33:25.967  1683  2467 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10077
+12-31 14:33:26.579  4956  4972 I chatty  : uid=10078(u0_a78) com.urujlabs.thumbolt.test identical 2 lines
+12-31 14:33:31.599  1683  1717 W RemoteFillService: Not handling { when=-3ms what=3 target=com.android.internal.os.HandlerCaller$MyHandler } as service for ComponentInfo{com.google.android.gms/com.google.android.gms.autofill.service.AutofillService} is already destroyed
+12-31 14:33:31.981  1683  1696 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10077
+12-31 14:33:33.471  1683  2478 W ActivityManager: Scheduling restart of crashed service com.urujlabs.thumbolt.test/org.chromium.content.app.SandboxedProcessService2 in 1000ms
+12-31 14:33:37.108  1683  2467 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10077
+12-31 14:33:41.973  4956  4956 W AutofillManager: Session 135424327 could not be restored
+12-31 14:33:41.973  4956  4956 I E2E     : field made, again=true
+12-31 14:33:42.012  1440  1440 D SurfaceFlinger: duplicate layer name: changing com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity to com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity#1
+12-31 14:33:42.445  1683  1745 I WindowManager: Screen frozen for +614ms due to Window{e9c281d u0 InputMethod}
+12-31 14:33:43.331  1683  2476 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10077
+12-31 14:33:43.350  1683  4293 I ActivityManager: Start proc 5688:com.android.chrome:sandboxed_process3/u0i3 for webview_service com.urujlabs.thumbolt.test/org.chromium.content.app.SandboxedProcessService3
+12-31 14:33:44.152  4956  4972 I chatty  : uid=10078(u0_a78) com.urujlabs.thumbolt.test identical 8 lines
+12-31 14:33:45.111  4956  4972 I chatty  : uid=10078(u0_a78) com.urujlabs.thumbolt.test identical 2 lines
+12-31 14:33:47.105  4956  4972 I chatty  : uid=10078(u0_a78) com.urujlabs.thumbolt.test identical 12 lines
+12-31 14:33:47.295  4895  4912 I E2E     :   ok    sideways, the keys fill their window and stay clear of the phone's bar
+12-31 14:33:50.928  4956  4972 I chatty  : uid=10078(u0_a78) com.urujlabs.thumbolt.test identical 12 lines
+12-31 14:33:51.329  4956  4956 I E2E     : field made, again=true
+12-31 14:33:51.575  1440  1440 E SurfaceFlinger: [InputMethod#0] rejecting buffer: bufWidth=1080, bufHeight=963, front.active.{w=1080, h=711}
+12-31 14:33:51.804  4956  4972 I chatty  : uid=10078(u0_a78) com.urujlabs.thumbolt.test identical 2 lines
+12-31 14:33:52.031  1683  1745 I WindowManager: Screen frozen for +1s62ms due to Window{cbabf34 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}
+12-31 14:33:52.227  4895  4912 I E2E     :   ok    16 random mixes of 59 switches, sizes, hands and directions all type right
+12-31 14:33:52.386  4895  4912 I E2E     : - panels
+12-31 14:33:52.540  1683  1937 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10077
+12-31 14:33:53.100  4956  4972 I chatty  : uid=10078(u0_a78) com.urujlabs.thumbolt.test identical 2 lines
+12-31 14:33:55.431  4956  4956 W AutofillManager: Session 326913863 could not be restored
+12-31 14:33:55.431  4956  4956 I E2E     : field made, again=true
+12-31 14:33:55.997  1683  1745 I WindowManager: Screen frozen for +668ms due to Window{e9c281d u0 InputMethod}
+12-31 14:33:58.126  1683  1717 W RemoteFillService: Not handling { when=-5ms what=3 target=com.android.internal.os.HandlerCaller$MyHandler } as service for ComponentInfo{com.google.android.gms/com.google.android.gms.autofill.service.AutofillService} is already destroyed
+12-31 14:33:58.830  4895  4912 I E2E     :   ok    the emoji list is still there after a turn: emoji
+12-31 14:33:58.937  4956  4956 I E2E     : field made, again=true
+12-31 14:33:59.478  1440  1440 E SurfaceFlinger: [InputMethod#0] rejecting buffer: bufWidth=1080, bufHeight=1000, front.active.{w=1080, h=748}
+12-31 14:34:02.332  4895  4912 I E2E     :   ok    the emoji list is still there after a turn: emoji
+12-31 14:34:02.634  4895  4912 I E2E     :   ok    and closes when asked
+12-31 14:34:02.635  1683  4283 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10077
+12-31 14:34:04.091  1683  1717 W RemoteFillService: Not handling { when=-5ms what=3 target=com.android.internal.os.HandlerCaller$MyHandler } as service for ComponentInfo{com.google.android.gms/com.google.android.gms.autofill.service.AutofillService} is already destroyed
+12-31 14:34:05.546  4895  4912 I E2E     :   ok    home opens
+12-31 14:34:06.298  4895  4912 I E2E     :   ok    emoji opens
+12-31 14:34:07.041  4895  4912 I E2E     :   ok    clipboard opens
+12-31 14:34:07.810  4895  4912 I E2E     :   ok    drafts opens
+12-31 14:34:08.550  4895  4912 I E2E     :   ok    shortcuts opens
+12-31 14:34:09.277  4895  4912 I E2E     :   ok    edit opens
+12-31 14:34:11.623  4895  4912 I E2E     :   ok    looks opens
+12-31 14:34:11.660  4895  4895 I zygote  : Deoptimizing void com.urujlabs.thumbolt.ime.KeyArt.build(com.urujlabs.thumbolt.look.Look, com.urujlabs.thumbolt.core.Board, float, float, int, float, boolean) due to JIT inline cache
+12-31 14:34:11.661  4895  4895 I zygote  : Deoptimizing void com.urujlabs.thumbolt.ime.KeyArt.drawLabel(android.graphics.Canvas, com.urujlabs.thumbolt.ime.KeyArt$Shape, int, float) due to JIT inline cache
+12-31 14:34:12.381  4895  4912 I E2E     :   ok    size opens
+12-31 14:34:13.125  4895  4912 I E2E     :   ok    guide opens
+12-31 14:34:13.869  4895  4912 I E2E     :   ok    languages opens
+12-31 14:34:14.611  4895  4912 I E2E     :   ok    correct opens
+12-31 14:34:15.349  4895  4912 I E2E     :   ok    money opens
+12-31 14:34:15.420  4895  4912 I E2E     :   ok    a box that starts over leaves a fresh menu open
+12-31 14:34:17.232  4895  4912 I E2E     :   ok    emoji found by name
+12-31 14:34:17.454  4895  4912 I E2E     :   ok    searching types nothing into the app
+12-31 14:34:17.454  4895  4912 I E2E     : - a backup comes back
+12-31 14:34:17.606  1683  1696 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10077
+12-31 14:34:21.147  4895  4912 I E2E     :   ok    an erase empties what the thumbs taught
+12-31 14:34:24.562  4895  4912 I E2E     :   ok    taught again: 22 touches
+12-31 14:34:24.795  4895  4912 I E2E     :   ok    + taller: 872 after 748
+12-31 14:34:24.825  4895  4912 I E2E     :   ok    a backup of the version before is taken
+12-31 14:34:25.447  4895  4912 I E2E     :   ok    + as tall as before: 748
+12-31 14:34:25.448  4895  4912 I E2E     :   ok    + and nothing learned was lost: 22 of 22
+12-31 14:34:27.286  4895  4912 I E2E     :   ok    + and it types
+12-31 14:34:27.287  4895  4912 I E2E     : - sideways
+12-31 14:34:27.582  4956  4956 W AutofillManager: Session -1199460030 could not be restored
+12-31 14:34:27.582  4956  4956 I E2E     : field made, again=true
+12-31 14:34:27.602  1440  1440 D SurfaceFlinger: duplicate layer name: changing com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity to com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity#1
+12-31 14:34:27.904  1440  1440 E SurfaceFlinger: [InputMethod#0] rejecting buffer: bufWidth=2274, bufHeight=685, front.active.{w=1080, h=874}
+12-31 14:34:28.096  1683  1745 I WindowManager: Screen frozen for +653ms due to Window{e9c281d u0 InputMethod}
+12-31 14:34:28.943  1683  1899 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10077
+12-31 14:34:29.001  1683  5396 W ActivityManager: Scheduling restart of crashed service com.urujlabs.thumbolt.test/org.chromium.content.app.SandboxedProcessService3 in 1000ms
+12-31 14:34:32.844  4895  4912 I E2E     :   ok    typing with the phone sideways
+12-31 14:34:33.075  4956  4956 W AutofillManager: Session 690581599 could not be restored
+12-31 14:34:33.075  4956  4956 I E2E     : field made, again=true
+12-31 14:34:33.566  1683  1745 I WindowManager: Screen frozen for +712ms due to Window{e9c281d u0 InputMethod}
+12-31 14:34:34.004  1683  1717 W RemoteFillService: Not handling { when=-1ms what=3 target=com.android.internal.os.HandlerCaller$MyHandler } as service for ComponentInfo{com.google.android.gms/com.google.android.gms.autofill.service.AutofillService} is already destroyed
+12-31 14:34:34.355  4895  4912 I E2E     : - a long hard session
+12-31 14:34:34.506  1683  1937 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10077
+12-31 14:34:38.311  1683  1717 W RemoteFillService: Not handling { when=-6ms what=3 target=com.android.internal.os.HandlerCaller$MyHandler } as service for ComponentInfo{com.google.android.gms/com.google.android.gms.autofill.service.AutofillService} is already destroyed
+12-31 14:35:01.363  4895  4988 I zygote  : Deoptimizing java.util.List com.urujlabs.thumbolt.core.Tidy.all(java.lang.String, com.urujlabs.thumbolt.core.Fixer, com.urujlabs.thumbolt.core.TidyRules, int, int) due to JIT inline cache
+12-31 14:35:01.454  4895  4912 I E2E     :   ok    194 wild touches, still standing
+12-31 14:35:01.455  4895  4912 I E2E     :   ok    no finger left behind
+12-31 14:35:01.544  4895  4912 I E2E     : memory: TOTAL    97483    79612     9884        0    96096    73632    22463
+12-31 14:35:01.550  4895  4912 I E2E     : ALL GOOD
+12-31 14:35:01.572  1683  1947 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10077 user=0: finished inst
+12-31 14:35:01.572  1683  1947 I ActivityManager: Killing 4895:com.urujlabs.thumbolt/u0a77 (adj 0): stop com.urujlabs.thumbolt
+12-31 14:35:01.580  1683  1947 W ActivityManager: Scheduling restart of crashed service com.urujlabs.thumbolt/.ime.KeyboardService in 1000ms
+12-31 14:35:01.581  4885  4885 D AndroidRuntime: Shutting down VM
+12-31 14:35:01.584  1683  1947 I ActivityManager:   Force finishing activity ActivityRecord{d1768b7 u0 com.urujlabs.thumbolt/.ui.MainActivity t7}
+12-31 14:35:01.587  1683  1947 I ActivityManager:   Force stopping service ServiceRecord{ad239cc u0 com.urujlabs.thumbolt/.ime.KeyboardService}
+12-31 14:35:01.626  1683  2476 I WindowManager: WIN DEATH: Window{e9c281d u0 InputMethod}
+12-31 14:35:01.949  5729  5729 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 14:35:01.980  5729  5729 D AndroidRuntime: Calling main entry com.android.commands.ime.Ime
+12-31 14:35:01.981  5729  5729 D AndroidRuntime: Shutting down VM
+12-31 14:35:02.076  5739  5739 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 14:35:02.105  5739  5739 D AndroidRuntime: Calling main entry com.android.commands.ime.Ime
+12-31 14:35:02.106  5739  5739 D AndroidRuntime: Shutting down VM
+12-31 14:35:04.137  1683  5396 I ActivityManager: Force stopping com.urujlabs.thumbolt.test appid=10078 user=0: from pid 5755
+12-31 14:35:04.138  1683  5396 I ActivityManager: Killing 4956:com.urujlabs.thumbolt.test/u0a78 (adj 0): stop com.urujlabs.thumbolt.test
+12-31 14:35:04.138  1683  5396 W ActivityManager: Force removing ActivityRecord{2a290cd u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity t6}: app died, no saved state
+12-31 14:35:04.140  1683  5396 I WindowManager: Failed to capture screenshot of Token{2e44d82 ActivityRecord{2a290cd u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity t6 f}} appWin=Window{444a987 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity} drawState=4
+12-31 14:35:04.358  5757  5757 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 14:35:04.409  5757  5757 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 14:35:04.425  5757  5757 D AndroidRuntime: Shutting down VM
+12-31 14:35:06.451  1683  3632 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity} from uid 2000
+12-31 14:35:06.464  1683  1948 I ActivityManager: Start proc 5795:com.urujlabs.thumbolt.test/u0a78 for activity com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity
+12-31 14:35:06.475  5795  5795 I E2E     : field made, again=false
+12-31 14:35:06.547  1683  1696 I ActivityManager: Start proc 5814:com.urujlabs.thumbolt/u0a77 for service com.urujlabs.thumbolt/.ime.KeyboardService
+12-31 14:35:06.949  1683  1719 I ActivityManager: Displayed com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity: +495ms
+12-31 14:35:07.869  1440  1440 E SurfaceFlinger: [InputMethod#0] rejecting buffer: bufWidth=1080, bufHeight=1000, front.active.{w=1080, h=748}
+12-31 14:35:11.932  1683  1717 W RemoteFillService: Not handling { when=-2ms what=3 target=com.android.internal.os.HandlerCaller$MyHandler } as service for ComponentInfo{com.google.android.gms/com.google.android.gms.autofill.service.AutofillService} is already destroyed
+12-31 14:35:14.861  5856  5856 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 14:35:14.892  5856  5856 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-31 14:35:14.893  5856  5856 D AndroidRuntime: Shutting down VM
+12-31 14:35:14.987  5866  5866 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 14:35:15.017  5866  5866 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 14:35:15.020  5866  5866 D AndroidRuntime: Shutting down VM
+12-31 14:35:18.123  5876  5876 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 14:35:18.151  5876  5876 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 14:35:18.159  5876  5876 D AndroidRuntime: Shutting down VM
+12-31 14:35:18.278  5888  5888 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 14:35:18.324  5814  5814 I zygote  : Deoptimizing java.util.List com.urujlabs.thumbolt.core.Fixer.suggest(java.lang.String, java.util.List, int) due to JIT inline cache
+12-31 14:35:18.324  5814  5814 I zygote  : Deoptimizing void com.urujlabs.thumbolt.ime.Strip.refresh() due to JIT inline cache
+12-31 14:35:18.335  5888  5888 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 14:35:18.410  5888  5888 D AndroidRuntime: Shutting down VM
+12-31 14:35:18.581  5898  5898 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 14:35:18.620  5898  5898 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 14:35:18.707  5898  5898 D AndroidRuntime: Shutting down VM
+12-31 14:35:18.800  5814  5814 I zygote  : Deoptimizing java.util.List com.urujlabs.thumbolt.core.Fixer.suggest(java.lang.String, java.util.List, int) due to JIT inline cache
+12-31 14:35:18.878  5908  5908 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 14:35:18.929  5908  5908 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 14:35:18.988  5908  5908 D AndroidRuntime: Shutting down VM
+12-31 14:35:19.159  5918  5918 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 14:35:19.218  5918  5918 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 14:35:19.290  5918  5918 D AndroidRuntime: Shutting down VM
+12-31 14:35:19.466  5928  5928 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 14:35:19.518  5928  5928 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 14:35:19.589  5928  5928 D AndroidRuntime: Shutting down VM
+12-31 14:35:19.784  5938  5938 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 14:35:19.831  5938  5938 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 14:35:19.888  5938  5938 D AndroidRuntime: Shutting down VM
+12-31 14:35:20.349  5814  5843 I zygote  : Deoptimizing com.urujlabs.thumbolt.core.Fixer$Cut com.urujlabs.thumbolt.core.Fixer.apart(java.lang.String, double, boolean) due to JIT inline cache
+12-31 14:35:24.163  1683  1764 W InputDispatcher: channel 'b59dccb InputMethod (server)' ~ Consumer closed input channel or an error occurred.  events=0x9
+12-31 14:35:24.163  1683  1764 E InputDispatcher: channel 'b59dccb InputMethod (server)' ~ Channel is unrecoverably broken and will be disposed!
+12-31 14:35:24.165  1683  2476 I ActivityManager: Process com.urujlabs.thumbolt (pid 5814) has died: vis  BFGS
+12-31 14:35:24.166  1683  1683 W InputMethodManagerService: Session failed to close due to remote exception
+12-31 14:35:24.166  1683  1683 W InputMethodManagerService: android.os.DeadObjectException
+12-31 14:35:24.166  1683  1683 W InputMethodManagerService: 	at android.os.BinderProxy.transactNative(Native Method)
+12-31 14:35:24.166  1683  1683 W InputMethodManagerService: 	at android.os.BinderProxy.transact(Binder.java:748)
+12-31 14:35:24.166  1683  1683 W InputMethodManagerService: 	at com.android.internal.view.IInputMethodSession$Stub$Proxy.finishSession(IInputMethodSession.java:305)
+12-31 14:35:24.166  1683  1683 W InputMethodManagerService: 	at com.android.server.InputMethodManagerService.finishSessionLocked(InputMethodManagerService.java:1995)
+12-31 14:35:24.166  1683  1683 W InputMethodManagerService: 	at com.android.server.InputMethodManagerService.clearClientSessionLocked(InputMethodManagerService.java:1986)
+12-31 14:35:24.166  1683  1683 W InputMethodManagerService: 	at com.android.server.InputMethodManagerService.clearCurMethodLocked(InputMethodManagerService.java:2012)
+12-31 14:35:24.166  1683  1683 W InputMethodManagerService: 	at com.android.server.InputMethodManagerService.onServiceDisconnected(InputMethodManagerService.java:2039)
+12-31 14:35:24.166  1683  1683 W InputMethodManagerService: 	at android.app.LoadedApk$ServiceDispatcher.doDeath(LoadedApk.java:1650)
+12-31 14:35:24.166  1683  1683 W InputMethodManagerService: 	at android.app.LoadedApk$ServiceDispatcher$RunConnection.run(LoadedApk.java:1665)
+12-31 14:35:24.166  1683  1683 W InputMethodManagerService: 	at android.os.Handler.handleCallback(Handler.java:789)
+12-31 14:35:24.166  1683  1683 W InputMethodManagerService: 	at android.os.Handler.dispatchMessage(Handler.java:98)
+12-31 14:35:24.166  1683  1683 W InputMethodManagerService: 	at android.os.Looper.loop(Looper.java:164)
+12-31 14:35:24.166  1683  1683 W InputMethodManagerService: 	at com.android.server.SystemServer.run(SystemServer.java:421)
+12-31 14:35:24.166  1683  1683 W InputMethodManagerService: 	at com.android.server.SystemServer.main(SystemServer.java:260)
+12-31 14:35:24.166  1683  1683 W InputMethodManagerService: 	at java.lang.reflect.Method.invoke(Native Method)
+12-31 14:35:24.166  1683  1683 W InputMethodManagerService: 	at com.android.internal.os.Zygote$MethodAndArgsCaller.run(Zygote.java:240)
+12-31 14:35:24.166  1683  1683 W InputMethodManagerService: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:767)
+12-31 14:35:24.166  1683  2476 W ActivityManager: Scheduling restart of crashed service com.urujlabs.thumbolt/.ime.KeyboardService in 1000ms
+12-31 14:35:24.166  1683  1948 I WindowManager: WIN DEATH: Window{b59dccb u0 InputMethod}
+12-31 14:35:24.166  1683  1948 W InputDispatcher: Attempted to unregister already unregistered input channel 'b59dccb InputMethod (server)'
+12-31 14:35:25.178  1683  1701 I ActivityManager: Start proc 5957:com.urujlabs.thumbolt/u0a77 for service com.urujlabs.thumbolt/.ime.KeyboardService
+12-31 14:35:26.084  1440  1440 E SurfaceFlinger: [InputMethod#0] rejecting buffer: bufWidth=1080, bufHeight=1000, front.active.{w=1080, h=748}
+12-31 14:35:29.184  1683  1764 W InputDispatcher: channel '59b268f InputMethod (server)' ~ Consumer closed input channel or an error occurred.  events=0x9
+12-31 14:35:29.184  1683  1764 E InputDispatcher: channel '59b268f InputMethod (server)' ~ Channel is unrecoverably broken and will be disposed!
+12-31 14:35:29.184  1683  5676 I WindowManager: WIN DEATH: Window{59b268f u0 InputMethod}
+12-31 14:35:29.185  1683  5676 W InputDispatcher: Attempted to unregister already unregistered input channel '59b268f InputMethod (server)'
+12-31 14:35:29.185  1683  3735 I ActivityManager: Process com.urujlabs.thumbolt (pid 5957) has died: vis  BFGS
+12-31 14:35:29.185  1683  3735 W ActivityManager: Scheduling restart of crashed service com.urujlabs.thumbolt/.ime.KeyboardService in 4000ms
+12-31 14:35:29.188  1683  1683 W InputMethodManagerService: Session failed to close due to remote exception
+12-31 14:35:29.188  1683  1683 W InputMethodManagerService: android.os.DeadObjectException
+12-31 14:35:29.188  1683  1683 W InputMethodManagerService: 	at android.os.BinderProxy.transactNative(Native Method)
+12-31 14:35:29.188  1683  1683 W InputMethodManagerService: 	at android.os.BinderProxy.transact(Binder.java:748)
+12-31 14:35:29.188  1683  1683 W InputMethodManagerService: 	at com.android.internal.view.IInputMethodSession$Stub$Proxy.finishSession(IInputMethodSession.java:305)
+12-31 14:35:29.188  1683  1683 W InputMethodManagerService: 	at com.android.server.InputMethodManagerService.finishSessionLocked(InputMethodManagerService.java:1995)
+12-31 14:35:29.188  1683  1683 W InputMethodManagerService: 	at com.android.server.InputMethodManagerService.clearClientSessionLocked(InputMethodManagerService.java:1986)
+12-31 14:35:29.188  1683  1683 W InputMethodManagerService: 	at com.android.server.InputMethodManagerService.clearCurMethodLocked(InputMethodManagerService.java:2012)
+12-31 14:35:29.188  1683  1683 W InputMethodManagerService: 	at com.android.server.InputMethodManagerService.onServiceDisconnected(InputMethodManagerService.java:2039)
+12-31 14:35:29.188  1683  1683 W InputMethodManagerService: 	at android.app.LoadedApk$ServiceDispatcher.doDeath(LoadedApk.java:1650)
+12-31 14:35:29.188  1683  1683 W InputMethodManagerService: 	at android.app.LoadedApk$ServiceDispatcher$RunConnection.run(LoadedApk.java:1665)
+12-31 14:35:29.188  1683  1683 W InputMethodManagerService: 	at android.os.Handler.handleCallback(Handler.java:789)
+12-31 14:35:29.188  1683  1683 W InputMethodManagerService: 	at android.os.Handler.dispatchMessage(Handler.java:98)
+12-31 14:35:29.188  1683  1683 W InputMethodManagerService: 	at android.os.Looper.loop(Looper.java:164)
+12-31 14:35:29.188  1683  1683 W InputMethodManagerService: 	at com.android.server.SystemServer.run(SystemServer.java:421)
+12-31 14:35:29.188  1683  1683 W InputMethodManagerService: 	at com.android.server.SystemServer.main(SystemServer.java:260)
+12-31 14:35:29.188  1683  1683 W InputMethodManagerService: 	at java.lang.reflect.Method.invoke(Native Method)
+12-31 14:35:29.188  1683  1683 W InputMethodManagerService: 	at com.android.internal.os.Zygote$MethodAndArgsCaller.run(Zygote.java:240)
+12-31 14:35:29.188  1683  1683 W InputMethodManagerService: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:767)
+12-31 14:35:33.200  1683  1701 I ActivityManager: Start proc 5995:com.urujlabs.thumbolt/u0a77 for service com.urujlabs.thumbolt/.ime.KeyboardService
+12-31 14:35:34.056  1440  1440 E SurfaceFlinger: [InputMethod#0] rejecting buffer: bufWidth=1080, bufHeight=1000, front.active.{w=1080, h=748}
+12-31 14:35:37.213  1683  1764 W InputDispatcher: channel '82403b4 InputMethod (server)' ~ Consumer closed input channel or an error occurred.  events=0x9
+12-31 14:35:37.213  1683  1764 E InputDispatcher: channel '82403b4 InputMethod (server)' ~ Channel is unrecoverably broken and will be disposed!
+12-31 14:35:37.213  1683  1937 I ActivityManager: Process com.urujlabs.thumbolt (pid 5995) has died: vis  BFGS
+12-31 14:35:37.213  1683  1937 W ActivityManager: Scheduling restart of crashed service com.urujlabs.thumbolt/.ime.KeyboardService in 16000ms
+12-31 14:35:37.214  1683  3735 I WindowManager: WIN DEATH: Window{82403b4 u0 InputMethod}
+12-31 14:35:37.214  1683  3735 W InputDispatcher: Attempted to unregister already unregistered input channel '82403b4 InputMethod (server)'
+12-31 14:35:37.215  1683  1683 W InputMethodManagerService: Session failed to close due to remote exception
+12-31 14:35:37.215  1683  1683 W InputMethodManagerService: android.os.DeadObjectException
+12-31 14:35:37.215  1683  1683 W InputMethodManagerService: 	at android.os.BinderProxy.transactNative(Native Method)
+12-31 14:35:37.215  1683  1683 W InputMethodManagerService: 	at android.os.BinderProxy.transact(Binder.java:748)
+12-31 14:35:37.215  1683  1683 W InputMethodManagerService: 	at com.android.internal.view.IInputMethodSession$Stub$Proxy.finishSession(IInputMethodSession.java:305)
+12-31 14:35:37.215  1683  1683 W InputMethodManagerService: 	at com.android.server.InputMethodManagerService.finishSessionLocked(InputMethodManagerService.java:1995)
+12-31 14:35:37.215  1683  1683 W InputMethodManagerService: 	at com.android.server.InputMethodManagerService.clearClientSessionLocked(InputMethodManagerService.java:1986)
+12-31 14:35:37.215  1683  1683 W InputMethodManagerService: 	at com.android.server.InputMethodManagerService.clearCurMethodLocked(InputMethodManagerService.java:2012)
+12-31 14:35:37.215  1683  1683 W InputMethodManagerService: 	at com.android.server.InputMethodManagerService.onServiceDisconnected(InputMethodManagerService.java:2039)
+12-31 14:35:37.215  1683  1683 W InputMethodManagerService: 	at android.app.LoadedApk$ServiceDispatcher.doDeath(LoadedApk.java:1650)
+12-31 14:35:37.215  1683  1683 W InputMethodManagerService: 	at android.app.LoadedApk$ServiceDispatcher$RunConnection.run(LoadedApk.java:1665)
+12-31 14:35:37.215  1683  1683 W InputMethodManagerService: 	at android.os.Handler.handleCallback(Handler.java:789)
+12-31 14:35:37.215  1683  1683 W InputMethodManagerService: 	at android.os.Handler.dispatchMessage(Handler.java:98)
+12-31 14:35:37.215  1683  1683 W InputMethodManagerService: 	at android.os.Looper.loop(Looper.java:164)
+12-31 14:35:37.215  1683  1683 W InputMethodManagerService: 	at com.android.server.SystemServer.run(SystemServer.java:421)
+12-31 14:35:37.215  1683  1683 W InputMethodManagerService: 	at com.android.server.SystemServer.main(SystemServer.java:260)
+12-31 14:35:37.215  1683  1683 W InputMethodManagerService: 	at java.lang.reflect.Method.invoke(Native Method)
+12-31 14:35:37.215  1683  1683 W InputMethodManagerService: 	at com.android.internal.os.Zygote$MethodAndArgsCaller.run(Zygote.java:240)
+12-31 14:35:37.215  1683  1683 W InputMethodManagerService: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:767)
+12-31 14:35:41.485  1683  1724 I PackageManager.DexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/vmdl1316090180.tmp/base.apk pkg=com.urujlabs.thumbolt isa=x86 dexoptFlags=boot_complete,public target-filter=quicken oatDir=/data/app/vmdl1316090180.tmp/oat sharedLibraries=null
+12-31 14:35:41.949  1683  1701 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10077 user=-1: installPackageLI
+12-31 14:35:41.949  1683  1701 I ActivityManager:   Force stopping service ServiceRecord{b9b2b19 u0 com.urujlabs.thumbolt/.ime.KeyboardService}
+12-31 14:35:41.963  1683  1724 I PackageManager: Package com.urujlabs.thumbolt codePath changed from /data/app/com.urujlabs.thumbolt-_GWNrZMC1S17RLXf2s6bew== to /data/app/com.urujlabs.thumbolt-3ansxqCgTRMZwpfeHIHGUA==; Retaining data and using new
+12-31 14:35:41.963  1683  1724 W PackageManager: Code path for com.urujlabs.thumbolt changing from /data/app/com.urujlabs.thumbolt-_GWNrZMC1S17RLXf2s6bew== to /data/app/com.urujlabs.thumbolt-3ansxqCgTRMZwpfeHIHGUA==
+12-31 14:35:41.963  1683  1724 W PackageManager: Resource path for com.urujlabs.thumbolt changing from /data/app/com.urujlabs.thumbolt-_GWNrZMC1S17RLXf2s6bew== to /data/app/com.urujlabs.thumbolt-3ansxqCgTRMZwpfeHIHGUA==
+12-31 14:35:42.000  1683  1724 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10077 user=0: pkg removed
+12-31 14:35:42.008  1683  1701 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-31 14:35:42.011  1683  1701 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-31 14:35:42.011  1683  1701 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-31 14:35:42.011  1683  1701 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-31 14:35:42.011  1683  1701 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-31 14:35:42.011  1683  1701 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-31 14:35:42.011  1683  1701 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-31 14:35:42.011  1683  1701 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.apps.photos/.backgroundsignin.BackgroundSignInBroadcastReceiver
+12-31 14:35:42.011  1683  1701 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.apps.photos/.experiments.phenotype.full.PhenotypeAppUpgradeBroadcastReceiver
+12-31 14:35:42.011  1683  1701 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.apps.photos/.notificationchannels.AppUpdateBroadcastReceiver
+12-31 14:35:42.011  1683  1701 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-31 14:35:42.011  1683  1701 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-31 14:35:42.012  1683  1701 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-31 14:35:42.062  2145  6069 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-31 14:35:42.082  2145  6088 I FontLog : Package com.urujlabs.thumbolt has no metadata [CONTEXT service_id=132 ]
+12-31 14:35:42.085  1964  1964 D ImsResolver: maybeAddedImsService, packageName: com.urujlabs.thumbolt
+12-31 14:35:42.136  2145  6069 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://QdrZ7WSs_Y_Dq7dNMPOQXfX4FWAt9Kb6VChgn8snL-Z0tDev_COaYubvEk226BlLzM3yHIpqvcR0Xq1jfWMGJA==@com.urujlabs.thumbolt/ was not found. Marking affiliation data as stale...
+12-31 14:35:42.158  1683  1700 W InputMethodManagerService: Illegal subtype state: old subtype = null, new subtype = android.view.inputmethod.InputMethodSubtype@129f21f2
+12-31 14:35:47.028  1683  1947 W ActivityManager: Invalid packageName: com.urujlabs.thumbolt
+12-31 14:35:49.053  1683  4283 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10077 user=0: from pid 6112
+12-31 14:35:49.122  5795  5795 W AutofillManager: Session -223749459 could not be restored
+12-31 14:35:49.122  5795  5795 I E2E     : field made, again=true
+12-31 14:35:49.198  5795  5795 I E2E     : field made, again=true
+12-31 14:35:49.378  1683  1745 I WindowManager: Screen frozen for +315ms due to Window{ec4be56 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}
