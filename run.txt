@@ -1,0 +1,72 @@
+Android 33, 0.210
+- without LinkWand
+  ok    the menu opens
+  ok    nothing about a PC in it
+  ok    copying is just copying
+- LinkWand is there, no PC yet
+        Success, LinkWand 0.247
+  ok    nothing goes anywhere
+  ok    the keyboard doesn't mind
+  ok    its switch is in the menu now, and on
+- a PC
+  ok    phone and PC are paired
+- copy here, paste there
+  ok    it is on the PC, 22 ms after copying
+  ok    once: [Hello from the phone]
+  ok    also with the keyboard closed: [Copied with no keyboard on screen]
+  ok    every script, emoji and line break arrives whole
+  ok    150,000 letters in one piece: 150000
+  ok    twelve copies in one second: in order, none twice, the last one there: 10
+  ok    six copies, one every 600 ms: all of them
+  ok    one copy reported three times goes once: [the same]
+- the other way, without an echo
+  ok    it came to the phone: From the PC to the phone
+  ok    and is not sent back: []
+  ok    the next copy goes as before
+- private things stay here
+  ok    marked as secret: []
+  ok    in a password box: []
+  ok    in a private box: []
+  ok    looks private, 19 letters: []
+  ok    looks private, 18 letters: []
+  ok    looks private, 24 letters: []
+  ok    looks private, 11 letters: []
+  ok    looks private, 6 letters: []
+- unless the person says so
+  ok    one tap on Send, and it is there: [482193]
+- switched off
+  ok    one tap in the menu
+  ok    it says off
+  ok    nothing leaves the phone: []
+  ok    the list of copies says so too
+  ok    and has the same switch
+  ok    on again
+  ok    and copies go again: [for the PC again]
+- switched off in LinkWand
+  ok    LinkWand's own switch found
+  ok    nothing goes: []
+  ok    the list of copies says why
+  ok    on again: [LinkWand says yes]
+- switched off on the PC
+  ok    nothing goes: []
+  ok    the list of copies says so
+  ok    on again: [the PC says yes]
+- its earlier version beside it
+        Success
+  ok    copies go on, once: [with both of them here]
+  ok    what the earlier one brought from the PC doesn't go back: []
+- LinkWand goes away in the middle
+  ok    the keyboard keeps running
+        Success
+  ok    also while it is updated
+  ok    LinkWand finds the PC again
+  ok    and copies go: [back in business]
+- removed
+  ok    copying is just copying
+  ok    and its switch is gone from the menu
+- a false one
+        Success
+  ok    an app with LinkWand's name but another signature gets no switch
+  ok    and is not even woken up
+ALL GOOD
+INSTRUMENTATION_CODE: 0

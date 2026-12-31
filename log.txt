@@ -1,0 +1,500 @@
+12-31 09:12:57.212   505   807 D CoreBackPreview: Window{4da3d49 u0 com.urujlabs.linkwand/com.urujlabs.linkwand.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@46f236f, mPriority=0}
+12-31 09:12:58.733   505   524 I ActivityTaskManager: Displayed com.urujlabs.linkwand/.ui.MainActivity: +1s838ms
+12-31 09:12:58.940   505   985 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@6302ac2, mPriority=0}
+12-31 09:12:59.240   505   764 D CoreBackPreview: Window{a10264a u0 Splash Screen com.urujlabs.linkwand EXITING}: Setting back callback null
+12-31 09:12:59.241   505  2604 W InputManager-JNI: Input channel object 'a10264a Splash Screen com.urujlabs.linkwand (client)' was disposed without first being removed with the input manager!
+12-31 09:13:01.022   505  2604 D CoreBackPreview: Window{3a41938 u0 com.urujlabs.linkwand/com.urujlabs.linkwand.ui.MainActivity}: Setting back callback null
+12-31 09:13:01.204   505  1777 W InputManager-JNI: Input channel object '3a41938 com.urujlabs.linkwand/com.urujlabs.linkwand.ui.MainActivity (client)' was disposed without first being removed with the input manager!
+12-31 09:13:02.519   813   813 D TileServices: Couldn't find tile for ComponentInfo{com.urujlabs.linkwand/com.urujlabs.linkwand.app.ToPcTile}
+12-31 09:13:02.520   813   813 D TileServices: Couldn't find tile for ComponentInfo{com.urujlabs.linkwand/com.urujlabs.linkwand.app.FromPcTile}
+12-31 09:13:02.520   813   813 D TileServices: Couldn't find tile for ComponentInfo{com.urujlabs.linkwand/com.urujlabs.linkwand.app.ClipTile}
+12-31 09:13:03.426   813   813 D TileServices: Couldn't find tile for ComponentInfo{com.urujlabs.linkwand/com.urujlabs.linkwand.app.ToPcTile}
+12-31 09:13:03.426   813   813 D TileServices: Couldn't find tile for ComponentInfo{com.urujlabs.linkwand/com.urujlabs.linkwand.app.FromPcTile}
+12-31 09:13:03.426   813   813 D TileServices: Couldn't find tile for ComponentInfo{com.urujlabs.linkwand/com.urujlabs.linkwand.app.ClipTile}
+12-31 09:13:04.081  6606  6627 I E2E     :   ok    phone and PC are paired
+12-31 09:13:08.474   505   558 I AppsFilter: interaction: PackageSetting{bae342 com.urujlabs.thumbolt.pairtest/10175} -> PackageSetting{7dd0f53 com.google.android.googlequicksearchbox/10120} BLOCKED
+12-31 09:13:09.141  6606  6627 I E2E     : - copy here, paste there
+12-31 09:13:09.167   505   985 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10175
+12-31 09:13:09.768   505  2786 D ContentCapturePerUserService: Notified activity assist data for activity: Token{22178c ActivityRecord{3f8ded5 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity} t9}} without a session Id
+12-31 09:13:09.817   505   524 W ziparchive: Unable to open '/data/app/~~NAAhOSTXNLmoeyerMdWXbw==/com.urujlabs.thumbolt.pairtest-XsxnzWxp235MgYzhiDeKAw==/base.dm': No such file or directory
+12-31 09:13:09.874   505  2786 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@315e8b8, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 09:13:09.996   505   985 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@b6d01cc, mPriority=0}
+12-31 09:13:11.112  6606  6627 I E2E     :   ok    it is on the PC, 22 ms after copying
+12-31 09:13:14.710  6606  6627 I E2E     :   ok    once: [Hello from the phone]
+12-31 09:13:14.832   505  1748 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.OtherActivity (has extras)} from uid 10175
+12-31 09:13:14.901   505   806 D CoreBackPreview: Window{5387a8d u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.OtherActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@8f92c53, mPriority=0}
+12-31 09:13:15.830   505   524 I ActivityTaskManager: Displayed com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.OtherActivity: +979ms
+12-31 09:13:16.525   505   806 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@ac57325, mPriority=0}
+12-31 09:13:16.526   505   806 D CoreBackPreview: Window{5387a8d u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.OtherActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@2c57cfa, mPriority=0}
+12-31 09:13:16.577   505   985 D CoreBackPreview: Window{5387a8d u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.OtherActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@919ae87, mPriority=0}
+12-31 09:13:19.214  6606  6627 I E2E     :   ok    also with the keyboard closed: [Copied with no keyboard on screen]
+12-31 09:13:19.351   505   985 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10175
+12-31 09:13:19.574   505  1748 D ContentCapturePerUserService: Notified activity assist data for activity: Token{22178c ActivityRecord{3f8ded5 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity} t9}} without a session Id
+12-31 09:13:19.695   505   806 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@315e8b8, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 09:13:19.704   505  2788 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@491fcb0, mPriority=0}
+12-31 09:13:20.627   505  1748 D CoreBackPreview: Window{5387a8d u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.OtherActivity}: Setting back callback null
+12-31 09:13:20.630   505  1748 W InputManager-JNI: Input channel object '5387a8d com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.OtherActivity (client)' was disposed without first being removed with the input manager!
+12-31 09:13:23.656  6606  6627 I E2E     :   ok    every script, emoji and line break arrives whole
+12-31 09:13:24.162   505  1145 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10175
+12-31 09:13:24.244   505  1145 D ContentCapturePerUserService: Notified activity assist data for activity: Token{22178c ActivityRecord{3f8ded5 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity} t9}} without a session Id
+12-31 09:13:24.273   505  2792 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@315e8b8, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 09:13:24.276   505  2795 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@f59a94b, mPriority=0}
+12-31 09:13:24.348   505  2787 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@651437d, mPriority=0}
+12-31 09:13:28.552  7338  7338 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-31 09:13:28.700  7358  7358 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-31 09:13:31.484  6606  6627 I E2E     :   ok    150,000 letters in one piece: 150000
+12-31 09:13:31.602   505   522 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10175
+12-31 09:13:31.645   505  1776 D ContentCapturePerUserService: Notified activity assist data for activity: Token{22178c ActivityRecord{3f8ded5 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity} t9}} without a session Id
+12-31 09:13:31.670   505  2788 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@315e8b8, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 09:13:31.675   505  2789 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@a38015f, mPriority=0}
+12-31 09:13:31.675   505  2789 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@8bdb7ac, mPriority=0}
+12-31 09:13:39.018  6606  6627 I E2E     :   ok    twelve copies in one second: in order, none twice, the last one there: 10
+12-31 09:13:39.527   505  2604 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10175
+12-31 09:13:39.578   505  2790 D ContentCapturePerUserService: Notified activity assist data for activity: Token{22178c ActivityRecord{3f8ded5 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity} t9}} without a session Id
+12-31 09:13:39.580   505  2790 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@bd729c6, mPriority=0}
+12-31 09:13:39.584   505  1748 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@315e8b8, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 09:13:39.595   505  1748 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@dc10820, mPriority=0}
+12-31 09:13:49.751  6606  6627 I E2E     :   ok    six copies, one every 600 ms: all of them
+12-31 09:13:50.056   505   764 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10175
+12-31 09:13:50.103   505  2604 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@315e8b8, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 09:13:50.121   505   521 D ContentCapturePerUserService: Notified activity assist data for activity: Token{22178c ActivityRecord{3f8ded5 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity} t9}} without a session Id
+12-31 09:13:50.131   505   521 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@61481d6, mPriority=0}
+12-31 09:13:50.209   505  2604 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@92ee562, mPriority=0}
+12-31 09:13:55.162  6606  6627 I E2E     :   ok    one copy reported three times goes once: [the same]
+12-31 09:13:55.165  6606  6627 I E2E     : - the other way, without an echo
+12-31 09:13:59.185   505   764 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10175
+12-31 09:13:59.215   505   764 D ContentCapturePerUserService: Notified activity assist data for activity: Token{22178c ActivityRecord{3f8ded5 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity} t9}} without a session Id
+12-31 09:13:59.217   505  1146 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@315e8b8, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 09:13:59.238   505   764 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@46645ca, mPriority=0}
+12-31 09:13:59.272   505  1146 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@c8af496, mPriority=0}
+12-31 09:14:00.180  6606  6627 I E2E     :   ok    it came to the phone: From the PC to the phone
+12-31 09:14:04.684  6606  6627 I E2E     :   ok    and is not sent back: []
+12-31 09:14:05.187   505  1771 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10175
+12-31 09:14:05.207   505  1771 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@315e8b8, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 09:14:05.215   505   764 D ContentCapturePerUserService: Notified activity assist data for activity: Token{22178c ActivityRecord{3f8ded5 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity} t9}} without a session Id
+12-31 09:14:05.216   505  1146 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@21c72c9, mPriority=0}
+12-31 09:14:05.224   505   764 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@18c4dce, mPriority=0}
+12-31 09:14:09.389  6606  6627 I E2E     :   ok    the next copy goes as before
+12-31 09:14:09.394  6606  6627 I E2E     : - private things stay here
+12-31 09:14:09.441   505   764 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10175
+12-31 09:14:09.506   505  1748 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@315e8b8, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 09:14:09.547   505   764 D ContentCapturePerUserService: Notified activity assist data for activity: Token{22178c ActivityRecord{3f8ded5 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity} t9}} without a session Id
+12-31 09:14:09.555   505   764 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@fd20b66, mPriority=0}
+12-31 09:14:09.555   505   764 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@2cc1ea7, mPriority=0}
+12-31 09:14:15.117  6606  6627 I E2E     :   ok    marked as secret: []
+12-31 09:14:15.620   505  1146 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10175
+12-31 09:14:15.639   505  1146 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@315e8b8, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 09:14:15.642   505   764 D ContentCapturePerUserService: Notified activity assist data for activity: Token{22178c ActivityRecord{3f8ded5 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity} t9}} without a session Id
+12-31 09:14:15.645   505  1146 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@e6dfc87, mPriority=0}
+12-31 09:14:15.675   505  1748 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@f2fd7b4, mPriority=0}
+12-31 09:14:21.043  6606  6627 I E2E     :   ok    in a password box: []
+12-31 09:14:21.065   505  2790 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10175
+12-31 09:14:21.146   505  2604 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@315e8b8, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 09:14:21.147   505  1771 D ContentCapturePerUserService: Notified activity assist data for activity: Token{22178c ActivityRecord{3f8ded5 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity} t9}} without a session Id
+12-31 09:14:21.148   505  1771 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@3b44980, mPriority=0}
+12-31 09:14:21.155   505  1146 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@ed47dac, mPriority=0}
+12-31 09:14:26.843  6606  6627 I E2E     :   ok    in a private box: []
+12-31 09:14:27.389   505  1777 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10175
+12-31 09:14:27.411   505  1746 D ContentCapturePerUserService: Notified activity assist data for activity: Token{22178c ActivityRecord{3f8ded5 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity} t9}} without a session Id
+12-31 09:14:27.413   505  2790 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@70cef70, mPriority=0}
+12-31 09:14:27.555   505   868 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@513ab6e, mPriority=0}
+12-31 09:14:27.596   505  1777 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@315e8b8, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 09:14:32.113  6606  6627 I E2E     :   ok    looks private, 19 letters: []
+12-31 09:14:32.653   505   868 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10175
+12-31 09:14:32.701   505   868 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@315e8b8, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 09:14:32.704   505   522 D ContentCapturePerUserService: Notified activity assist data for activity: Token{22178c ActivityRecord{3f8ded5 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity} t9}} without a session Id
+12-31 09:14:32.705   505   522 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@bf7cc1e, mPriority=0}
+12-31 09:14:32.705   505   522 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@5e73cff, mPriority=0}
+12-31 09:14:37.293  6606  6627 I E2E     :   ok    looks private, 18 letters: []
+12-31 09:14:37.804   505   807 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10175
+12-31 09:14:37.867   505  2788 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@315e8b8, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 09:14:37.871   505   522 D ContentCapturePerUserService: Notified activity assist data for activity: Token{22178c ActivityRecord{3f8ded5 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity} t9}} without a session Id
+12-31 09:14:37.882   505   807 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@eb18901, mPriority=0}
+12-31 09:14:37.903   505   807 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@11bd3a6, mPriority=0}
+12-31 09:14:42.537  6606  6627 I E2E     :   ok    looks private, 24 letters: []
+12-31 09:14:43.065   505  1746 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10175
+12-31 09:14:43.140   505   807 D ContentCapturePerUserService: Notified activity assist data for activity: Token{22178c ActivityRecord{3f8ded5 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity} t9}} without a session Id
+12-31 09:14:43.152   505   522 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@1c1678a, mPriority=0}
+12-31 09:14:43.173   505   807 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@315e8b8, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 09:14:43.182   505  1746 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@a04b7c4, mPriority=0}
+12-31 09:14:47.874  6606  6627 I E2E     :   ok    looks private, 11 letters: []
+12-31 09:14:48.383   505   807 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10175
+12-31 09:14:48.454   505  1746 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@315e8b8, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 09:14:48.491   505  1746 D ContentCapturePerUserService: Notified activity assist data for activity: Token{22178c ActivityRecord{3f8ded5 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity} t9}} without a session Id
+12-31 09:14:48.539   505   807 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@f773163, mPriority=0}
+12-31 09:14:48.539   505  1777 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@c5e6160, mPriority=0}
+12-31 09:14:53.061  6606  6627 I E2E     :   ok    looks private, 6 letters: []
+12-31 09:14:53.061  6606  6627 I E2E     : - unless the person says so
+12-31 09:14:53.061   505   807 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10175
+12-31 09:14:53.132   505  2790 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@315e8b8, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 09:14:53.159   505  1777 D ContentCapturePerUserService: Notified activity assist data for activity: Token{22178c ActivityRecord{3f8ded5 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity} t9}} without a session Id
+12-31 09:14:53.164   505   807 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@7ffa38e, mPriority=0}
+12-31 09:14:53.165   505   807 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@98217af, mPriority=0}
+12-31 09:14:54.816   505  1746 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10175
+12-31 09:14:54.886   505  2790 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@315e8b8, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 09:14:54.910   505   807 D ContentCapturePerUserService: Notified activity assist data for activity: Token{22178c ActivityRecord{3f8ded5 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity} t9}} without a session Id
+12-31 09:14:54.930   505   807 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@e960fc0, mPriority=0}
+12-31 09:14:54.930   505   807 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@d3164f9, mPriority=0}
+12-31 09:14:57.079   505  2266 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10175
+12-31 09:14:57.100   505   891 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@315e8b8, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 09:14:57.107   505  2266 D ContentCapturePerUserService: Notified activity assist data for activity: Token{22178c ActivityRecord{3f8ded5 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity} t9}} without a session Id
+12-31 09:14:57.114   505  2266 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@68fa41c, mPriority=0}
+12-31 09:14:57.117   505  2216 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@8d19825, mPriority=0}
+12-31 09:15:05.553  6606  6627 I E2E     :   ok    one tap on Send, and it is there: [482193]
+12-31 09:15:05.967  6606  6627 I E2E     : - switched off
+12-31 09:15:05.967   505  2266 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10175
+12-31 09:15:05.989   505  2216 D ContentCapturePerUserService: Notified activity assist data for activity: Token{22178c ActivityRecord{3f8ded5 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity} t9}} without a session Id
+12-31 09:15:05.991   505  2266 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@315e8b8, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 09:15:05.993   505  2216 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@d080868, mPriority=0}
+12-31 09:15:06.031   505  2266 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@c59d7bd, mPriority=0}
+12-31 09:15:08.712  6606  6627 I E2E     :   ok    one tap in the menu
+12-31 09:15:09.145  6606  6627 I E2E     :   ok    it says off
+12-31 09:15:10.281   505  2266 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10175
+12-31 09:15:10.334   505  2795 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@315e8b8, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 09:15:10.340   505   891 D ContentCapturePerUserService: Notified activity assist data for activity: Token{22178c ActivityRecord{3f8ded5 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity} t9}} without a session Id
+12-31 09:15:10.345   505   891 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@4ed05b0, mPriority=0}
+12-31 09:15:10.363   505  2216 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@9b66d4f, mPriority=0}
+12-31 09:15:16.957  6606  6627 I E2E     :   ok    nothing leaves the phone: []
+12-31 09:15:16.958   505   891 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10175
+12-31 09:15:17.003   505  2795 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@315e8b8, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 09:15:17.006   505  2216 D ContentCapturePerUserService: Notified activity assist data for activity: Token{22178c ActivityRecord{3f8ded5 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity} t9}} without a session Id
+12-31 09:15:17.024   505  2795 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@1dec6c5, mPriority=0}
+12-31 09:15:17.050   505  2795 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@dc8d81a, mPriority=0}
+12-31 09:15:19.768  6606  6627 I E2E     :   ok    the list of copies says so too
+12-31 09:15:20.679  6606  6627 I E2E     :   ok    and has the same switch
+12-31 09:15:20.686  6606  6627 I E2E     :   ok    on again
+12-31 09:15:22.485   505  2266 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10175
+12-31 09:15:22.506   505  1746 D ContentCapturePerUserService: Notified activity assist data for activity: Token{22178c ActivityRecord{3f8ded5 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity} t9}} without a session Id
+12-31 09:15:22.510   505  2266 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@bd7eb35, mPriority=0}
+12-31 09:15:22.514   505  2788 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@315e8b8, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 09:15:22.532   505  2788 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@1974bed, mPriority=0}
+12-31 09:15:27.127  6606  6627 I E2E     :   ok    and copies go again: [for the PC again]
+12-31 09:15:27.127  6606  6627 I E2E     : - switched off in LinkWand
+12-31 09:15:27.130   505  2795 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 pkg=com.urujlabs.linkwand cmp=com.urujlabs.linkwand/.ui.MainActivity} from uid 10175
+12-31 09:15:27.311   505  2788 D CoreBackPreview: Window{4973091 u0 Splash Screen com.urujlabs.linkwand}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@6d83bf7, mPriority=0}
+12-31 09:15:27.697   505   867 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@72cd483, mPriority=0}
+12-31 09:15:28.448   505  1746 D CoreBackPreview: Window{4973091 u0 Splash Screen com.urujlabs.linkwand}: Setting back callback null
+12-31 09:15:28.448   505  2788 W InputManager-JNI: Input channel object '4973091 Splash Screen com.urujlabs.linkwand (client)' was disposed without first being removed with the input manager!
+12-31 09:15:48.978  6606  6627 I E2E     :   ok    LinkWand's own switch found
+12-31 09:15:49.490   505  2790 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10175
+12-31 09:15:49.614   505  2266 D ContentCapturePerUserService: Notified activity assist data for activity: Token{22178c ActivityRecord{3f8ded5 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity} t9}} without a session Id
+12-31 09:15:49.615   505   524 W ziparchive: Unable to open '/data/app/~~NAAhOSTXNLmoeyerMdWXbw==/com.urujlabs.thumbolt.pairtest-XsxnzWxp235MgYzhiDeKAw==/base.dm': No such file or directory
+12-31 09:15:49.728   505   867 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@315e8b8, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 09:15:49.776   505  1746 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@e57ecbe, mPriority=0}
+12-31 09:15:51.110  7027  7042 E DatabaseUtils: 	at com.urujlabs.linkwand.app.Bridge.call(Unknown Source:203)
+12-31 09:15:56.137  6606  6627 I E2E     :   ok    nothing goes: []
+12-31 09:15:56.138   505  1746 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10175
+12-31 09:15:56.230   505  2216 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@315e8b8, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 09:15:56.230   505  1746 D ContentCapturePerUserService: Notified activity assist data for activity: Token{22178c ActivityRecord{3f8ded5 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity} t9}} without a session Id
+12-31 09:15:56.233   505  1746 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@e6cc22a, mPriority=0}
+12-31 09:15:56.240   505   891 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@df3a81b, mPriority=0}
+12-31 09:15:58.690  7027  7042 E DatabaseUtils: 	at com.urujlabs.linkwand.app.Bridge.call(Unknown Source:203)
+12-31 09:15:59.089  6606  6627 I E2E     :   ok    the list of copies says why
+12-31 09:15:59.493   505   891 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 pkg=com.urujlabs.linkwand cmp=com.urujlabs.linkwand/.ui.MainActivity} from uid 10175
+12-31 09:15:59.784   505   867 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@f6e271, mPriority=0}
+12-31 09:16:06.510   505  1771 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10175
+12-31 09:16:06.566   505   522 D ContentCapturePerUserService: Notified activity assist data for activity: Token{22178c ActivityRecord{3f8ded5 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity} t9}} without a session Id
+12-31 09:16:06.630   505   524 W ziparchive: Unable to open '/data/app/~~NAAhOSTXNLmoeyerMdWXbw==/com.urujlabs.thumbolt.pairtest-XsxnzWxp235MgYzhiDeKAw==/base.dm': No such file or directory
+12-31 09:16:06.683   505   985 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@315e8b8, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 09:16:06.732   505   522 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@38f5349, mPriority=0}
+12-31 09:16:11.455  6606  6627 I E2E     :   ok    on again: [LinkWand says yes]
+12-31 09:16:11.456  6606  6627 I E2E     : - switched off on the PC
+12-31 09:16:11.624   813   813 D TileServices: Couldn't find tile for ComponentInfo{com.urujlabs.linkwand/com.urujlabs.linkwand.app.ToPcTile}
+12-31 09:16:11.624   813   813 D TileServices: Couldn't find tile for ComponentInfo{com.urujlabs.linkwand/com.urujlabs.linkwand.app.FromPcTile}
+12-31 09:16:11.624   813   813 D TileServices: Couldn't find tile for ComponentInfo{com.urujlabs.linkwand/com.urujlabs.linkwand.app.ClipTile}
+12-31 09:16:13.527   505   985 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10175
+12-31 09:16:13.570   505   985 D ContentCapturePerUserService: Notified activity assist data for activity: Token{22178c ActivityRecord{3f8ded5 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity} t9}} without a session Id
+12-31 09:16:13.655   505  1777 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@18ae174, mPriority=0}
+12-31 09:16:13.655   505  1777 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@c8b869d, mPriority=0}
+12-31 09:16:13.658   505  1777 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@315e8b8, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 09:16:20.205  6606  6627 I E2E     :   ok    nothing goes: []
+12-31 09:16:20.206   505  1777 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10175
+12-31 09:16:20.333   505   985 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@315e8b8, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 09:16:20.337   505  2266 D ContentCapturePerUserService: Notified activity assist data for activity: Token{22178c ActivityRecord{3f8ded5 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity} t9}} without a session Id
+12-31 09:16:20.343   505  2266 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@d07b004, mPriority=0}
+12-31 09:16:20.346   505  2266 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@aff59ed, mPriority=0}
+12-31 09:16:23.052  6606  6627 I E2E     :   ok    the list of copies says so
+12-31 09:16:23.466   813   813 D TileServices: Couldn't find tile for ComponentInfo{com.urujlabs.linkwand/com.urujlabs.linkwand.app.ToPcTile}
+12-31 09:16:23.467   813   813 D TileServices: Couldn't find tile for ComponentInfo{com.urujlabs.linkwand/com.urujlabs.linkwand.app.FromPcTile}
+12-31 09:16:23.467   813   813 D TileServices: Couldn't find tile for ComponentInfo{com.urujlabs.linkwand/com.urujlabs.linkwand.app.ClipTile}
+12-31 09:16:25.669   505  1771 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10175
+12-31 09:16:25.690   505  2266 D ContentCapturePerUserService: Notified activity assist data for activity: Token{22178c ActivityRecord{3f8ded5 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity} t9}} without a session Id
+12-31 09:16:25.692   505   985 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@602da0, mPriority=0}
+12-31 09:16:25.699   505  2266 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@315e8b8, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 09:16:25.726   505  1777 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@46210b8, mPriority=0}
+12-31 09:16:30.834  6606  6627 I E2E     :   ok    on again: [the PC says yes]
+12-31 09:16:30.835  6606  6627 I E2E     : - its earlier version beside it
+12-31 09:16:31.089   505   558 W ziparchive: Unable to open '/data/app/~~pdRViteTYZmLDEMMjSHutg==/com.uruj.sidekick-vTj6GzWDlU3IJWhdvPHPpA==/base.dm': No such file or directory
+12-31 09:16:31.089   505   558 I PackageDexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/~~pdRViteTYZmLDEMMjSHutg==/com.uruj.sidekick-vTj6GzWDlU3IJWhdvPHPpA==/base.apk pkg=com.uruj.sidekick isa=x86_64 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/~~pdRViteTYZmLDEMMjSHutg==/com.uruj.sidekick-vTj6GzWDlU3IJWhdvPHPpA==/oat classLoaderContext=PCL[]{}
+12-31 09:16:31.094   439  6489 V installd: DexInv: --- BEGIN '/data/app/~~pdRViteTYZmLDEMMjSHutg==/com.uruj.sidekick-vTj6GzWDlU3IJWhdvPHPpA==/base.apk' ---
+12-31 09:16:31.094   439  6489 V installd: Running /apex/com.android.art/bin/dex2oat64 in=base.apk out=/data/app/~~pdRViteTYZmLDEMMjSHutg==/com.uruj.sidekick-vTj6GzWDlU3IJWhdvPHPpA==/oat/x86_64/base.odex
+12-31 09:16:31.123  7724  7724 W dex2oat64: /apex/com.android.art/bin/dex2oat64 --zip-fd=8 --zip-location=base.apk --oat-fd=9 --oat-location=/data/app/~~pdRViteTYZmLDEMMjSHutg==/com.uruj.sidekick-vTj6GzWDlU3IJWhdvPHPpA==/oat/x86_64/base.odex --input-vdex-fd=-1 --output-vdex-fd=10 --swap-fd=11 --classpath-dir=/data/app/~~pdRViteTYZmLDEMMjSHutg==/com.uruj.sidekick-vTj6GzWDlU3IJWhdvPHPpA== --class-loader-context=PCL[]{} --compact-dex-level=none --instruction-set=x86_64 --instruction-set-features=default --instruction-set-variant=x86_64 --compiler-filter=speed-profile --compilation-reason=install --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info --runtime-arg -Xtarget-sdk-version:35 --runtime-arg -Xhidden-api-policy:enabled --runtime-arg -Xms64m --runtime-arg -Xmx512m
+12-31 09:16:31.126  7724  7724 I dex2oat64: /apex/com.android.art/bin/dex2oat64 --input-vdex-fd=-1 --output-vdex-fd=10 --classpath-dir=/data/app/~~pdRViteTYZmLDEMMjSHutg==/com.uruj.sidekick-vTj6GzWDlU3IJWhdvPHPpA== --class-loader-context=PCL[]{} --compact-dex-level=none --compiler-filter=speed-profile --compilation-reason=install --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info
+12-31 09:16:31.542   439  6489 V installd: DexInv: --- END '/data/app/~~pdRViteTYZmLDEMMjSHutg==/com.uruj.sidekick-vTj6GzWDlU3IJWhdvPHPpA==/base.apk' (success) ---
+12-31 09:16:31.544   505   558 V BackupManagerService: [UserID:0] restoreAtInstall pkg=com.uruj.sidekick token=4 restoreSet=0
+12-31 09:16:31.545   505   558 I AppsFilter: interaction: PackageSetting{bae342 com.urujlabs.thumbolt.pairtest/10175} -> PackageSetting{afb04af com.uruj.sidekick/10177} BLOCKED
+12-31 09:16:31.579   505   791 I SdkSandboxManager: No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10177, mPackageName='com.uruj.sidekick'}
+12-31 09:16:31.592  1019  1019 D MediaPlayerList: Name of package changed: com.uruj.sidekick
+12-31 09:16:31.623  6606  6627 I E2E     :         Success
+12-31 09:16:31.674  6073  7741 I ProximityAuth: [RecentAppsMediator] Package added: (user=UserHandle{0}) com.uruj.sidekick
+12-31 09:16:31.677   505   505 I AppsFilter: interaction: PackageSetting{bae342 com.urujlabs.thumbolt.pairtest/10175} -> PackageSetting{4b90e13 com.uruj.sidekick/10177} BLOCKED
+12-31 09:16:31.678  6073  7742 I FontLog : Package com.uruj.sidekick has no metadata [CONTEXT service_id=132 ]
+12-31 09:16:31.680  1056  1056 D CarrierSvcBindHelper: onPackageAdded: com.uruj.sidekick
+12-31 09:16:31.688  1019  1019 D MediaPlayerList: Name of package changed: com.uruj.sidekick
+12-31 09:16:31.690  1056  1056 D ImsResolver: maybeAddedImsService, packageName: com.uruj.sidekick
+12-31 09:16:31.698  6158  7759 I BlockstoreStorage: Clearing Blockstore Data for package com.uruj.sidekick [CONTEXT service_id=258 ]
+12-31 09:16:31.700   505   555 E VerityUtils: Failed to measure fs-verity, errno 1: /data/app/~~pdRViteTYZmLDEMMjSHutg==/com.uruj.sidekick-vTj6GzWDlU3IJWhdvPHPpA==/base.apk
+12-31 09:16:31.705   505  1699 W BackupTransportManager: Package com.uruj.sidekick enabled setting: 0
+12-31 09:16:31.734  1056  1056 D CarrierSvcBindHelper: onPackageModified: com.uruj.sidekick
+12-31 09:16:31.735  1056  1056 D ImsResolver: maybeAddedImsService, packageName: com.uruj.sidekick
+12-31 09:16:31.823   505  2774 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10175
+12-31 09:16:31.981   505   522 D ContentCapturePerUserService: Notified activity assist data for activity: Token{22178c ActivityRecord{3f8ded5 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity} t9}} without a session Id
+12-31 09:16:31.982   505   867 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@315e8b8, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 09:16:31.985   505   867 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@c455514, mPriority=0}
+12-31 09:16:32.001   505   522 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@2acae80, mPriority=0}
+12-31 09:16:32.156  1675  1675 I AiAiEcho: EchoSearch: AppFetcherImpl is initialized with [21] apps [time=6, reason=com.uruj.sidekick is added]
+12-31 09:16:36.565  6606  6627 I E2E     :   ok    copies go on, once: [with both of them here]
+12-31 09:16:36.591   505   558 I AppsFilter: interaction: PackageSetting{a78a21b com.urujlabs.thumbolt.pairtest/10175} -> PackageSetting{2a36fb8 com.uruj.sidekick/10177} BLOCKED
+12-31 09:16:36.592   505   535 I ActivityManager: Force stopping com.uruj.sidekick appid=10177 user=-1: deletePackageX
+12-31 09:16:36.723   505   558 I ActivityManager: Force stopping com.uruj.sidekick appid=10177 user=0: pkg removed
+12-31 09:16:36.779   505   744 W WifiService: Couldn't get PackageInfo for package:com.uruj.sidekick
+12-31 09:16:36.779   505   744 D WifiService: Remove settings for package:com.uruj.sidekick
+12-31 09:16:36.779   505   744 D WifiConfigManager: Remove all networks for app ApplicationInfo{486ec3d com.uruj.sidekick}
+12-31 09:16:36.782   505   614 V StorageManagerService: Package com.uruj.sidekick does not have legacy storage
+12-31 09:16:36.792   505   592 I RollbackManager: broadcast=ACTION_PACKAGE_FULLY_REMOVED pkg=com.uruj.sidekick
+12-31 09:16:36.800   505   744 I PasspointManager: No app ops listener found for com.uruj.sidekick
+12-31 09:16:36.804   505   744 W WifiService: Couldn't get PackageInfo for package:com.uruj.sidekick
+12-31 09:16:36.804   505   744 D WifiService: Remove settings for package:com.uruj.sidekick
+12-31 09:16:36.804   505   744 D WifiConfigManager: Remove all networks for app ApplicationInfo{9a4db92 com.uruj.sidekick}
+12-31 09:16:36.835   505   744 I PasspointManager: No app ops listener found for com.uruj.sidekick
+12-31 09:16:36.839  6158  7811 I BlockstoreStorage: Clearing all the Blockstore Data for package com.uruj.sidekick [CONTEXT service_id=258 ]
+12-31 09:16:36.841  1056  1056 D CarrierSvcBindHelper: onPackageRemoved: com.uruj.sidekick
+12-31 09:16:36.844  6073  7747 I ProximityAuth: [RecentAppsMediator] Package removed: (user=UserHandle{0}) com.uruj.sidekick
+12-31 09:16:36.876   505   505 I GameManagerService: Disabling downscale for com.uruj.sidekick
+12-31 09:16:36.904   505   505 I Telecom : CarModeTracker: Package com.uruj.sidekick is not tracked.: SSH.oR@AjU
+12-31 09:16:36.919   505   505 I ConditionProviders: Disallowing condition provider com.uruj.sidekick (userSet: true)
+12-31 09:16:36.989  6158  7780 I Icing   : doRemovePackageData com.uruj.sidekick
+12-31 09:16:37.110  6158  7740 W SQLiteLog: (28) double-quoted string literal: "com.uruj.sidekick"
+12-31 09:16:37.234   505   806 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10175
+12-31 09:16:37.318   505  2266 D ContentCapturePerUserService: Notified activity assist data for activity: Token{22178c ActivityRecord{3f8ded5 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity} t9}} without a session Id
+12-31 09:16:37.319   505  2266 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@54e417d, mPriority=0}
+12-31 09:16:37.344  1094  1094 D Launcher.Model: package removed received com.uruj.sidekick
+12-31 09:16:37.344  1094  1136 D PackageUpdatedTask: Removing app iconcom.uruj.sidekick
+12-31 09:16:37.355   505   867 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@315e8b8, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 09:16:37.366   505   806 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@77279d7, mPriority=0}
+12-31 09:16:37.424  1094  1136 D ModelWriter: removing items from db . Reason: [removed because the corresponding package or component is removed. mOp=3 removedPackages=[com.uruj.sidekick] removedComponents=[]]
+12-31 09:16:38.145  4929  4929 D PersistedStoragePackageUninstalledReceiver: Received android.intent.action.PACKAGE_FULLY_REMOVED for com.uruj.sidekick for u0
+12-31 09:16:38.195  1668  2377 D MediaProvider: Deleted 0 Android/media items belonging to com.uruj.sidekick on /data/user/0/com.google.android.providers.media.module/databases/external.db
+12-31 09:16:38.199  1668  2377 D MediaGrants: Removed 0 media_grants for com.uruj.sidekick. Reason: Package orphaned
+12-31 09:16:42.925  6606  6627 I E2E     :   ok    what the earlier one brought from the PC doesn't go back: []
+12-31 09:16:42.925  6606  6627 I E2E     : - LinkWand goes away in the middle
+12-31 09:16:42.984   505  2792 I ActivityManager: Force stopping com.urujlabs.linkwand appid=10176 user=0: from pid 7861
+12-31 09:16:42.984   505  2792 I ActivityManager: Killing 7027:com.urujlabs.linkwand/u0a176 (adj 200): stop com.urujlabs.linkwand due to from pid 7861
+12-31 09:16:42.987   505  2792 W ActivityTaskManager: Force removing ActivityRecord{f783cf9 u0 com.urujlabs.linkwand/.ui.MainActivity} t10 f}}: app died, no saved state
+12-31 09:16:42.988   505  2792 W InputManager-JNI: Input channel object '4da3d49 com.urujlabs.linkwand/com.urujlabs.linkwand.ui.MainActivity (client)' was disposed without first being removed with the input manager!
+12-31 09:16:42.993   505   534 W UsageStatsService: Unexpected activity event reported! (com.urujlabs.linkwand/com.urujlabs.linkwand.ui.MainActivity event : 23 instanceId : 80824256)
+12-31 09:16:43.011   505  1145 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.OtherActivity (has extras)} from uid 10175
+12-31 09:16:43.062   505   764 V ActivityManager: Got obituary of 7027:com.urujlabs.linkwand
+12-31 09:16:43.075   505   764 D CoreBackPreview: Window{65ba16f u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.OtherActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@4cc1305, mPriority=0}
+12-31 09:16:43.125  1056  1056 D CarrierSvcBindHelper: onHandleForceStop: [com.urujlabs.linkwand]
+12-31 09:16:43.301   505   524 I ActivityTaskManager: Displayed com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.OtherActivity: +284ms
+12-31 09:16:44.140   505   522 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@a28c30a, mPriority=0}
+12-31 09:16:44.140   505   522 D CoreBackPreview: Window{65ba16f u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.OtherActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@284477b, mPriority=0}
+12-31 09:16:44.152   505   985 D CoreBackPreview: Window{65ba16f u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.OtherActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@785e057, mPriority=0}
+12-31 09:16:44.707   505   536 I ActivityManager: Start proc 7871:com.urujlabs.linkwand/u0a176 for content provider {com.urujlabs.linkwand/com.urujlabs.linkwand.app.Bridge}
+12-31 09:16:44.733  7871  7871 I ujlabs.linkwand: Using CollectorTypeCC GC.
+12-31 09:16:44.734  7871  7871 W ujlabs.linkwand: Unexpected CPU variant for x86: x86_64.
+12-31 09:16:44.734  7871  7871 W ujlabs.linkwand: Known variants: atom, sandybridge, silvermont, kabylake, default
+12-31 09:16:44.761  7871  7871 D nativeloader: Configuring classloader-namespace for other apk /data/app/~~HMfefO3NESCbdbkiWcx5Dw==/com.urujlabs.linkwand-7SgRjrLydidlRMdUd5auGg==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~HMfefO3NESCbdbkiWcx5Dw==/com.urujlabs.linkwand-7SgRjrLydidlRMdUd5auGg==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.urujlabs.linkwand
+12-31 09:16:44.805  7871  7871 V GraphicsEnvironment: ANGLE Developer option for 'com.urujlabs.linkwand' set to: 'default'
+12-31 09:16:44.805  7871  7871 V GraphicsEnvironment: ANGLE GameManagerService for com.urujlabs.linkwand: false
+12-31 09:16:44.844   505  2792 I ActivityManager: Force stopping com.urujlabs.linkwand appid=10176 user=0: from pid 7890
+12-31 09:16:44.845   505  2792 I ActivityManager: Killing 7871:com.urujlabs.linkwand/u0a176 (adj 200): stop com.urujlabs.linkwand due to from pid 7890
+12-31 09:16:44.859  1056  1056 D CarrierSvcBindHelper: onHandleForceStop: [com.urujlabs.linkwand]
+12-31 09:16:44.869   505   522 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.OtherActivity (has extras)} from uid 10175
+12-31 09:16:44.903   505  2792 V ActivityManager: Got obituary of 7871:com.urujlabs.linkwand
+12-31 09:16:44.942   505   536 I ActivityManager: Start proc 7895:com.urujlabs.linkwand/u0a176 for content provider {com.urujlabs.linkwand/com.urujlabs.linkwand.app.Bridge}
+12-31 09:16:44.967  7895  7895 I ujlabs.linkwand: Using CollectorTypeCC GC.
+12-31 09:16:44.967  7895  7895 W ujlabs.linkwand: Unexpected CPU variant for x86: x86_64.
+12-31 09:16:44.967  7895  7895 W ujlabs.linkwand: Known variants: atom, sandybridge, silvermont, kabylake, default
+12-31 09:16:45.064  7895  7895 D nativeloader: Configuring classloader-namespace for other apk /data/app/~~HMfefO3NESCbdbkiWcx5Dw==/com.urujlabs.linkwand-7SgRjrLydidlRMdUd5auGg==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~HMfefO3NESCbdbkiWcx5Dw==/com.urujlabs.linkwand-7SgRjrLydidlRMdUd5auGg==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.urujlabs.linkwand
+12-31 09:16:45.078  7895  7895 V GraphicsEnvironment: ANGLE Developer option for 'com.urujlabs.linkwand' set to: 'default'
+12-31 09:16:45.078  7895  7895 V GraphicsEnvironment: ANGLE GameManagerService for com.urujlabs.linkwand: false
+12-31 09:16:46.649   505  1146 I ActivityManager: Force stopping com.urujlabs.linkwand appid=10176 user=0: from pid 7918
+12-31 09:16:46.658   505  1146 I ActivityManager: Killing 7895:com.urujlabs.linkwand/u0a176 (adj 200): stop com.urujlabs.linkwand due to from pid 7918
+12-31 09:16:46.668  1056  1056 D CarrierSvcBindHelper: onHandleForceStop: [com.urujlabs.linkwand]
+12-31 09:16:46.688   505  2784 V ActivityManager: Got obituary of 7895:com.urujlabs.linkwand
+12-31 09:16:46.714   505  1145 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.OtherActivity (has extras)} from uid 10175
+12-31 09:16:48.431   505   536 I ActivityManager: Start proc 7933:com.urujlabs.linkwand/u0a176 for content provider {com.urujlabs.linkwand/com.urujlabs.linkwand.app.Bridge}
+12-31 09:16:48.441  7933  7933 I ujlabs.linkwand: Using CollectorTypeCC GC.
+12-31 09:16:48.441  7933  7933 W ujlabs.linkwand: Unexpected CPU variant for x86: x86_64.
+12-31 09:16:48.441  7933  7933 W ujlabs.linkwand: Known variants: atom, sandybridge, silvermont, kabylake, default
+12-31 09:16:48.500   505  2784 I ActivityManager: Force stopping com.urujlabs.linkwand appid=10176 user=0: from pid 7952
+12-31 09:16:48.501   505  2784 I ActivityManager: Killing 7933:com.urujlabs.linkwand/u0a176 (adj 200): stop com.urujlabs.linkwand due to from pid 7952
+12-31 09:16:48.501   505  2784 W ActivityManager: Unable to launch app com.urujlabs.linkwand/10176 for provider com.urujlabs.linkwand.bridge: launching app became null
+12-31 09:16:48.515  1056  1056 D CarrierSvcBindHelper: onHandleForceStop: [com.urujlabs.linkwand]
+12-31 09:16:48.515   505   536 I ActivityManager: Start proc 7956:com.urujlabs.linkwand/u0a176 for restart com.urujlabs.linkwand
+12-31 09:16:48.518   505   806 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.OtherActivity (has extras)} from uid 10175
+12-31 09:16:48.531  6653  7870 E ActivityThread: Failed to find provider info for com.urujlabs.linkwand.bridge
+12-31 09:16:48.539  7956  7956 I ujlabs.linkwand: Using CollectorTypeCC GC.
+12-31 09:16:48.540  7956  7956 W ujlabs.linkwand: Unexpected CPU variant for x86: x86_64.
+12-31 09:16:48.540  7956  7956 W ujlabs.linkwand: Known variants: atom, sandybridge, silvermont, kabylake, default
+12-31 09:16:48.540   505  1145 W ActivityManager: Spurious death for ProcessRecord{697a96a 7956:com.urujlabs.linkwand/u0a176}, curProc for 7933: null
+12-31 09:16:48.608  7956  7956 D nativeloader: Configuring classloader-namespace for other apk /data/app/~~HMfefO3NESCbdbkiWcx5Dw==/com.urujlabs.linkwand-7SgRjrLydidlRMdUd5auGg==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~HMfefO3NESCbdbkiWcx5Dw==/com.urujlabs.linkwand-7SgRjrLydidlRMdUd5auGg==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.urujlabs.linkwand
+12-31 09:16:48.613  7956  7956 V GraphicsEnvironment: ANGLE Developer option for 'com.urujlabs.linkwand' set to: 'default'
+12-31 09:16:48.614  7956  7956 V GraphicsEnvironment: ANGLE GameManagerService for com.urujlabs.linkwand: false
+12-31 09:16:50.278   505  2788 I ActivityManager: Force stopping com.urujlabs.linkwand appid=10176 user=0: from pid 7989
+12-31 09:16:50.279   505  2788 I ActivityManager: Killing 7956:com.urujlabs.linkwand/u0a176 (adj 200): stop com.urujlabs.linkwand due to from pid 7989
+12-31 09:16:50.288  1056  1056 D CarrierSvcBindHelper: onHandleForceStop: [com.urujlabs.linkwand]
+12-31 09:16:50.292   505  2795 V ActivityManager: Got obituary of 7956:com.urujlabs.linkwand
+12-31 09:16:53.269   505   536 I ActivityManager: Start proc 7994:com.urujlabs.linkwand/u0a176 for content provider {com.urujlabs.linkwand/com.urujlabs.linkwand.app.Bridge}
+12-31 09:16:53.277  7994  7994 I ujlabs.linkwand: Using CollectorTypeCC GC.
+12-31 09:16:53.278  7994  7994 W ujlabs.linkwand: Unexpected CPU variant for x86: x86_64.
+12-31 09:16:53.278  7994  7994 W ujlabs.linkwand: Known variants: atom, sandybridge, silvermont, kabylake, default
+12-31 09:16:53.364  7994  7994 D nativeloader: Configuring classloader-namespace for other apk /data/app/~~HMfefO3NESCbdbkiWcx5Dw==/com.urujlabs.linkwand-7SgRjrLydidlRMdUd5auGg==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~HMfefO3NESCbdbkiWcx5Dw==/com.urujlabs.linkwand-7SgRjrLydidlRMdUd5auGg==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.urujlabs.linkwand
+12-31 09:16:53.369  7994  7994 V GraphicsEnvironment: ANGLE Developer option for 'com.urujlabs.linkwand' set to: 'default'
+12-31 09:16:53.369  7994  7994 V GraphicsEnvironment: ANGLE GameManagerService for com.urujlabs.linkwand: false
+12-31 09:16:54.387  6606  6627 I E2E     :   ok    the keyboard keeps running
+12-31 09:16:54.511   505   535 I ActivityManager: Force stopping com.urujlabs.linkwand appid=10176 user=-1: installPackageLI
+12-31 09:16:54.511   505   535 I ActivityManager: Killing 7994:com.urujlabs.linkwand/u0a176 (adj 200): stop com.urujlabs.linkwand due to installPackageLI
+12-31 09:16:54.515   505   558 I PackageManager: Update package com.urujlabs.linkwand code path from /data/app/~~HMfefO3NESCbdbkiWcx5Dw==/com.urujlabs.linkwand-7SgRjrLydidlRMdUd5auGg== to /data/app/~~Tizlw7Xcn0RhRSOF7_QX-A==/com.urujlabs.linkwand-oDjrgp-BpDZy1pAQuG5ztg==; Retain data and using new
+12-31 09:16:54.552   505  2604 V ActivityManager: Got obituary of 7994:com.urujlabs.linkwand
+12-31 09:16:54.570   505   558 W ziparchive: Unable to open '/data/app/~~Tizlw7Xcn0RhRSOF7_QX-A==/com.urujlabs.linkwand-oDjrgp-BpDZy1pAQuG5ztg==/base.dm': No such file or directory
+12-31 09:16:54.571   505   558 I PackageDexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/~~Tizlw7Xcn0RhRSOF7_QX-A==/com.urujlabs.linkwand-oDjrgp-BpDZy1pAQuG5ztg==/base.apk pkg=com.urujlabs.linkwand isa=x86_64 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/~~Tizlw7Xcn0RhRSOF7_QX-A==/com.urujlabs.linkwand-oDjrgp-BpDZy1pAQuG5ztg==/oat classLoaderContext=PCL[]{}
+12-31 09:16:54.574   439  6489 V installd: DexInv: --- BEGIN '/data/app/~~Tizlw7Xcn0RhRSOF7_QX-A==/com.urujlabs.linkwand-oDjrgp-BpDZy1pAQuG5ztg==/base.apk' ---
+12-31 09:16:54.574   439  6489 V installd: Running /apex/com.android.art/bin/dex2oat64 in=base.apk out=/data/app/~~Tizlw7Xcn0RhRSOF7_QX-A==/com.urujlabs.linkwand-oDjrgp-BpDZy1pAQuG5ztg==/oat/x86_64/base.odex
+12-31 09:16:54.619  8032  8032 W dex2oat64: /apex/com.android.art/bin/dex2oat64 --zip-fd=8 --zip-location=base.apk --oat-fd=9 --oat-location=/data/app/~~Tizlw7Xcn0RhRSOF7_QX-A==/com.urujlabs.linkwand-oDjrgp-BpDZy1pAQuG5ztg==/oat/x86_64/base.odex --input-vdex-fd=-1 --output-vdex-fd=10 --swap-fd=11 --classpath-dir=/data/app/~~Tizlw7Xcn0RhRSOF7_QX-A==/com.urujlabs.linkwand-oDjrgp-BpDZy1pAQuG5ztg== --class-loader-context=PCL[]{} --compact-dex-level=none --instruction-set=x86_64 --instruction-set-features=default --instruction-set-variant=x86_64 --compiler-filter=speed-profile --compilation-reason=install --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info --runtime-arg -Xtarget-sdk-version:35 --runtime-arg -Xhidden-api-policy:enabled --runtime-arg -Xms64m --runtime-arg -Xmx512m
+12-31 09:16:54.619  8032  8032 I dex2oat64: /apex/com.android.art/bin/dex2oat64 --input-vdex-fd=-1 --output-vdex-fd=10 --classpath-dir=/data/app/~~Tizlw7Xcn0RhRSOF7_QX-A==/com.urujlabs.linkwand-oDjrgp-BpDZy1pAQuG5ztg== --class-loader-context=PCL[]{} --compact-dex-level=none --compiler-filter=speed-profile --compilation-reason=install --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info
+12-31 09:16:54.955   439  6489 V installd: DexInv: --- END '/data/app/~~Tizlw7Xcn0RhRSOF7_QX-A==/com.urujlabs.linkwand-oDjrgp-BpDZy1pAQuG5ztg==/base.apk' (success) ---
+12-31 09:16:54.987   505   558 I ActivityManager: Force stopping com.urujlabs.linkwand appid=10176 user=0: pkg removed
+12-31 09:16:55.032  6606  6627 I E2E     :         Success
+12-31 09:16:55.045  1019  1019 D MediaPlayerList: Name of package changed: com.urujlabs.linkwand
+12-31 09:16:55.048   505   791 I SdkSandboxManager: No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10176, mPackageName='com.urujlabs.linkwand'}
+12-31 09:16:55.049   505  2784 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.OtherActivity (has extras)} from uid 10175
+12-31 09:16:55.052   505   791 I SdkSandboxManager: No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10176, mPackageName='com.urujlabs.linkwand'}
+12-31 09:16:55.061   505   505 I Telecom : CarModeTracker: Package com.urujlabs.linkwand is not tracked.: SSH.oR@Ajg
+12-31 09:16:55.074   505   536 I ActivityManager: Start proc 8046:com.urujlabs.linkwand/u0a176 for broadcast {com.urujlabs.linkwand/com.urujlabs.linkwand.app.Boot}
+12-31 09:16:55.076  8046  8046 I ujlabs.linkwand: Using CollectorTypeCC GC.
+12-31 09:16:55.077  8046  8046 W ujlabs.linkwand: Unexpected CPU variant for x86: x86_64.
+12-31 09:16:55.077  8046  8046 W ujlabs.linkwand: Known variants: atom, sandybridge, silvermont, kabylake, default
+12-31 09:16:55.091   505   505 W AlarmManager: Package com.urujlabs.linkwand, uid 10176 lost permission to set exact alarms!
+12-31 09:16:55.102   505   555 E VerityUtils: Failed to measure fs-verity, errno 1: /data/app/~~Tizlw7Xcn0RhRSOF7_QX-A==/com.urujlabs.linkwand-oDjrgp-BpDZy1pAQuG5ztg==/base.apk
+12-31 09:16:55.105  1056  1056 D CarrierSvcBindHelper: onPackageUpdateFinished: com.urujlabs.linkwand
+12-31 09:16:55.105  1056  1056 D CarrierSvcBindHelper: onPackageModified: com.urujlabs.linkwand
+12-31 09:16:55.109  1056  1056 D ImsResolver: maybeAddedImsService, packageName: com.urujlabs.linkwand
+12-31 09:16:55.131  6158  8077 W SQLiteLog: (28) double-quoted string literal: "com.urujlabs.linkwand"
+12-31 09:16:55.146   505   555 E VerityUtils: Failed to measure fs-verity, errno 1: /data/app/~~Tizlw7Xcn0RhRSOF7_QX-A==/com.urujlabs.linkwand-oDjrgp-BpDZy1pAQuG5ztg==/base.apk
+12-31 09:16:55.147  6073  7817 I ProximityAuth: [RecentAppsMediator] Package added: (user=UserHandle{0}) com.urujlabs.linkwand
+12-31 09:16:55.196  8046  8046 D nativeloader: Configuring classloader-namespace for other apk /data/app/~~Tizlw7Xcn0RhRSOF7_QX-A==/com.urujlabs.linkwand-oDjrgp-BpDZy1pAQuG5ztg==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~Tizlw7Xcn0RhRSOF7_QX-A==/com.urujlabs.linkwand-oDjrgp-BpDZy1pAQuG5ztg==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.urujlabs.linkwand
+12-31 09:16:55.226  6073  8069 I FontLog : Package com.urujlabs.linkwand has no metadata [CONTEXT service_id=132 ]
+12-31 09:16:55.315  8046  8046 V GraphicsEnvironment: ANGLE Developer option for 'com.urujlabs.linkwand' set to: 'default'
+12-31 09:16:55.321  8046  8046 V GraphicsEnvironment: ANGLE GameManagerService for com.urujlabs.linkwand: false
+12-31 09:16:55.712   505   985 I ActivityManager: Background started FGS: Allowed [callingPackage: com.urujlabs.linkwand; callingUid: 10176; uidState: RCVR; intent: Intent { cmp=com.urujlabs.linkwand/.app.LinkService }; code:PACKAGE_REPLACED; tempAllowListReason:<broadcast:1000:android.intent.action.MY_PACKAGE_REPLACED,reason:,reasonCode:PACKAGE_REPLACED,duration:20000,callingUid:1000>; targetSdkVersion:35; callerTargetSdkVersion:35; startForegroundCount:0; bindFromPackage:null]
+12-31 09:16:55.734   505   985 W ActivityManager: Foreground service started from background can not have location/camera/microphone access: service com.urujlabs.linkwand/.app.LinkService
+12-31 09:16:56.046   813   813 D TileServices: Couldn't find tile for ComponentInfo{com.urujlabs.linkwand/com.urujlabs.linkwand.app.ToPcTile}
+12-31 09:16:56.046   813   813 D TileServices: Couldn't find tile for ComponentInfo{com.urujlabs.linkwand/com.urujlabs.linkwand.app.FromPcTile}
+12-31 09:16:56.046   813   813 D TileServices: Couldn't find tile for ComponentInfo{com.urujlabs.linkwand/com.urujlabs.linkwand.app.ClipTile}
+12-31 09:16:56.684   505  2800 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.OtherActivity (has extras)} from uid 10175
+12-31 09:16:58.323   505   868 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.OtherActivity (has extras)} from uid 10175
+12-31 09:17:03.101  6606  6627 I E2E     :   ok    also while it is updated
+12-31 09:17:03.102   505   868 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 pkg=com.urujlabs.linkwand cmp=com.urujlabs.linkwand/.ui.MainActivity} from uid 10175
+12-31 09:17:03.250   505  2780 D CoreBackPreview: Window{eb0cfc5 u0 Splash Screen com.urujlabs.linkwand}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@c07d04b, mPriority=0}
+12-31 09:17:03.326   505  2780 D CoreBackPreview: Window{64750d4 u0 com.urujlabs.linkwand/com.urujlabs.linkwand.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@be3c572, mPriority=0}
+12-31 09:17:03.630  6606  6627 I E2E     :   ok    LinkWand finds the PC again
+12-31 09:17:04.382   505   527 W ActivityTaskManager: Activity top resumed state loss timeout for ActivityRecord{8eed910 u0 com.urujlabs.linkwand/.ui.MainActivity} t11}
+12-31 09:17:05.363   505  2780 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10175
+12-31 09:17:05.375   505  2800 W InputManager-JNI: Input channel object 'eb0cfc5 Splash Screen com.urujlabs.linkwand (client)' was disposed without first being removed with the input manager!
+12-31 09:17:05.605   505  2800 D CoreBackPreview: Window{65ba16f u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.OtherActivity}: Setting back callback null
+12-31 09:17:05.618   505   764 W InputManager-JNI: Input channel object '65ba16f com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.OtherActivity (client)' was disposed without first being removed with the input manager!
+12-31 09:17:05.802   505   985 D ContentCapturePerUserService: Notified activity assist data for activity: Token{22178c ActivityRecord{3f8ded5 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity} t9}} without a session Id
+12-31 09:17:05.910   505  2800 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@315e8b8, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 09:17:05.957   505   764 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@3c74252, mPriority=0}
+12-31 09:17:10.728  6606  6627 I E2E     :   ok    and copies go: [back in business]
+12-31 09:17:10.729  6606  6627 I E2E     : - removed
+12-31 09:17:10.751   505   535 I ActivityManager: Force stopping com.urujlabs.linkwand appid=10176 user=-1: deletePackageX
+12-31 09:17:10.752   505   535 I ActivityManager: Killing 8046:com.urujlabs.linkwand/u0a176 (adj 50): stop com.urujlabs.linkwand due to deletePackageX
+12-31 09:17:10.800   505  1748 I WindowManager: WIN DEATH: Window{64750d4 u0 com.urujlabs.linkwand/com.urujlabs.linkwand.ui.MainActivity}
+12-31 09:17:10.800   505  1748 W InputManager-JNI: Input channel object '64750d4 com.urujlabs.linkwand/com.urujlabs.linkwand.ui.MainActivity (client)' was disposed without first being removed with the input manager!
+12-31 09:17:10.842   505   535 W ActivityTaskManager: Force removing ActivityRecord{8eed910 u0 com.urujlabs.linkwand/.ui.MainActivity} t11 f}}: app died, no saved state
+12-31 09:17:10.850   505   985 V ActivityManager: Got obituary of 8046:com.urujlabs.linkwand
+12-31 09:17:10.852   505   534 W UsageStatsService: Unexpected activity event reported! (com.urujlabs.linkwand/com.urujlabs.linkwand.ui.MainActivity event : 23 instanceId : 8714707)
+12-31 09:17:10.854   505   535 W ActivityManager: java.lang.SecurityException: Caller com.urujlabs.linkwand:10176 cannot post for pkg com.urujlabs.linkwand in user 0
+12-31 09:17:10.872   505   558 I ActivityManager: Force stopping com.urujlabs.linkwand appid=10176 user=0: pkg removed
+12-31 09:17:10.937   505   744 W WifiService: Couldn't get PackageInfo for package:com.urujlabs.linkwand
+12-31 09:17:10.937   505   744 D WifiService: Remove settings for package:com.urujlabs.linkwand
+12-31 09:17:10.937   505   744 D WifiConfigManager: Remove all networks for app ApplicationInfo{7435d4f com.urujlabs.linkwand}
+12-31 09:17:10.949   505   614 V StorageManagerService: Package com.urujlabs.linkwand does not have legacy storage
+12-31 09:17:10.952   505  2784 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10175
+12-31 09:17:10.980   505   744 I PasspointManager: No app ops listener found for com.urujlabs.linkwand
+12-31 09:17:10.981   505   744 W WifiService: Couldn't get PackageInfo for package:com.urujlabs.linkwand
+12-31 09:17:10.981   505   744 D WifiService: Remove settings for package:com.urujlabs.linkwand
+12-31 09:17:10.981   505   744 D WifiConfigManager: Remove all networks for app ApplicationInfo{862f037 com.urujlabs.linkwand}
+12-31 09:17:10.989   505   744 I PasspointManager: No app ops listener found for com.urujlabs.linkwand
+12-31 09:17:10.993   505   592 I RollbackManager: broadcast=ACTION_PACKAGE_FULLY_REMOVED pkg=com.urujlabs.linkwand
+12-31 09:17:11.006   505   505 I GameManagerService: Disabling downscale for com.urujlabs.linkwand
+12-31 09:17:11.041   505  1746 D ContentCapturePerUserService: Notified activity assist data for activity: Token{22178c ActivityRecord{3f8ded5 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity} t9}} without a session Id
+12-31 09:17:11.046   505  1746 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@7b0f2b, mPriority=0}
+12-31 09:17:11.046   505  1746 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@946bf88, mPriority=0}
+12-31 09:17:11.046   505   505 I Telecom : CarModeTracker: Package com.urujlabs.linkwand is not tracked.: SSH.oR@AkU
+12-31 09:17:11.071   505   505 I ConditionProviders: Disallowing condition provider com.urujlabs.linkwand (userSet: true)
+12-31 09:17:11.073  6073  8177 I ProximityAuth: [RecentAppsMediator] Package removed: (user=UserHandle{0}) com.urujlabs.linkwand
+12-31 09:17:11.085   505  2780 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@315e8b8, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 09:17:11.085  1056  1056 D CarrierSvcBindHelper: onPackageRemoved: com.urujlabs.linkwand
+12-31 09:17:11.115  6158  8180 I BlockstoreStorage: Clearing all the Blockstore Data for package com.urujlabs.linkwand [CONTEXT service_id=258 ]
+12-31 09:17:11.141  6158  8189 W SQLiteLog: (28) double-quoted string literal: "com.urujlabs.linkwand"
+12-31 09:17:11.145  6158  8199 I Icing   : doRemovePackageData com.urujlabs.linkwand
+12-31 09:17:11.594  1094  1094 D Launcher.Model: package removed received com.urujlabs.linkwand
+12-31 09:17:11.595  1094  1136 D PackageUpdatedTask: Removing app iconcom.urujlabs.linkwand
+12-31 09:17:11.628  1094  1136 D ModelWriter: removing items from db . Reason: [removed because the corresponding package or component is removed. mOp=3 removedPackages=[com.urujlabs.linkwand] removedComponents=[]]
+12-31 09:17:11.671  4929  4929 D PersistedStoragePackageUninstalledReceiver: Received android.intent.action.PACKAGE_FULLY_REMOVED for com.urujlabs.linkwand for u0
+12-31 09:17:11.696  1668  2377 D MediaProvider: Deleted 0 Android/media items belonging to com.urujlabs.linkwand on /data/user/0/com.google.android.providers.media.module/databases/external.db
+12-31 09:17:11.696  1668  2377 D MediaGrants: Removed 0 media_grants for com.urujlabs.linkwand. Reason: Package orphaned
+12-31 09:17:14.164  6606  6627 I E2E     :   ok    copying is just copying
+12-31 09:17:14.165   505   985 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10175
+12-31 09:17:14.229   505  1146 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@315e8b8, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 09:17:14.243   505  2784 D ContentCapturePerUserService: Notified activity assist data for activity: Token{22178c ActivityRecord{3f8ded5 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity} t9}} without a session Id
+12-31 09:17:14.258   505  2784 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@1c70547, mPriority=0}
+12-31 09:17:14.326   505   985 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@239d0e0, mPriority=0}
+12-31 09:17:17.239  6606  6627 I E2E     :   ok    and its switch is gone from the menu
+12-31 09:17:17.640  6606  6627 I E2E     : - a false one
+12-31 09:17:17.678   505   558 W ziparchive: Unable to open '/data/app/~~MDyHYpqdUiBAYWoxcZ8HWQ==/com.urujlabs.linkwand-G7EQgoZIX0xBkiBta5_f9A==/base.dm': No such file or directory
+12-31 09:17:17.678   505   558 I PackageDexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/~~MDyHYpqdUiBAYWoxcZ8HWQ==/com.urujlabs.linkwand-G7EQgoZIX0xBkiBta5_f9A==/base.apk pkg=com.urujlabs.linkwand isa=x86_64 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/~~MDyHYpqdUiBAYWoxcZ8HWQ==/com.urujlabs.linkwand-G7EQgoZIX0xBkiBta5_f9A==/oat classLoaderContext=PCL[]{}
+12-31 09:17:17.679   439   450 V installd: DexInv: --- BEGIN '/data/app/~~MDyHYpqdUiBAYWoxcZ8HWQ==/com.urujlabs.linkwand-G7EQgoZIX0xBkiBta5_f9A==/base.apk' ---
+12-31 09:17:17.679   439   450 V installd: Running /apex/com.android.art/bin/dex2oat64 in=base.apk out=/data/app/~~MDyHYpqdUiBAYWoxcZ8HWQ==/com.urujlabs.linkwand-G7EQgoZIX0xBkiBta5_f9A==/oat/x86_64/base.odex
+12-31 09:17:17.688  8228  8228 W dex2oat64: /apex/com.android.art/bin/dex2oat64 --zip-fd=8 --zip-location=base.apk --oat-fd=9 --oat-location=/data/app/~~MDyHYpqdUiBAYWoxcZ8HWQ==/com.urujlabs.linkwand-G7EQgoZIX0xBkiBta5_f9A==/oat/x86_64/base.odex --input-vdex-fd=-1 --output-vdex-fd=10 --swap-fd=11 --classpath-dir=/data/app/~~MDyHYpqdUiBAYWoxcZ8HWQ==/com.urujlabs.linkwand-G7EQgoZIX0xBkiBta5_f9A== --class-loader-context=PCL[]{} --compact-dex-level=none --instruction-set=x86_64 --instruction-set-features=default --instruction-set-variant=x86_64 --compiler-filter=speed-profile --compilation-reason=install --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info --runtime-arg -Xtarget-sdk-version:35 --runtime-arg -Xhidden-api-policy:enabled --runtime-arg -Xms64m --runtime-arg -Xmx512m
+12-31 09:17:17.688  8228  8228 I dex2oat64: /apex/com.android.art/bin/dex2oat64 --input-vdex-fd=-1 --output-vdex-fd=10 --classpath-dir=/data/app/~~MDyHYpqdUiBAYWoxcZ8HWQ==/com.urujlabs.linkwand-G7EQgoZIX0xBkiBta5_f9A== --class-loader-context=PCL[]{} --compact-dex-level=none --compiler-filter=speed-profile --compilation-reason=install --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info
+12-31 09:17:17.781   439   450 V installd: DexInv: --- END '/data/app/~~MDyHYpqdUiBAYWoxcZ8HWQ==/com.urujlabs.linkwand-G7EQgoZIX0xBkiBta5_f9A==/base.apk' (success) ---
+12-31 09:17:17.782   505   558 V BackupManagerService: [UserID:0] restoreAtInstall pkg=com.urujlabs.linkwand token=6 restoreSet=0
+12-31 09:17:17.785  6606  6627 I E2E     :         Success
+12-31 09:17:17.786   505  2266 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10175
+12-31 09:17:17.791   505   791 I SdkSandboxManager: No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10178, mPackageName='com.urujlabs.linkwand'}
+12-31 09:17:17.793  1019  1019 D MediaPlayerList: Name of package changed: com.urujlabs.linkwand
+12-31 09:17:17.803  1056  1056 D CarrierSvcBindHelper: onPackageAdded: com.urujlabs.linkwand
+12-31 09:17:17.819   505  2266 D ContentCapturePerUserService: Notified activity assist data for activity: Token{22178c ActivityRecord{3f8ded5 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity} t9}} without a session Id
+12-31 09:17:17.824  1056  1056 D ImsResolver: maybeAddedImsService, packageName: com.urujlabs.linkwand
+12-31 09:17:17.839   505  2780 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@315e8b8, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 09:17:17.853   505  2792 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@621f9f9, mPriority=0}
+12-31 09:17:17.853   505  2792 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@6377d3e, mPriority=0}
+12-31 09:17:17.870   505   555 E VerityUtils: Failed to measure fs-verity, errno 1: /data/app/~~MDyHYpqdUiBAYWoxcZ8HWQ==/com.urujlabs.linkwand-G7EQgoZIX0xBkiBta5_f9A==/base.apk
+12-31 09:17:17.882  6073  8244 I FontLog : Package com.urujlabs.linkwand has no metadata [CONTEXT service_id=132 ]
+12-31 09:17:17.884  6073  8242 I ProximityAuth: [RecentAppsMediator] Package added: (user=UserHandle{0}) com.urujlabs.linkwand
+12-31 09:17:17.916  1019  1019 D MediaPlayerList: Name of package changed: com.urujlabs.linkwand
+12-31 09:17:17.927   505  1699 W BackupTransportManager: Package com.urujlabs.linkwand enabled setting: 0
+12-31 09:17:17.929  1056  1056 D CarrierSvcBindHelper: onPackageModified: com.urujlabs.linkwand
+12-31 09:17:17.930  1056  1056 D ImsResolver: maybeAddedImsService, packageName: com.urujlabs.linkwand
+12-31 09:17:17.946  6158  8256 I BlockstoreStorage: Clearing Blockstore Data for package com.urujlabs.linkwand [CONTEXT service_id=258 ]
+12-31 09:17:18.055  1675  1675 I AiAiEcho: EchoSearch: AppFetcherImpl is initialized with [20] apps [time=2, reason=com.urujlabs.linkwand is added]
+12-31 09:17:20.929   505  1771 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10175
+12-31 09:17:20.989   505   807 D ContentCapturePerUserService: Notified activity assist data for activity: Token{22178c ActivityRecord{3f8ded5 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity} t9}} without a session Id
+12-31 09:17:20.992   505   807 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@315e8b8, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 09:17:21.030   505  1746 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@2768ca, mPriority=0}
+12-31 09:17:21.064   505  1771 D CoreBackPreview: Window{17b0e31 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@6bb4796, mPriority=0}
+12-31 09:17:23.921  6606  6627 I E2E     :   ok    an app with LinkWand's name but another signature gets no switch
+12-31 09:17:23.929  6606  6627 I E2E     :   ok    and is not even woken up
+12-31 09:17:23.929  6606  6627 I E2E     : ALL GOOD
+12-31 09:17:23.932   505   807 I ActivityManager: Force stopping com.urujlabs.thumbolt.pairtest appid=10175 user=0: finished inst
+12-31 09:17:23.932   505   807 I ActivityManager: Killing 6606:com.urujlabs.thumbolt.pairtest/u0a175 (adj 0): stop com.urujlabs.thumbolt.pairtest due to finished inst
+12-31 09:17:23.933   505   807 W ActivityTaskManager: Force removing ActivityRecord{3f8ded5 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity} t9 f}}: app died, no saved state
+12-31 09:17:23.935   505   807 W InputManager-JNI: Input channel object '17b0e31 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (client)' was disposed without first being removed with the input manager!
+12-31 09:17:23.944  6574  6574 I AndroidRuntime: VM exiting with result code 0.
+12-31 09:17:23.967   505  2780 V ActivityManager: Got obituary of 6606:com.urujlabs.thumbolt.pairtest
