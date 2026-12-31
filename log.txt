@@ -1,0 +1,33 @@
+12-31 09:12:02.855  3119  3119 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 09:12:02.887  3119  3119 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-31 09:12:02.890  1898  1981 I ActivityManager: Force stopping com.urujlabs.thumbolt.pairtest appid=10068 user=0: start instr
+12-31 09:12:02.901  1898  1915 I ActivityManager: Start proc 3129:com.urujlabs.thumbolt.pairtest/u0a68 for added application com.urujlabs.thumbolt.pairtest
+12-31 09:12:02.976  3129  3145 I E2E     : Android 28, 0.210
+12-31 09:12:03.056  1898  1915 I ActivityManager: Start proc 3167:com.urujlabs.thumbolt/u0a67 for service com.urujlabs.thumbolt/.ime.KeyboardService
+12-31 09:12:03.743  3129  3145 I E2E     : - without LinkWand
+12-31 09:12:03.744  1898  1981 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10068
+12-31 09:12:03.908  3129  3129 I E2E     : field made, again=false
+12-31 09:12:04.512  1898  1921 I ActivityManager: Displayed com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity: +606ms
+12-31 09:12:04.690  1741  1747 W SurfaceFlinger: Attempting to set client state on removed layer: Splash Screen com.urujlabs.thumbolt.pairtest#0
+12-31 09:12:04.690  1741  1747 W SurfaceFlinger: Attempting to destroy on removed layer: Splash Screen com.urujlabs.thumbolt.pairtest#0
+12-31 09:12:07.092  1898  1981 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10068
+12-31 09:12:09.337  3129  3145 I E2E     :   ok    the menu opens
+12-31 09:12:09.366  3129  3145 I E2E     :   ok    nothing about a PC in it
+12-31 09:12:09.929  1898  1981 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10068
+12-31 09:12:13.074  3129  3145 I E2E     :   ok    copying is just copying
+12-31 09:12:13.074  3129  3145 I E2E     : - LinkWand is there, no PC yet
+12-31 09:12:13.113  3129  3145 I E2E     :         Failure [INSTALL_FAILED_OLDER_SDK: Failed parse during installPackageLI: /data/app/vmdl825012342.tmp/base.apk (at Binary XML file line #7): Requires newer sdk version #29 (current version is #28)], LinkWand ?
+12-31 09:12:13.128  1898  2592 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10068
+12-31 09:12:19.261  3129  3145 I E2E     :   ok    nothing goes anywhere
+12-31 09:12:19.277  3129  3145 I E2E     :   ok    the keyboard doesn't mind
+12-31 09:12:19.278  1898  2592 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10068
+12-31 09:12:21.525  3129  3145 I E2E     :   FAIL  its switch is in the menu now, and on
+12-31 09:12:21.951  3129  3145 I E2E     : - a PC
+12-31 09:12:21.961  1898  1910 I ActivityManager: START u0 {act=android.intent.action.VIEW dat=linkwand://pair?v=1&s=9lgvGt8WMxtQM7SfuUxOvQ&f=4Od6ylA7w1qcXMvR2iU2RNxWj3WLq5cVBdEH8-k5ABM&n=Test PC flg=0x10000000 pkg=com.urujlabs.linkwand} from uid 10068
+12-31 09:12:21.962  3129  3145 I E2E     :   FAIL  broke: android.content.ActivityNotFoundException: No Activity found to handle Intent { act=android.intent.action.VIEW dat=linkwand://pair?v=1&s=9lgvGt8WMxtQM7SfuUxOvQ&f=4Od6ylA7w1qcXMvR2iU2RNxWj3WLq5cVBdEH8-k5ABM&n=Test PC flg=0x10000000 pkg=com.urujlabs.linkwand } [android.app.Instrumentation.checkStartActivityResult(Instrumentation.java:2007), android.app.Instrumentation.execStartActivity(Instrumentation.java:1673), android.app.ContextImpl.startActivity(ContextImpl.java:917), android.app.ContextImpl.startActivity(ContextImpl.java:888), com.urujlabs.thumbolt.PairTest.run(PairTest.java:153), com.urujlabs.thumbolt.PairTest.onStart(PairTest.java:86), android.app.Instrumentation$InstrumentationThread.run(Instrumentation.java:2145)]
+12-31 09:12:22.406  3129  3145 I E2E     : 2 PROBLEMS
+12-31 09:12:22.411  1898  2099 I ActivityManager: Force stopping com.urujlabs.thumbolt.pairtest appid=10068 user=0: finished inst
+12-31 09:12:22.411  1898  2099 I ActivityManager: Killing 3129:com.urujlabs.thumbolt.pairtest/u0a68 (adj 0): stop com.urujlabs.thumbolt.pairtest
+12-31 09:12:22.411  3119  3119 D AndroidRuntime: Shutting down VM
+12-31 09:12:22.411  1898  2099 W ActivityManager: Force removing ActivityRecord{560ce49 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity t6}: app died, no saved state
+12-31 09:12:22.414  1741  2252 W SurfaceFlinger: Attempting to destroy on removed layer: AppWindowToken{da9c6f token=Token{e88434e ActivityRecord{560ce49 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity t6}}}#0
