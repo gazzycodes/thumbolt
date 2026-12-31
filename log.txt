@@ -1,0 +1,305 @@
+12-31 09:13:01.465  1958  2000 I PackageManager.DexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/com.urujlabs.thumbolt-_vxQ-tCoYQ8KyPB1srh27A==/base.apk pkg=com.urujlabs.thumbolt isa=x86_64 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/com.urujlabs.thumbolt-_vxQ-tCoYQ8KyPB1srh27A==/oat classLoaderContext=PCL[]
+12-31 09:13:01.467  1792  1792 V installd: DexInv: --- BEGIN '/data/app/com.urujlabs.thumbolt-_vxQ-tCoYQ8KyPB1srh27A==/base.apk' ---
+12-31 09:13:01.475  3668  3668 I dex2oat : /apex/com.android.runtime/bin/dex2oat --input-vdex-fd=-1 --output-vdex-fd=10 --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=speed-profile --classpath-dir=/data/app/com.urujlabs.thumbolt-_vxQ-tCoYQ8KyPB1srh27A== --class-loader-context=PCL[] --generate-mini-debug-info --compact-dex-level=none --compilation-reason=install
+12-31 09:13:02.235  1792  1792 V installd: DexInv: --- END '/data/app/com.urujlabs.thumbolt-_vxQ-tCoYQ8KyPB1srh27A==/base.apk' (success) ---
+12-31 09:13:02.276  1958  3185 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.android.packageinstaller/.PackageInstalledReceiver
+12-31 09:13:02.276  1958  1988 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.android.gallery3d/.app.PackagesMonitor
+12-31 09:13:02.277  1958  1988 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-31 09:13:02.370  1958  2000 V BackupManagerService: restoreAtInstall pkg=com.urujlabs.thumbolt.pairtest token=2 restoreSet=0
+12-31 09:13:02.409  1958  1978 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt.pairtest flg=0x4000010 (has extras) } to com.android.packageinstaller/.PackageInstalledReceiver
+12-31 09:13:02.409  1958  1988 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt.pairtest flg=0x4000010 (has extras) } to com.android.gallery3d/.app.PackagesMonitor
+12-31 09:13:02.411  1958  1988 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt.pairtest flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-31 09:13:02.621  3688  3688 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 09:13:02.623  3688  3688 I AndroidRuntime: Using default boot image
+12-31 09:13:02.623  3688  3688 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:13:02.676  3688  3688 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-31 09:13:02.678  1958  3185 I ActivityManager: Force stopping com.urujlabs.thumbolt.pairtest appid=10117 user=0: start instr
+12-31 09:13:02.691  1958  1989 I ActivityManager: Start proc 3702:com.urujlabs.thumbolt.pairtest/u0a117 for added application com.urujlabs.thumbolt.pairtest
+12-31 09:13:02.849  3702  3723 I E2E     : Android 29, 0.210
+12-31 09:13:02.969  1958  1989 I ActivityManager: Start proc 3749:com.urujlabs.thumbolt/u0a116 for service {com.urujlabs.thumbolt/com.urujlabs.thumbolt.ime.KeyboardService}
+12-31 09:13:03.045  3749  3749 I chatty  : uid=10116(com.urujlabs.thumbolt) identical 1 line
+12-31 09:13:03.664  3702  3723 I E2E     : - without LinkWand
+12-31 09:13:03.665  1958  3185 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10117
+12-31 09:13:03.732  3702  3702 I E2E     : field made, again=false
+12-31 09:13:03.710  3702  3702 W RenderThread: type=1400 audit(0.0:43): avc: denied { write } for name="property_service" dev="tmpfs" ino=659 scontext=u:r:untrusted_app:s0:c117,c256,c512,c768 tcontext=u:object_r:property_socket:s0 tclass=sock_file permissive=0 app=com.urujlabs.thumbolt.pairtest
+12-31 09:13:04.696  1958  1987 I ActivityTaskManager: Displayed com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity: +1s21ms
+12-31 09:13:05.190  3749  3749 W RenderThread: type=1400 audit(0.0:44): avc: denied { write } for name="property_service" dev="tmpfs" ino=659 scontext=u:r:untrusted_app:s0:c116,c256,c512,c768 tcontext=u:object_r:property_socket:s0 tclass=sock_file permissive=0 app=com.urujlabs.thumbolt
+12-31 09:13:07.992  1958  1978 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10117
+12-31 09:13:10.417  3702  3723 I E2E     :   ok    the menu opens
+12-31 09:13:10.462  3702  3723 I E2E     :   ok    nothing about a PC in it
+12-31 09:13:14.351  3702  3723 I E2E     :   ok    copying is just copying
+12-31 09:13:14.352  3702  3723 I E2E     : - LinkWand is there, no PC yet
+12-31 09:13:11.194  1958  1978 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10117
+12-31 09:13:14.411  1958  2000 I PackageManager.DexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/com.urujlabs.linkwand-ZTKTYaMBpnqQEht2783iqA==/base.apk pkg=com.urujlabs.linkwand isa=x86_64 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/com.urujlabs.linkwand-ZTKTYaMBpnqQEht2783iqA==/oat classLoaderContext=PCL[]
+12-31 09:13:14.411  1792  2030 V installd: DexInv: --- BEGIN '/data/app/com.urujlabs.linkwand-ZTKTYaMBpnqQEht2783iqA==/base.apk' ---
+12-31 09:13:14.419  3819  3819 I dex2oat : /apex/com.android.runtime/bin/dex2oat --input-vdex-fd=-1 --output-vdex-fd=10 --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=speed-profile --classpath-dir=/data/app/com.urujlabs.linkwand-ZTKTYaMBpnqQEht2783iqA== --class-loader-context=PCL[] --generate-mini-debug-info --compact-dex-level=none --compilation-reason=install
+12-31 09:13:15.021  1792  2030 V installd: DexInv: --- END '/data/app/com.urujlabs.linkwand-ZTKTYaMBpnqQEht2783iqA==/base.apk' (success) ---
+12-31 09:13:15.057  3702  3723 I E2E     :         Success, LinkWand 0.247
+12-31 09:13:15.061  1958  2158 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.android.packageinstaller/.PackageInstalledReceiver
+12-31 09:13:15.062  1958  1988 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.android.gallery3d/.app.PackagesMonitor
+12-31 09:13:15.062  1958  1988 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-31 09:13:15.093  1958  2158 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10117
+12-31 09:13:16.724  1958  1989 I ActivityManager: Start proc 3841:com.urujlabs.linkwand/u0a118 for content provider {com.urujlabs.linkwand/com.urujlabs.linkwand.app.Bridge}
+12-31 09:13:21.236  3702  3723 I E2E     :   ok    nothing goes anywhere
+12-31 09:13:21.263  3702  3723 I E2E     :   ok    the keyboard doesn't mind
+12-31 09:13:21.264  1958  2821 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10117
+12-31 09:13:23.586  3702  3723 I E2E     :   ok    its switch is in the menu now, and on
+12-31 09:13:24.048  3702  3723 I E2E     : - a PC
+12-31 09:13:24.059  1958  2655 I ActivityTaskManager: START u0 {act=android.intent.action.VIEW dat=linkwand://pair?v=1&s=s7_9Xo1LoElE0LMiJD62lQ&f=BIJemKc7x8iEt-2ejhblasMQKWK_BEIJCbNeJ76BxSI&n=Test PC flg=0x10000000 pkg=com.urujlabs.linkwand cmp=com.urujlabs.linkwand/.ui.MainActivity} from uid 10117
+12-31 09:13:24.110  3841  3841 W RenderThread: type=1400 audit(0.0:45): avc: denied { write } for name="property_service" dev="tmpfs" ino=659 scontext=u:r:untrusted_app:s0:c118,c256,c512,c768 tcontext=u:object_r:property_socket:s0 tclass=sock_file permissive=0 app=com.urujlabs.linkwand
+12-31 09:13:24.457  1958  2821 E ClipboardService: Denying clipboard access to com.urujlabs.thumbolt.pairtest, application is not in focus neither is a system service for user 0
+12-31 09:13:25.986  1958  1987 I ActivityTaskManager: Displayed com.urujlabs.linkwand/.ui.MainActivity: +1s902ms
+12-31 09:13:24.462  1958  2821 E ClipboardService: Denying clipboard access to com.urujlabs.thumbolt.pairtest, application is not in focus neither is a system service for user 0
+12-31 09:13:26.341  3841  3877 I chatty  : uid=10118(u0_a118) com.urujlabs.linkwand identical 1 line
+12-31 09:13:27.996  1958  3185 E InputDispatcher: Window handle Window{e307fc4 u0 com.urujlabs.linkwand/com.urujlabs.linkwand.ui.MainActivity} has no registered input channel
+12-31 09:13:29.233  1793  1793 I keystore: del USRPKEY_linkwand 10118
+12-31 09:13:29.233  1793  1793 I keystore: del USRSKEY_linkwand 10118
+12-31 09:13:29.233  1793  1793 I keystore: del USRCERT_linkwand 10118
+12-31 09:13:29.233  1793  1793 I keystore: del CACERT_linkwand 10118
+12-31 09:13:29.394  2107  2107 D TileServices: Couldn't find tile for ComponentInfo{com.urujlabs.linkwand/com.urujlabs.linkwand.app.ToPcTile}
+12-31 09:13:29.394  2107  2107 D TileServices: Couldn't find tile for ComponentInfo{com.urujlabs.linkwand/com.urujlabs.linkwand.app.FromPcTile}
+12-31 09:13:29.398  2107  2107 D TileServices: Couldn't find tile for ComponentInfo{com.urujlabs.linkwand/com.urujlabs.linkwand.app.ClipTile}
+12-31 09:13:30.282  2107  2107 D TileServices: Couldn't find tile for ComponentInfo{com.urujlabs.linkwand/com.urujlabs.linkwand.app.ToPcTile}
+12-31 09:13:30.283  2107  2107 D TileServices: Couldn't find tile for ComponentInfo{com.urujlabs.linkwand/com.urujlabs.linkwand.app.FromPcTile}
+12-31 09:13:30.284  2107  2107 D TileServices: Couldn't find tile for ComponentInfo{com.urujlabs.linkwand/com.urujlabs.linkwand.app.ClipTile}
+12-31 09:13:30.329  3702  3723 I E2E     :   ok    phone and PC are paired
+12-31 09:13:34.444  1958  3928 I PackageManager.DexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/com.urujlabs.thumbolt.pairtest-4gXePFCJjI4xRqkmxdlF9g==/base.apk pkg=com.urujlabs.thumbolt.pairtest isa=x86_64 dexoptFlags=boot_complete,debuggable,public,enable_hidden_api_checks targetFilter=verify oatDir=/data/app/com.urujlabs.thumbolt.pairtest-4gXePFCJjI4xRqkmxdlF9g==/oat classLoaderContext=PCL[]
+12-31 09:13:34.459  1792  2030 V installd: DexInv: --- BEGIN '/data/app/com.urujlabs.thumbolt.pairtest-4gXePFCJjI4xRqkmxdlF9g==/base.apk' ---
+12-31 09:13:34.519  3929  3929 I dex2oat : /apex/com.android.runtime/bin/dex2oat --input-vdex-fd=-1 --output-vdex-fd=10 --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=verify --debuggable --classpath-dir=/data/app/com.urujlabs.thumbolt.pairtest-4gXePFCJjI4xRqkmxdlF9g== --class-loader-context=PCL[] --generate-mini-debug-info --compact-dex-level=none --compilation-reason=boot
+12-31 09:13:34.945  1792  2030 V installd: DexInv: --- END '/data/app/com.urujlabs.thumbolt.pairtest-4gXePFCJjI4xRqkmxdlF9g==/base.apk' (success) ---
+12-31 09:13:34.969  1751  1751 E Layer   : [Surface(name=AppWindowToken{8861fb8 token=Token{478121b ActivityRecord{7f8942a u0 com.urujlabs.linkwand/.ui.MainActivity t7}}})/@0x7f00edf - animation-leash#0] No local sync point found
+12-31 09:13:35.593  3702  3723 I E2E     : - copy here, paste there
+12-31 09:13:35.621  1958  2214 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10117
+12-31 09:13:35.791  1958  3928 I BackgroundDexOptService: Pinning optimized code {com.urujlabs.thumbolt.pairtest}
+12-31 09:13:40.766  3702  3723 I E2E     :   ok    it is on the PC, 7 ms after copying
+12-31 09:13:43.747  3702  3723 I E2E     :   ok    once: [Hello from the phone]
+12-31 09:13:43.751  1958  2153 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.OtherActivity (has extras)} from uid 10117
+12-31 09:13:47.923  3702  3723 I E2E     :   ok    also with the keyboard closed: [Copied with no keyboard on screen]
+12-31 09:13:47.926  1958  2214 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10117
+12-31 09:13:52.095  3702  3723 I E2E     :   ok    every script, emoji and line break arrives whole
+12-31 09:13:52.113  1958  2153 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10117
+12-31 09:13:58.810  3702  3723 I E2E     :   ok    150,000 letters in one piece: 150000
+12-31 09:14:05.984  3702  3723 I E2E     :   ok    twelve copies in one second: in order, none twice, the last one there: 12
+12-31 09:13:58.833  1958  2153 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10117
+12-31 09:14:05.987  1958  2214 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10117
+12-31 09:14:15.646  3702  3723 I E2E     :   ok    six copies, one every 600 ms: all of them
+12-31 09:14:15.652  1958  2214 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10117
+12-31 09:14:20.416  3702  3723 I E2E     :   ok    one copy reported three times goes once: [the same]
+12-31 09:14:20.417  3702  3723 I E2E     : - the other way, without an echo
+12-31 09:14:23.423  1958  2499 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10117
+12-31 09:14:24.392  3702  3723 I E2E     :   ok    it came to the phone: From the PC to the phone
+12-31 09:14:27.898  3702  3723 I E2E     :   ok    and is not sent back: []
+12-31 09:14:32.040  3702  3723 I E2E     :   ok    the next copy goes as before
+12-31 09:14:32.041  3702  3723 I E2E     : - private things stay here
+12-31 09:14:37.185  3702  3723 I E2E     :   ok    marked as secret: []
+12-31 09:14:42.333  3702  3723 I E2E     :   ok    in a password box: []
+12-31 09:14:47.480  3702  3723 I E2E     :   ok    in a private box: []
+12-31 09:14:51.628  3702  3723 I E2E     :   ok    looks private, 19 letters: []
+12-31 09:14:55.782  3702  3723 I E2E     :   ok    looks private, 18 letters: []
+12-31 09:14:59.929  3702  3723 I E2E     :   ok    looks private, 24 letters: []
+12-31 09:14:55.786  1958  2499 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10117
+12-31 09:14:59.935  1958  2158 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10117
+12-31 09:15:04.085  3702  3723 I E2E     :   ok    looks private, 11 letters: []
+12-31 09:15:08.224  3702  3723 I E2E     :   ok    looks private, 6 letters: []
+12-31 09:15:08.225  3702  3723 I E2E     : - unless the person says so
+12-31 09:15:08.226  1958  2158 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10117
+12-31 09:15:09.958  1958  2214 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10117
+12-31 09:15:18.314  3702  3723 I E2E     :   ok    one tap on Send, and it is there: [482193]
+12-31 09:15:18.801  3702  3723 I E2E     : - switched off
+12-31 09:15:21.608  3702  3723 I E2E     :   ok    one tap in the menu
+12-31 09:15:22.134  3702  3723 I E2E     :   ok    it says off
+12-31 09:15:18.801  1958  2214 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10117
+12-31 09:15:22.670  1958  1978 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10117
+12-31 09:15:28.816  3702  3723 I E2E     :   ok    nothing leaves the phone: []
+12-31 09:15:31.681  3702  3723 I E2E     :   ok    the list of copies says so too
+12-31 09:15:32.694  3702  3723 I E2E     :   ok    and has the same switch
+12-31 09:15:32.753  3702  3723 I E2E     :   ok    on again
+12-31 09:15:28.817  1958  1978 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10117
+12-31 09:15:34.113  1958  2499 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10117
+12-31 09:15:38.254  3702  3723 I E2E     :   ok    and copies go again: [for the PC again]
+12-31 09:15:38.254  3702  3723 I E2E     : - switched off in LinkWand
+12-31 09:15:38.256  1958  1978 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 pkg=com.urujlabs.linkwand cmp=com.urujlabs.linkwand/.ui.MainActivity} from uid 10117
+12-31 09:15:46.207  3974  3974 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 09:15:46.209  3974  3974 I AndroidRuntime: Using default boot image
+12-31 09:15:46.209  3974  3974 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:15:46.265  3974  3974 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:15:46.720  3974  3974 D AndroidRuntime: Shutting down VM
+12-31 09:15:47.636  3990  3990 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 09:15:47.638  3990  3990 I AndroidRuntime: Using default boot image
+12-31 09:15:47.638  3990  3990 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:15:47.687  3990  3990 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:15:48.152  3990  3990 D AndroidRuntime: Shutting down VM
+12-31 09:15:49.062  4005  4005 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 09:15:49.064  4005  4005 I AndroidRuntime: Using default boot image
+12-31 09:15:49.064  4005  4005 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:15:49.113  4005  4005 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:15:49.524  4005  4005 D AndroidRuntime: Shutting down VM
+12-31 09:15:50.402  4020  4020 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 09:15:50.403  4020  4020 I AndroidRuntime: Using default boot image
+12-31 09:15:50.404  4020  4020 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:15:50.452  4020  4020 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:15:50.917  4020  4020 D AndroidRuntime: Shutting down VM
+12-31 09:15:51.824  4035  4035 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 09:15:51.826  4035  4035 I AndroidRuntime: Using default boot image
+12-31 09:15:51.826  4035  4035 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:15:51.874  4035  4035 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:15:52.292  4035  4035 D AndroidRuntime: Shutting down VM
+12-31 09:15:53.182  4050  4050 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 09:15:53.183  4050  4050 I AndroidRuntime: Using default boot image
+12-31 09:15:53.184  4050  4050 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:15:53.232  4050  4050 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:15:53.682  4050  4050 D AndroidRuntime: Shutting down VM
+12-31 09:15:54.578  4066  4066 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 09:15:54.580  4066  4066 I AndroidRuntime: Using default boot image
+12-31 09:15:54.580  4066  4066 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:15:54.627  4066  4066 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:15:55.119  4066  4066 D AndroidRuntime: Shutting down VM
+12-31 09:15:56.025  4081  4081 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 09:15:56.026  4081  4081 I AndroidRuntime: Using default boot image
+12-31 09:15:56.026  4081  4081 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:15:56.076  4081  4081 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:15:56.519  4081  4081 D AndroidRuntime: Shutting down VM
+12-31 09:15:57.376  4096  4096 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 09:15:57.377  4096  4096 I AndroidRuntime: Using default boot image
+12-31 09:15:57.377  4096  4096 I AndroidRuntime: Leaving lock profiling enabled
+12-31 09:15:57.424  4096  4096 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:15:57.912  4096  4096 D AndroidRuntime: Shutting down VM
+12-31 09:16:01.457  3702  3723 I E2E     :   ok    LinkWand's own switch found
+12-31 09:16:01.472  1958  2214 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10117
+12-31 09:16:06.868  3841  3909 E DatabaseUtils: 	at com.urujlabs.linkwand.app.Bridge.call(Unknown Source:203)
+12-31 09:16:11.397  3702  3723 I E2E     :   ok    nothing goes: []
+12-31 09:16:11.399  1958  1978 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10117
+12-31 09:16:13.795  3841  3909 E DatabaseUtils: 	at com.urujlabs.linkwand.app.Bridge.call(Unknown Source:203)
+12-31 09:16:14.225  3702  3723 I E2E     :   ok    the list of copies says why
+12-31 09:16:14.683  1958  1978 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 pkg=com.urujlabs.linkwand cmp=com.urujlabs.linkwand/.ui.MainActivity} from uid 10117
+12-31 09:16:20.858  1751  1751 E Layer   : [Surface(name=AppWindowToken{8861fb8 token=Token{478121b ActivityRecord{7f8942a u0 com.urujlabs.linkwand/.ui.MainActivity t7}}})/@0x7f00edf - animation-leash#0] No local sync point found
+12-31 09:16:21.415  1958  2499 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10117
+12-31 09:16:29.931  3702  3723 I E2E     :   ok    on again: [LinkWand says yes]
+12-31 09:16:29.933  3702  3723 I E2E     : - switched off on the PC
+12-31 09:16:29.941  2107  2107 D TileServices: Couldn't find tile for ComponentInfo{com.urujlabs.linkwand/com.urujlabs.linkwand.app.ToPcTile}
+12-31 09:16:29.942  2107  2107 D TileServices: Couldn't find tile for ComponentInfo{com.urujlabs.linkwand/com.urujlabs.linkwand.app.FromPcTile}
+12-31 09:16:29.942  2107  2107 D TileServices: Couldn't find tile for ComponentInfo{com.urujlabs.linkwand/com.urujlabs.linkwand.app.ClipTile}
+12-31 09:16:31.442  1958  3186 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10117
+12-31 09:16:37.583  3702  3723 I E2E     :   ok    nothing goes: []
+12-31 09:16:40.383  3702  3723 I E2E     :   ok    the list of copies says so
+12-31 09:16:40.844  2107  2107 D TileServices: Couldn't find tile for ComponentInfo{com.urujlabs.linkwand/com.urujlabs.linkwand.app.ToPcTile}
+12-31 09:16:40.844  2107  2107 D TileServices: Couldn't find tile for ComponentInfo{com.urujlabs.linkwand/com.urujlabs.linkwand.app.FromPcTile}
+12-31 09:16:40.844  2107  2107 D TileServices: Couldn't find tile for ComponentInfo{com.urujlabs.linkwand/com.urujlabs.linkwand.app.ClipTile}
+12-31 09:16:37.584  1958  3186 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10117
+12-31 09:16:42.346  1958  2153 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10117
+12-31 09:16:46.997  3702  3723 I E2E     :   ok    on again: [the PC says yes]
+12-31 09:16:46.998  3702  3723 I E2E     : - its earlier version beside it
+12-31 09:16:47.055  1958  2000 I PackageManager.DexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/com.uruj.sidekick-E_2-f9uf9XAxYgBfBg7I3A==/base.apk pkg=com.uruj.sidekick isa=x86_64 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/com.uruj.sidekick-E_2-f9uf9XAxYgBfBg7I3A==/oat classLoaderContext=PCL[]
+12-31 09:16:47.056  1792  2030 V installd: DexInv: --- BEGIN '/data/app/com.uruj.sidekick-E_2-f9uf9XAxYgBfBg7I3A==/base.apk' ---
+12-31 09:16:47.063  4135  4135 I dex2oat : /apex/com.android.runtime/bin/dex2oat --input-vdex-fd=-1 --output-vdex-fd=10 --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=speed-profile --classpath-dir=/data/app/com.uruj.sidekick-E_2-f9uf9XAxYgBfBg7I3A== --class-loader-context=PCL[] --generate-mini-debug-info --compact-dex-level=none --compilation-reason=install
+12-31 09:16:47.728  1792  2030 V installd: DexInv: --- END '/data/app/com.uruj.sidekick-E_2-f9uf9XAxYgBfBg7I3A==/base.apk' (success) ---
+12-31 09:16:47.736  3702  3723 I E2E     :         Success
+12-31 09:16:47.745  1958  2214 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10117
+12-31 09:16:47.748  1958  1988 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.uruj.sidekick flg=0x4000010 (has extras) } to com.android.packageinstaller/.PackageInstalledReceiver
+12-31 09:16:47.749  1958  1988 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.uruj.sidekick flg=0x4000010 (has extras) } to com.android.gallery3d/.app.PackagesMonitor
+12-31 09:16:47.749  1958  1988 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.uruj.sidekick flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-31 09:16:51.884  3702  3723 I E2E     :   ok    copies go on, once: [with both of them here]
+12-31 09:16:51.894  1958  1988 I ActivityManager: Force stopping com.uruj.sidekick appid=10119 user=-1: deletePackageX
+12-31 09:16:51.989  1958  2000 I ActivityManager: Force stopping com.uruj.sidekick appid=10119 user=0: pkg removed
+12-31 09:16:51.994  1958  1978 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10117
+12-31 09:16:52.015  1958  1988 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.uruj.sidekick flg=0x4000010 (has extras) } to com.android.gallery3d/.app.PackagesMonitor
+12-31 09:16:52.015  1958  1988 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.uruj.sidekick flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-31 09:16:52.046  1958  1979 E PackageManager: failed to find package com.uruj.sidekick
+12-31 09:16:52.046  1958  1979 E OverlayManager: Failed to change enabled overlays for com.uruj.sidekick user 0
+12-31 09:16:52.088  1958  2068 D WifiConfigManager: Remove all networks for app ApplicationInfo{7c443ba com.uruj.sidekick}
+12-31 09:16:52.089  1958  1958 I ConditionProviders: Disallowing condition provider com.uruj.sidekick
+12-31 09:16:52.201  1958  2068 E PasspointManager: No app ops listener found for com.uruj.sidekick
+12-31 09:16:52.268  2736  4187 I MediaProvider: Begin Intent { act=android.intent.action.PACKAGE_FULLY_REMOVED dat=package:com.uruj.sidekick flg=0x5000010 cmp=com.android.providers.media/.MediaService (has extras) }
+12-31 09:16:52.270  2736  4187 I MediaProvider: End Intent { act=android.intent.action.PACKAGE_FULLY_REMOVED dat=package:com.uruj.sidekick flg=0x5000010 cmp=com.android.providers.media/.MediaService (has extras) }
+12-31 09:16:57.139  3702  3723 I E2E     :   ok    what the earlier one brought from the PC doesn't go back: []
+12-31 09:16:57.140  3702  3723 I E2E     : - LinkWand goes away in the middle
+12-31 09:16:57.160  1958  2153 I ActivityManager: Force stopping com.urujlabs.linkwand appid=10118 user=0: from pid 4194
+12-31 09:16:57.161  1958  2153 I ActivityManager: Killing 3841:com.urujlabs.linkwand/u0a118 (adj 200): stop com.urujlabs.linkwand
+12-31 09:16:57.162  1958  2153 W ActivityManager: Scheduling restart of crashed service com.urujlabs.linkwand/.app.LinkService in 1000ms
+12-31 09:16:57.162  1958  2153 W ActivityTaskManager: Force removing ActivityRecord{7f8942a u0 com.urujlabs.linkwand/.ui.MainActivity t7 f}: app died, no saved state
+12-31 09:16:57.171  1958  2153 I ActivityManager:   Force stopping service ServiceRecord{f6527ab u0 com.urujlabs.linkwand/.app.LinkService}
+12-31 09:16:57.178  1958  2153 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.OtherActivity (has extras)} from uid 10117
+12-31 09:16:58.915  1958  1989 I ActivityManager: Start proc 4200:com.urujlabs.linkwand/u0a118 for content provider {com.urujlabs.linkwand/com.urujlabs.linkwand.app.Bridge}
+12-31 09:16:59.030  1958  3186 I ActivityManager: Force stopping com.urujlabs.linkwand appid=10118 user=0: from pid 4225
+12-31 09:16:59.030  1958  3186 I ActivityManager: Killing 4200:com.urujlabs.linkwand/u0a118 (adj 200): stop com.urujlabs.linkwand
+12-31 09:16:59.039  1958  3186 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.OtherActivity (has extras)} from uid 10117
+12-31 09:17:00.660  1958  1989 I ActivityManager: Start proc 4228:com.urujlabs.linkwand/u0a118 for content provider {com.urujlabs.linkwand/com.urujlabs.linkwand.app.Bridge}
+12-31 09:17:00.801  1958  2062 I ActivityManager: Force stopping com.urujlabs.linkwand appid=10118 user=0: from pid 4253
+12-31 09:17:00.801  1958  2062 I ActivityManager: Killing 4228:com.urujlabs.linkwand/u0a118 (adj 200): stop com.urujlabs.linkwand
+12-31 09:17:00.808  1958  2062 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.OtherActivity (has extras)} from uid 10117
+12-31 09:17:02.426  1958  1989 I ActivityManager: Start proc 4256:com.urujlabs.linkwand/u0a118 for content provider {com.urujlabs.linkwand/com.urujlabs.linkwand.app.Bridge}
+12-31 09:17:02.569  1958  2062 I ActivityManager: Force stopping com.urujlabs.linkwand appid=10118 user=0: from pid 4281
+12-31 09:17:02.570  1958  2062 I ActivityManager: Killing 4256:com.urujlabs.linkwand/u0a118 (adj 200): stop com.urujlabs.linkwand
+12-31 09:17:02.576  1958  2062 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.OtherActivity (has extras)} from uid 10117
+12-31 09:17:04.194  1958  1989 I ActivityManager: Start proc 4284:com.urujlabs.linkwand/u0a118 for content provider {com.urujlabs.linkwand/com.urujlabs.linkwand.app.Bridge}
+12-31 09:17:04.337  1958  3186 I ActivityManager: Force stopping com.urujlabs.linkwand appid=10118 user=0: from pid 4308
+12-31 09:17:04.338  1958  3186 I ActivityManager: Killing 4284:com.urujlabs.linkwand/u0a118 (adj 200): stop com.urujlabs.linkwand
+12-31 09:17:07.296  1958  1989 I ActivityManager: Start proc 4311:com.urujlabs.linkwand/u0a118 for content provider {com.urujlabs.linkwand/com.urujlabs.linkwand.app.Bridge}
+12-31 09:17:08.370  3702  3723 I E2E     :   ok    the keyboard keeps running
+12-31 09:17:08.411  1958  1988 I ActivityManager: Force stopping com.urujlabs.linkwand appid=10118 user=-1: installPackageLI
+12-31 09:17:08.411  1958  2000 I PackageManager: Update package com.urujlabs.linkwand code path from /data/app/com.urujlabs.linkwand-ZTKTYaMBpnqQEht2783iqA== to /data/app/com.urujlabs.linkwand-i8tGF3eOPEg1It7jhX_i1w==; Retain data and using new
+12-31 09:17:08.411  1958  1988 I ActivityManager: Killing 4311:com.urujlabs.linkwand/u0a118 (adj 700): stop com.urujlabs.linkwand
+12-31 09:17:08.411  1958  2000 I PackageManager: Update package com.urujlabs.linkwand resource path from /data/app/com.urujlabs.linkwand-ZTKTYaMBpnqQEht2783iqA== to /data/app/com.urujlabs.linkwand-i8tGF3eOPEg1It7jhX_i1w==; Retain data and using new
+12-31 09:17:08.442  1958  2000 I PackageManager.DexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/com.urujlabs.linkwand-i8tGF3eOPEg1It7jhX_i1w==/base.apk pkg=com.urujlabs.linkwand isa=x86_64 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/com.urujlabs.linkwand-i8tGF3eOPEg1It7jhX_i1w==/oat classLoaderContext=PCL[]
+12-31 09:17:08.443  1792  2030 V installd: DexInv: --- BEGIN '/data/app/com.urujlabs.linkwand-i8tGF3eOPEg1It7jhX_i1w==/base.apk' ---
+12-31 09:17:08.451  4351  4351 I dex2oat : /apex/com.android.runtime/bin/dex2oat --input-vdex-fd=-1 --output-vdex-fd=10 --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=speed-profile --classpath-dir=/data/app/com.urujlabs.linkwand-i8tGF3eOPEg1It7jhX_i1w== --class-loader-context=PCL[] --generate-mini-debug-info --compact-dex-level=none --compilation-reason=install
+12-31 09:17:09.048  1792  2030 V installd: DexInv: --- END '/data/app/com.urujlabs.linkwand-i8tGF3eOPEg1It7jhX_i1w==/base.apk' (success) ---
+12-31 09:17:09.051  1958  2000 I ActivityManager: Force stopping com.urujlabs.linkwand appid=10118 user=0: pkg removed
+12-31 09:17:09.058  3702  3723 I E2E     :         Success
+12-31 09:17:09.060  1958  4197 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.OtherActivity (has extras)} from uid 10117
+12-31 09:17:09.065  1958  1988 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.android.gallery3d/.app.PackagesMonitor
+12-31 09:17:09.065  1958  1988 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-31 09:17:09.090  1958  1988 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.android.packageinstaller/.PackageInstalledReceiver
+12-31 09:17:09.090  1958  1988 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.android.gallery3d/.app.PackagesMonitor
+12-31 09:17:09.090  1958  1988 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-31 09:17:09.114  1958  1988 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-31 09:17:09.131  1958  1989 I ActivityManager: Start proc 4359:com.urujlabs.linkwand/u0a118 for broadcast {com.urujlabs.linkwand/com.urujlabs.linkwand.app.Boot}
+12-31 09:17:09.998  2107  2107 D TileServices: Couldn't find tile for ComponentInfo{com.urujlabs.linkwand/com.urujlabs.linkwand.app.ToPcTile}
+12-31 09:17:09.999  2107  2107 D TileServices: Couldn't find tile for ComponentInfo{com.urujlabs.linkwand/com.urujlabs.linkwand.app.FromPcTile}
+12-31 09:17:10.001  2107  2107 D TileServices: Couldn't find tile for ComponentInfo{com.urujlabs.linkwand/com.urujlabs.linkwand.app.ClipTile}
+12-31 09:17:10.707  1958  2817 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.OtherActivity (has extras)} from uid 10117
+12-31 09:17:12.340  1958  1978 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.OtherActivity (has extras)} from uid 10117
+12-31 09:17:16.997  3702  3723 I E2E     :   ok    also while it is updated
+12-31 09:17:16.998  1958  2817 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 pkg=com.urujlabs.linkwand cmp=com.urujlabs.linkwand/.ui.MainActivity} from uid 10117
+12-31 09:17:17.012  3702  3723 I E2E     :   ok    LinkWand finds the PC again
+12-31 09:17:17.120  4359  4359 W RenderThread: type=1400 audit(0.0:73): avc: denied { write } for name="property_service" dev="tmpfs" ino=659 scontext=u:r:untrusted_app:s0:c118,c256,c512,c768 tcontext=u:object_r:property_socket:s0 tclass=sock_file permissive=0 app=com.urujlabs.linkwand
+12-31 09:17:18.223  1958  3184 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10117
+12-31 09:17:26.667  3702  3723 I E2E     :   ok    and copies go: [back in business]
+12-31 09:17:26.668  3702  3723 I E2E     : - removed
+12-31 09:17:26.678  1958  1988 I ActivityManager: Force stopping com.urujlabs.linkwand appid=10118 user=-1: deletePackageX
+12-31 09:17:26.679  1958  1988 I ActivityManager: Killing 4359:com.urujlabs.linkwand/u0a118 (adj 50): stop com.urujlabs.linkwand
+12-31 09:17:26.682  1958  1988 W ActivityManager: Scheduling restart of crashed service com.urujlabs.linkwand/.app.LinkService in 1000ms
+12-31 09:17:26.683  1958  1988 W ActivityTaskManager: Force removing ActivityRecord{de32014 u0 com.urujlabs.linkwand/.ui.MainActivity t8 f}: app died, no saved state
+12-31 09:17:26.688  1958  1988 I ActivityManager:   Force stopping service ServiceRecord{5849b20 u0 com.urujlabs.linkwand/.app.LinkService}
+12-31 09:17:26.830  1958  2000 I ActivityManager: Force stopping com.urujlabs.linkwand appid=10118 user=0: pkg removed
+12-31 09:17:26.910  1958  2813 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10117
+12-31 09:17:26.924  1958  1988 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.android.gallery3d/.app.PackagesMonitor
+12-31 09:17:26.956  1958  1988 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-31 09:17:26.981  1958  1958 I ConditionProviders: Disallowing condition provider com.urujlabs.linkwand
+12-31 09:17:26.983  1958  2068 D WifiConfigManager: Remove all networks for app ApplicationInfo{18765f8 com.urujlabs.linkwand}
+12-31 09:17:26.998  1958  1979 E PackageManager: failed to find package com.urujlabs.linkwand
+12-31 09:17:26.998  1958  1979 E OverlayManager: Failed to change enabled overlays for com.urujlabs.linkwand user 0
+12-31 09:17:27.191  2736  4438 I MediaProvider: Begin Intent { act=android.intent.action.PACKAGE_FULLY_REMOVED dat=package:com.urujlabs.linkwand flg=0x5000010 cmp=com.android.providers.media/.MediaService (has extras) }
+12-31 09:17:27.202  2736  4438 I MediaProvider: End Intent { act=android.intent.action.PACKAGE_FULLY_REMOVED dat=package:com.urujlabs.linkwand flg=0x5000010 cmp=com.android.providers.media/.MediaService (has extras) }
+12-31 09:17:27.208  1958  2068 E PasspointManager: No app ops listener found for com.urujlabs.linkwand
+12-31 09:17:30.156  3702  3723 I E2E     :   ok    copying is just copying
+12-31 09:17:30.157  1958  1978 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10117
+12-31 09:17:33.059  3702  3723 I E2E     :   ok    and its switch is gone from the menu
+12-31 09:17:33.509  3702  3723 I E2E     : - a false one
+12-31 09:17:33.567  1958  2000 I PackageManager.DexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/com.urujlabs.linkwand-LZKHo5FvjKSkpKnQSWdtGg==/base.apk pkg=com.urujlabs.linkwand isa=x86_64 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/com.urujlabs.linkwand-LZKHo5FvjKSkpKnQSWdtGg==/oat classLoaderContext=PCL[]
+12-31 09:17:33.568  1792  2565 V installd: DexInv: --- BEGIN '/data/app/com.urujlabs.linkwand-LZKHo5FvjKSkpKnQSWdtGg==/base.apk' ---
+12-31 09:17:33.577  4464  4464 I dex2oat : /apex/com.android.runtime/bin/dex2oat --input-vdex-fd=-1 --output-vdex-fd=10 --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=speed-profile --classpath-dir=/data/app/com.urujlabs.linkwand-LZKHo5FvjKSkpKnQSWdtGg== --class-loader-context=PCL[] --generate-mini-debug-info --compact-dex-level=none --compilation-reason=install
+12-31 09:17:34.230  1792  2565 V installd: DexInv: --- END '/data/app/com.urujlabs.linkwand-LZKHo5FvjKSkpKnQSWdtGg==/base.apk' (success) ---
+12-31 09:17:34.239  3702  3723 I E2E     :         Success
+12-31 09:17:34.239  1958  2805 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10117
+12-31 09:17:34.291  1958  1978 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.android.packageinstaller/.PackageInstalledReceiver
+12-31 09:17:34.306  1958  1988 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.android.gallery3d/.app.PackagesMonitor
+12-31 09:17:34.315  1958  1988 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-31 09:17:37.380  1958  2062 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10117
+12-31 09:17:40.288  3702  3723 I E2E     :   ok    an app with LinkWand's name but another signature gets no switch
+12-31 09:17:40.296  3702  3723 I E2E     :   ok    and is not even woken up
+12-31 09:17:40.296  3702  3723 I E2E     : ALL GOOD
+12-31 09:17:40.301  1958  2214 I ActivityManager: Force stopping com.urujlabs.thumbolt.pairtest appid=10117 user=0: finished inst
+12-31 09:17:40.302  1958  2214 I ActivityManager: Killing 3702:com.urujlabs.thumbolt.pairtest/u0a117 (adj 0): stop com.urujlabs.thumbolt.pairtest
+12-31 09:17:40.302  3688  3688 D AndroidRuntime: Shutting down VM
+12-31 09:17:40.303  1958  2214 W ActivityTaskManager: Force removing ActivityRecord{ec67312 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity t6 f}: app died, no saved state
