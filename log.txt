@@ -1,0 +1,802 @@
+12-31 09:10:47.702  2454  5256 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt.pairtest flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-31 09:10:47.710  2454  5249 I FontLog : Package com.urujlabs.thumbolt.pairtest has no metadata [CONTEXT service_id=132 ]
+12-31 09:10:47.720  5273  5273 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:10:47.776  2119  5277 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt.pairtest flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-31 09:10:47.778  2119  5173 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt.pairtest flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-31 09:10:47.797  5273  5273 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-31 09:10:47.800  1945  2761 I ActivityManager: Force stopping com.urujlabs.thumbolt.pairtest appid=10086 user=0: start instr
+12-31 09:10:47.821  1945  1962 I ActivityManager: Start proc 5287:com.urujlabs.thumbolt.pairtest/u0a86 for added application com.urujlabs.thumbolt.pairtest
+12-31 09:10:47.842  2454  5256 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://Bq3pz502-td8nxh5GxGLmmdoYgP_6OsqqD9LHWlmx9eM4xZiVrBw2v7cfUddIRK9yvbiBIWXZMw5EsqwNgCWiA==@com.urujlabs.thumbolt.pairtest/ was not found. Marking affiliation data as stale...
+12-31 09:10:48.086  5287  5303 I E2E     : Android 28, ?
+12-31 09:10:48.227  5317  5317 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:10:48.302  5317  5317 D AndroidRuntime: Calling main entry com.android.commands.locksettings.LockSettingsCmd
+12-31 09:10:49.445  5317  5317 D AndroidRuntime: Shutting down VM
+12-31 09:10:49.463  5287  5303 I E2E     : - the earlier name, lived with
+12-31 09:10:49.708  1945  1973 I PackageManager.DexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/com.uruj.keyboard-yp-qHkDD-9Uzv0Quy16lsw==/base.apk pkg=com.uruj.keyboard isa=x86_64 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/com.uruj.keyboard-yp-qHkDD-9Uzv0Quy16lsw==/oat classLoaderContext=PCL[]
+12-31 09:10:49.709  1787  1991 V installed: DexInv: --- BEGIN '/data/app/com.uruj.keyboard-yp-qHkDD-9Uzv0Quy16lsw==/base.apk' ---
+12-31 09:10:49.732  5355  5355 I dex2oat : /system/bin/dex2oat --input-vdex-fd=-1 --output-vdex-fd=10 --compiler-filter=speed-profile --classpath-dir=/data/app/com.uruj.keyboard-yp-qHkDD-9Uzv0Quy16lsw== --class-loader-context=PCL[] --generate-mini-debug-info --compact-dex-level=none --compilation-reason=install
+12-31 09:10:51.583  1945  4181 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt.pairtest flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-31 09:10:51.584  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt.pairtest flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-31 09:10:51.584  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt.pairtest flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-31 09:10:51.584  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt.pairtest flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-31 09:10:51.584  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt.pairtest flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-31 09:10:51.585  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt.pairtest flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-31 09:10:52.889  1787  1991 V installed: DexInv: --- END '/data/app/com.uruj.keyboard-yp-qHkDD-9Uzv0Quy16lsw==/base.apk' (success) ---
+12-31 09:10:52.967  1945  5340 I PackageManager.DexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/com.urujlabs.thumbolt.pairtest-Fo1KCCcsfQHySGA7AOCJyw==/base.apk pkg=com.urujlabs.thumbolt.pairtest isa=x86_64 dexoptFlags=boot_complete,debuggable,public,enable_hidden_api_checks targetFilter=verify oatDir=/data/app/com.urujlabs.thumbolt.pairtest-Fo1KCCcsfQHySGA7AOCJyw==/oat classLoaderContext=PCL[]
+12-31 09:10:52.967  1787  1991 V installed: DexInv: --- BEGIN '/data/app/com.urujlabs.thumbolt.pairtest-Fo1KCCcsfQHySGA7AOCJyw==/base.apk' ---
+12-31 09:10:53.035  5379  5379 I dex2oat : /system/bin/dex2oat --input-vdex-fd=-1 --output-vdex-fd=10 --compiler-filter=verify --debuggable --classpath-dir=/data/app/com.urujlabs.thumbolt.pairtest-Fo1KCCcsfQHySGA7AOCJyw== --class-loader-context=PCL[] --generate-mini-debug-info --compact-dex-level=none --compilation-reason=boot
+12-31 09:10:53.079  5287  5303 I E2E     :         Success, 0.134
+12-31 09:10:53.421  2119  5175 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.uruj.keyboard flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-31 09:10:53.434  2119  5251 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.uruj.keyboard flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-31 09:10:53.556  2249  2249 D ImsResolver: maybeAddedImsService, packageName: com.uruj.keyboard
+12-31 09:10:53.680  2454  5349 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.uruj.keyboard flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-31 09:10:53.719  1787  1991 V installed: DexInv: --- END '/data/app/com.urujlabs.thumbolt.pairtest-Fo1KCCcsfQHySGA7AOCJyw==/base.apk' (success) ---
+12-31 09:10:53.768  2454  5354 I FontLog : Package com.uruj.keyboard has no metadata [CONTEXT service_id=132 ]
+12-31 09:10:53.916  2454  5349 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://hyodnlmDliEgLU_nJBNu_t5hIz0oTV3D4swLy14tjzKZ3d6WWcfs0vMuPOc4ZpJhOXOAmAvDXCCRDRVGCCp0uA==@com.uruj.keyboard/ was not found. Marking affiliation data as stale...
+12-31 09:10:54.103  5434  5434 W m.uruj.keyboar: Unexpected CPU variant for X86 using defaults: x86_64
+12-31 09:10:54.108  1945  1962 I ActivityManager: Start proc 5434:com.uruj.keyboard/u0a87 for service com.uruj.keyboard/.ime.KeyboardService
+12-31 09:10:54.332  1945  2862 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-31 09:10:54.333  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-31 09:10:54.334  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-31 09:10:54.334  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-31 09:10:54.334  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-31 09:10:54.335  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-31 09:10:54.792  5287  5303 I E2E     :   ok    com.uruj.keyboard is the keyboard
+12-31 09:10:54.794  1945  2125 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10086
+12-31 09:10:54.873  5287  5287 I E2E     : field made, again=false
+12-31 09:10:56.160  1945  1968 I ActivityManager: Displayed com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity: +1s254ms
+12-31 09:10:56.267  5434  5445 I m.uruj.keyboar: Background concurrent copying GC freed 33311(4MB) AllocSpace objects, 12(1440KB) LOS objects, 49% free, 5MB/11MB, paused 161.051ms total 646.712ms
+12-31 09:10:56.370  1781  2408 W SurfaceFlinger: Attempting to set client state on removed layer: Splash Screen com.urujlabs.thumbolt.pairtest#0
+12-31 09:10:56.370  1781  2408 W SurfaceFlinger: Attempting to destroy on removed layer: Splash Screen com.urujlabs.thumbolt.pairtest#0
+12-31 09:10:56.919  5434  5445 I m.uruj.keyboar: NativeAlloc concurrent copying GC freed 12853(507KB) AllocSpace objects, 2(40KB) LOS objects, 29% free, 14MB/20MB, paused 1.217ms total 617.267ms
+12-31 09:10:58.158  5434  5445 I m.uruj.keyboar: NativeAlloc concurrent copying GC freed 117883(2MB) AllocSpace objects, 7(4MB) LOS objects, 39% free, 9MB/15MB, paused 637us total 153.687ms
+12-31 09:11:16.033  1945  5340 I BackgroundDexOptService: Pinning optimized code {com.urujlabs.thumbolt.pairtest, com.google.android.gms}
+12-31 09:11:34.141  5287  5303 I E2E     :   ok    it types: Chaloge kal chaloge kal chaloge kal chaloge kal 
+12-31 09:11:34.162  1945  3284 I ActivityManager: START u0 {flg=0x10000000 cmp=com.uruj.keyboard/.ui.MainActivity (has extras)} from uid 0
+12-31 09:11:34.967  1945  1968 I ActivityManager: Displayed com.uruj.keyboard/.ui.MainActivity: +674ms
+12-31 09:11:35.308  1781  2015 W SurfaceFlinger: Attempting to set client state on removed layer: Splash Screen com.uruj.keyboard#0
+12-31 09:11:35.308  1781  2015 W SurfaceFlinger: Attempting to destroy on removed layer: Splash Screen com.uruj.keyboard#0
+12-31 09:11:37.177  5434  5450 I m.uruj.keyboar: Waiting for a blocking GC ProfileSaver
+12-31 09:11:37.188  5434  5450 I m.uruj.keyboar: WaitForGcToComplete blocked ProfileSaver on HeapTrim for 11.598ms
+12-31 09:11:37.397  5287  5303 I E2E     :   ok    keys made tall
+12-31 09:11:38.008  1945  2863 I ActivityManager: START u0 {flg=0x10000000 cmp=com.uruj.keyboard/.ui.MainActivity (has extras)} from uid 0
+12-31 09:11:38.107  5434  5434 I chatty  : uid=10087(u0_a87) com.uruj.keyboard identical 2 lines
+12-31 09:11:38.439  5434  5434 I chatty  : uid=10087(u0_a87) com.uruj.keyboard identical 2 lines
+12-31 09:11:39.608  5652  5652 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:11:39.652  5652  5652 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:11:40.073  5652  5652 D AndroidRuntime: Shutting down VM
+12-31 09:11:40.884  5663  5663 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:11:40.924  5663  5663 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:11:41.374  5663  5663 D AndroidRuntime: Shutting down VM
+12-31 09:11:42.518  5434  5445 I m.uruj.keyboar: NativeAlloc concurrent copying GC freed 45909(1602KB) AllocSpace objects, 2(104KB) LOS objects, 33% free, 11MB/17MB, paused 1.099ms total 115.792ms
+12-31 09:11:42.544  5434  5434 I chatty  : uid=10087(u0_a87) com.uruj.keyboard identical 2 lines
+12-31 09:11:42.672  5287  5303 I E2E     :   ok    another theme picked
+12-31 09:11:43.573  1945  2863 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10086
+12-31 09:11:45.249  1945  2863 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10086
+12-31 09:11:57.439  1781  2452 W SurfaceFlinger: Attempting to set client state on removed layer: com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity#0
+12-31 09:11:57.439  1781  2452 W SurfaceFlinger: Attempting to destroy on removed layer: com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity#0
+12-31 09:11:57.443  1781  2452 W SurfaceFlinger: Attempting to set client state on removed layer: com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity#0
+12-31 09:11:57.443  1781  2452 W SurfaceFlinger: Attempting to destroy on removed layer: com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity#0
+12-31 09:11:59.424  5287  5303 I E2E     : - brought over to 0.202
+12-31 09:11:59.512  1945  1973 I PackageManager.DexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/com.urujlabs.thumbolt-jeCQJRzybJFpfPQrxT0yDQ==/base.apk pkg=com.urujlabs.thumbolt isa=x86_64 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/com.urujlabs.thumbolt-jeCQJRzybJFpfPQrxT0yDQ==/oat classLoaderContext=PCL[]
+12-31 09:11:59.512  1787  1991 V installed: DexInv: --- BEGIN '/data/app/com.urujlabs.thumbolt-jeCQJRzybJFpfPQrxT0yDQ==/base.apk' ---
+12-31 09:11:59.520  5693  5693 I dex2oat : /system/bin/dex2oat --input-vdex-fd=-1 --output-vdex-fd=10 --compiler-filter=speed-profile --classpath-dir=/data/app/com.urujlabs.thumbolt-jeCQJRzybJFpfPQrxT0yDQ== --class-loader-context=PCL[] --generate-mini-debug-info --compact-dex-level=none --compilation-reason=install
+12-31 09:12:00.591  1787  1991 V installed: DexInv: --- END '/data/app/com.urujlabs.thumbolt-jeCQJRzybJFpfPQrxT0yDQ==/base.apk' (success) ---
+12-31 09:12:00.628  1945  2375 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-31 09:12:00.628  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-31 09:12:00.628  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-31 09:12:00.628  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-31 09:12:00.628  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-31 09:12:00.629  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-31 09:12:00.629  5287  5303 I E2E     :         Success, 0.202
+12-31 09:12:00.645  2119  5707 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-31 09:12:00.651  2119  5707 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-31 09:12:00.651  1945  3283 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:12:00.727  2249  2249 D ImsResolver: maybeAddedImsService, packageName: com.urujlabs.thumbolt
+12-31 09:12:00.763  2454  5714 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-31 09:12:00.788  1945  1962 I ActivityManager: Start proc 5718:com.urujlabs.thumbolt/u0a88 for activity com.urujlabs.thumbolt/.ui.MainActivity
+12-31 09:12:00.811  2454  5717 I FontLog : Package com.urujlabs.thumbolt has no metadata [CONTEXT service_id=132 ]
+12-31 09:12:01.251  2454  5714 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://hyodnlmDliEgLU_nJBNu_t5hIz0oTV3D4swLy14tjzKZ3d6WWcfs0vMuPOc4ZpJhOXOAmAvDXCCRDRVGCCp0uA==@com.urujlabs.thumbolt/ was not found. Marking affiliation data as stale...
+12-31 09:12:02.712  1945  1968 I ActivityManager: Displayed com.urujlabs.thumbolt/.ui.MainActivity: +1s904ms
+12-31 09:12:02.893  1781  2015 W SurfaceFlinger: Attempting to set client state on removed layer: Splash Screen com.urujlabs.thumbolt#0
+12-31 09:12:02.893  1781  2015 W SurfaceFlinger: Attempting to destroy on removed layer: Splash Screen com.urujlabs.thumbolt#0
+12-31 09:12:04.750  5287  5303 I E2E     :   ok    the move starts
+12-31 09:12:04.811  5287  5303 I E2E     :   ok    it knows what is there
+12-31 09:12:07.109  5287  5303 I E2E     :   ok    everything is here
+12-31 09:12:07.843  5287  5303 I E2E     :   ok    com.urujlabs.thumbolt is the keyboard
+12-31 09:12:07.853  1945  1960 I ActivityManager: Force stopping com.uruj.keyboard appid=10087 user=-1: deletePackageX
+12-31 09:12:07.853  1945  1960 I ActivityManager: Killing 5434:com.uruj.keyboard/u0a87 (adj 700): stop com.uruj.keyboard
+12-31 09:12:07.856  1945  1960 I ActivityManager:   Force finishing activity ActivityRecord{cb66626 u0 com.uruj.keyboard/.ui.MainActivity t7}
+12-31 09:12:07.860  1781  2408 W SurfaceFlinger: Attempting to destroy on removed layer: AppWindowToken{42ad814 token=Token{42d4267 ActivityRecord{cb66626 u0 com.uruj.keyboard/.ui.MainActivity t7}}}#0
+12-31 09:12:07.971  1945  1973 I ActivityManager: Force stopping com.uruj.keyboard appid=10087 user=0: pkg removed
+12-31 09:12:07.983  5287  5303 I E2E     :   ok    the old one is gone
+12-31 09:12:07.995  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-31 09:12:07.996  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-31 09:12:07.996  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-31 09:12:07.997  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.uruj.keyboard flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-31 09:12:08.018  2119  2119 I GeofencerStateMachine: removeGeofences: removeRequest=RemoveGeofencingRequest[REMOVE_ALL packageName=com.uruj.keyboard]
+12-31 09:12:08.020  5808  5808 W oid.documentsu: Unexpected CPU variant for X86 using defaults: x86_64
+12-31 09:12:08.021  1945  1962 I ActivityManager: Start proc 5808:com.android.documentsui/u0a40 for broadcast com.android.documentsui/.PackageReceiver
+12-31 09:12:08.022  5287  5303 I E2E     :   ok    this is 0.202
+12-31 09:12:08.028  1945  1945 I ConditionProviders: Disallowing condition provider com.uruj.keyboard
+12-31 09:12:08.038  1945  2856 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:12:08.069  1945  2092 D WifiConfigManager: Remove all networks for app ApplicationInfo{25e52ff com.uruj.keyboard}
+12-31 09:12:08.085  5808  5808 I oid.documentsu: The ClassLoaderContext is a special shared library.
+12-31 09:12:08.098  1945  1959 I InputMethodManagerService: Input method uninstalled, disabling: ComponentInfo{com.uruj.keyboard/com.uruj.keyboard.ime.KeyboardService}
+12-31 09:12:08.246  2454  5868 I Icing   : doRemovePackageData com.uruj.keyboard
+12-31 09:12:08.326  5808  5808 I ProvidersCache: Updating roots due to change at content://com.android.externalstorage.documents
+12-31 09:12:08.366  1945  1962 I ActivityManager: Start proc 5902:com.android.mtp/u0a14 for content provider com.android.mtp/.MtpDocumentsProvider
+12-31 09:12:09.564  5287  5303 I E2E     :   ok    the history asks what to keep
+12-31 09:12:13.389  5287  5303 I E2E     :         asks for the lock: true
+12-31 09:12:13.456  6005  6005 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:12:13.496  6005  6005 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:12:13.518  6005  6005 D AndroidRuntime: Shutting down VM
+12-31 09:12:14.197  6016  6016 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:12:14.238  6016  6016 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:12:14.243  6016  6016 D AndroidRuntime: Shutting down VM
+12-31 09:12:17.769  1781  2408 W SurfaceFlinger: Attempting to set client state on removed layer: com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity#0
+12-31 09:12:17.769  1781  2408 W SurfaceFlinger: Attempting to destroy on removed layer: com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity#0
+12-31 09:12:17.770  1781  2452 W SurfaceFlinger: Attempting to set client state on removed layer: com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity#0
+12-31 09:12:17.770  1781  2452 W SurfaceFlinger: Attempting to destroy on removed layer: com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity#0
+12-31 09:12:18.261  1945  2084 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10086
+12-31 09:12:36.637  5287  5303 I E2E     :   ok    typed for the history: The river was cold 
+12-31 09:12:37.656  1781  1813 W SurfaceFlinger: Attempting to set client state on removed layer: com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity#0
+12-31 09:12:37.656  1781  1813 W SurfaceFlinger: Attempting to destroy on removed layer: com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity#0
+12-31 09:12:37.657  1781  2015 W SurfaceFlinger: Attempting to set client state on removed layer: com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity#0
+12-31 09:12:37.657  1781  2015 W SurfaceFlinger: Attempting to destroy on removed layer: com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity#0
+12-31 09:12:39.648  1945  2861 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10086
+12-31 09:12:46.505  1781  2452 W SurfaceFlinger: Attempting to set client state on removed layer: com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity#0
+12-31 09:12:46.505  1781  2452 W SurfaceFlinger: Attempting to destroy on removed layer: com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity#0
+12-31 09:12:46.506  1781  2015 W SurfaceFlinger: Attempting to set client state on removed layer: com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity#0
+12-31 09:12:46.506  1781  2015 W SurfaceFlinger: Attempting to destroy on removed layer: com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity#0
+12-31 09:12:49.679  1945  2738 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:12:54.233  5287  5303 I E2E     :   ok    and it is in the history
+12-31 09:12:55.090  1781  2015 W SurfaceFlinger: Attempting to set client state on removed layer: com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity#0
+12-31 09:12:55.090  1781  2015 W SurfaceFlinger: Attempting to destroy on removed layer: com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity#0
+12-31 09:12:55.094  1781  2452 W SurfaceFlinger: Attempting to set client state on removed layer: com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity#0
+12-31 09:12:55.094  1781  2452 W SurfaceFlinger: Attempting to destroy on removed layer: com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity#0
+12-31 09:12:57.236  5287  5303 I E2E     : ALL GOOD
+12-31 09:12:57.242  1945  1956 I ActivityManager: Force stopping com.urujlabs.thumbolt.pairtest appid=10086 user=0: finished inst
+12-31 09:12:57.242  1945  1956 I ActivityManager: Killing 5287:com.urujlabs.thumbolt.pairtest/u0a86 (adj 0): stop com.urujlabs.thumbolt.pairtest
+12-31 09:12:57.244  1945  1956 I ActivityManager:   Force finishing activity ActivityRecord{e66e200 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity t6}
+12-31 09:12:57.244  5273  5273 D AndroidRuntime: Shutting down VM
+12-31 09:12:57.288  1781  2408 W SurfaceFlinger: Attempting to destroy on removed layer: AppWindowToken{402c87e token=Token{6aa6a39 ActivityRecord{e66e200 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity t6}}}#0
+12-31 09:12:57.481  1945  1956 I ActivityManager: Force stopping com.urujlabs.thumbolt.pairtest appid=10086 user=0: from pid 6123
+12-31 09:12:58.747  1945  1960 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10088 user=-1: installPackageLI
+12-31 09:12:58.747  1945  1960 I ActivityManager: Killing 5718:com.urujlabs.thumbolt/u0a88 (adj 200): stop com.urujlabs.thumbolt
+12-31 09:12:58.748  1945  1960 W ActivityManager: Scheduling restart of crashed service com.urujlabs.thumbolt/.ime.KeyboardService in 1000ms
+12-31 09:12:58.755  1945  1960 I ActivityManager:   Force finishing activity ActivityRecord{1f376b6 u0 com.urujlabs.thumbolt/.ui.MainActivity t8}
+12-31 09:12:58.756  1945  1960 I ActivityManager:   Force stopping service ServiceRecord{a6a19d1 u0 com.urujlabs.thumbolt/.ime.KeyboardService}
+12-31 09:12:58.759  1781  1818 W SurfaceFlinger: Attempting to destroy on removed layer: AppWindowToken{14d4324 token=Token{9992fb7 ActivityRecord{1f376b6 u0 com.urujlabs.thumbolt/.ui.MainActivity t8}}}#0
+12-31 09:12:58.814  1945  1973 I PackageManager: Update package com.urujlabs.thumbolt code path from /data/app/com.urujlabs.thumbolt-jeCQJRzybJFpfPQrxT0yDQ== to /data/app/com.urujlabs.thumbolt-Jr8eB1MC3KS6Tct36oeFqA==; Retain data and using new
+12-31 09:12:58.814  1945  1973 I PackageManager: Update package com.urujlabs.thumbolt resource path from /data/app/com.urujlabs.thumbolt-jeCQJRzybJFpfPQrxT0yDQ== to /data/app/com.urujlabs.thumbolt-Jr8eB1MC3KS6Tct36oeFqA==; Retain data and using new
+12-31 09:12:58.868  1945  1973 I PackageManager.DexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/com.urujlabs.thumbolt-Jr8eB1MC3KS6Tct36oeFqA==/base.apk pkg=com.urujlabs.thumbolt isa=x86_64 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/com.urujlabs.thumbolt-Jr8eB1MC3KS6Tct36oeFqA==/oat classLoaderContext=PCL[]
+12-31 09:12:58.868  1787  1991 V installed: DexInv: --- BEGIN '/data/app/com.urujlabs.thumbolt-Jr8eB1MC3KS6Tct36oeFqA==/base.apk' ---
+12-31 09:12:58.877  6141  6141 I dex2oat : /system/bin/dex2oat --input-vdex-fd=-1 --output-vdex-fd=10 --compiler-filter=speed-profile --classpath-dir=/data/app/com.urujlabs.thumbolt-Jr8eB1MC3KS6Tct36oeFqA== --class-loader-context=PCL[] --generate-mini-debug-info --compact-dex-level=none --compilation-reason=install
+12-31 09:12:59.811  1787  1991 V installed: DexInv: --- END '/data/app/com.urujlabs.thumbolt-Jr8eB1MC3KS6Tct36oeFqA==/base.apk' (success) ---
+12-31 09:12:59.837  1945  1973 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10088 user=0: pkg removed
+12-31 09:12:59.862  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-31 09:12:59.884  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-31 09:12:59.900  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-31 09:12:59.900  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-31 09:12:59.900  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-31 09:12:59.901  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-31 09:12:59.901  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-31 09:12:59.901  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-31 09:12:59.903  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-31 09:12:59.903  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-31 09:12:59.904  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-31 09:12:59.904  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.apps.photos/.account.full.FetchAccountPropertiesAppUpgradeBroadcastReceiver
+12-31 09:12:59.904  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.apps.photos/.account.full.SyncAccountsForLoginBroadcastReceiver
+12-31 09:12:59.904  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.apps.photos/.experiments.phenotype.full.PhenotypeAppUpgradeBroadcastReceiver
+12-31 09:12:59.904  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.apps.photos/.notificationchannels.AppUpdateBroadcastReceiver
+12-31 09:12:59.905  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-31 09:12:59.905  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-31 09:12:59.905  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-31 09:12:59.906  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-31 09:13:00.058  2454  6162 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-31 09:13:00.163  2454  6168 I FontLog : Package com.urujlabs.thumbolt has no metadata [CONTEXT service_id=132 ]
+12-31 09:13:00.214  2249  2249 D ImsResolver: maybeAddedImsService, packageName: com.urujlabs.thumbolt
+12-31 09:13:00.553  2454  6162 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://hyodnlmDliEgLU_nJBNu_t5hIz0oTV3D4swLy14tjzKZ3d6WWcfs0vMuPOc4ZpJhOXOAmAvDXCCRDRVGCCp0uA==@com.urujlabs.thumbolt/ was not found. Marking affiliation data as stale...
+12-31 09:13:03.946  6209  6209 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:13:03.988  6209  6209 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-31 09:13:03.992  1945  2860 I ActivityManager: Force stopping com.urujlabs.thumbolt.pairtest appid=10086 user=0: start instr
+12-31 09:13:04.004  1945  1962 I ActivityManager: Start proc 6219:com.urujlabs.thumbolt.pairtest/u0a86 for added application com.urujlabs.thumbolt.pairtest
+12-31 09:13:04.094  6219  6235 I E2E     : Android 28, 0.210
+12-31 09:13:04.168  6219  6235 I E2E     : - updated: 0.210
+12-31 09:13:04.178  6219  6235 I E2E     :   ok    a newer version
+12-31 09:13:04.189  6219  6235 I E2E     :   ok    it is still the keyboard
+12-31 09:13:04.190  1945  2860 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10086
+12-31 09:13:04.326  6219  6219 I E2E     : field made, again=false
+12-31 09:13:04.778  1945  1962 I ActivityManager: Start proc 6262:com.urujlabs.thumbolt/u0a88 for service com.urujlabs.thumbolt/.ime.KeyboardService
+12-31 09:13:05.608  1945  1968 I ActivityManager: Displayed com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity: +1s341ms
+12-31 09:13:05.790  1781  2452 W SurfaceFlinger: Attempting to set client state on removed layer: Splash Screen com.urujlabs.thumbolt.pairtest#0
+12-31 09:13:05.790  1781  2452 W SurfaceFlinger: Attempting to destroy on removed layer: Splash Screen com.urujlabs.thumbolt.pairtest#0
+12-31 09:13:10.229  6219  6235 I E2E     :   ok    as tall as before: 948 and 948
+12-31 09:13:10.253  6219  6235 I E2E     :   ok    and it looks the same: 99 of 100 points
+12-31 09:13:10.253  1945  4181 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10086
+12-31 09:13:19.914  6219  6235 I E2E     :   ok    it types: Hello there 
+12-31 09:13:21.961  6219  6235 I E2E     :   ok    the menu opens
+12-31 09:13:21.989  6219  6235 I E2E     :   ok    the draft is there
+12-31 09:13:22.453  1945  2738 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10086
+12-31 09:13:27.576  6219  6235 I E2E     :   ok    and the copy
+12-31 09:13:28.088  1945  2738 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:13:28.804  1945  1968 I ActivityManager: Displayed com.urujlabs.thumbolt/.ui.MainActivity: +641ms
+12-31 09:13:29.035  1781  1818 W SurfaceFlinger: Attempting to set client state on removed layer: Splash Screen com.urujlabs.thumbolt#0
+12-31 09:13:29.035  1781  1818 W SurfaceFlinger: Attempting to destroy on removed layer: Splash Screen com.urujlabs.thumbolt#0
+12-31 09:13:30.548  6219  6235 I E2E     :   ok    and what it learned
+12-31 09:13:31.007  1945  2860 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:13:35.105  6324  6324 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:13:35.150  6324  6324 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:13:35.176  6324  6324 D AndroidRuntime: Shutting down VM
+12-31 09:13:35.864  6335  6335 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:13:35.906  6335  6335 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:13:35.911  6335  6335 D AndroidRuntime: Shutting down VM
+12-31 09:13:36.562  6219  6235 I E2E     :   ok    and the history, behind the screen lock
+12-31 09:13:37.579  1781  2452 W SurfaceFlinger: Attempting to set client state on removed layer: com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity#0
+12-31 09:13:37.579  1781  2452 W SurfaceFlinger: Attempting to destroy on removed layer: com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity#0
+12-31 09:13:37.580  1781  1818 W SurfaceFlinger: Attempting to set client state on removed layer: com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity#0
+12-31 09:13:37.580  1781  1818 W SurfaceFlinger: Attempting to destroy on removed layer: com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity#0
+12-31 09:13:38.072  6219  6235 I E2E     : - nothing speaks of the move any more
+12-31 09:13:38.111  1945  2363 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:13:41.097  6375  6375 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:13:41.141  6375  6375 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:13:41.527  6375  6375 D AndroidRuntime: Shutting down VM
+12-31 09:13:42.180  6386  6386 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:13:42.225  6386  6386 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:13:42.556  6386  6386 D AndroidRuntime: Shutting down VM
+12-31 09:13:43.189  6397  6397 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:13:43.233  6397  6397 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:13:43.595  6397  6397 D AndroidRuntime: Shutting down VM
+12-31 09:13:44.213  6409  6409 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:13:44.256  6409  6409 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:13:44.669  6409  6409 D AndroidRuntime: Shutting down VM
+12-31 09:13:45.264  6420  6420 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:13:45.307  6420  6420 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:13:45.659  6420  6420 D AndroidRuntime: Shutting down VM
+12-31 09:13:46.302  6431  6431 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:13:46.344  6431  6431 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:13:46.671  6431  6431 D AndroidRuntime: Shutting down VM
+12-31 09:13:47.194  6219  6235 I E2E     :   ok    on the page home: nothing
+12-31 09:13:49.262  6450  6450 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:13:49.303  6450  6450 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:13:49.606  6450  6450 D AndroidRuntime: Shutting down VM
+12-31 09:13:50.160  6461  6461 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:13:50.201  6461  6461 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:13:50.504  6461  6461 D AndroidRuntime: Shutting down VM
+12-31 09:13:51.056  6472  6472 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:13:51.108  6472  6472 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:13:51.420  6472  6472 D AndroidRuntime: Shutting down VM
+12-31 09:13:51.976  6483  6483 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:13:52.016  6483  6483 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:13:52.317  6483  6483 D AndroidRuntime: Shutting down VM
+12-31 09:13:52.873  6494  6494 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:13:52.914  6494  6494 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:13:53.231  6494  6494 D AndroidRuntime: Shutting down VM
+12-31 09:13:53.784  6507  6507 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:13:53.827  6507  6507 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:13:54.146  6507  6507 D AndroidRuntime: Shutting down VM
+12-31 09:13:54.610  6219  6235 I E2E     :   ok    on the page about: nothing
+12-31 09:13:47.204  1945  2363 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:13:54.619  1945  3285 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:13:56.681  6523  6523 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:13:56.722  6523  6523 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:13:57.138  6523  6523 D AndroidRuntime: Shutting down VM
+12-31 09:13:57.962  6535  6535 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:13:58.004  6535  6535 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:13:58.413  6535  6535 D AndroidRuntime: Shutting down VM
+12-31 09:13:59.292  6547  6547 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:13:59.335  6547  6547 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:13:59.686  6547  6547 D AndroidRuntime: Shutting down VM
+12-31 09:14:00.478  6559  6559 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:14:00.520  6559  6559 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:14:00.912  6559  6559 D AndroidRuntime: Shutting down VM
+12-31 09:14:01.744  6570  6570 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:14:01.785  6570  6570 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:14:02.200  6570  6570 D AndroidRuntime: Shutting down VM
+12-31 09:14:02.990  6581  6581 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:14:03.032  6581  6581 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:14:03.404  6581  6581 D AndroidRuntime: Shutting down VM
+12-31 09:14:03.952  6219  6235 I E2E     :   ok    on the page privacy: nothing
+12-31 09:14:07.294  6599  6599 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:14:07.381  6599  6599 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:14:07.807  6599  6599 D AndroidRuntime: Shutting down VM
+12-31 09:14:09.318  6612  6612 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:14:09.425  6612  6612 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:14:09.784  6612  6612 D AndroidRuntime: Shutting down VM
+12-31 09:14:10.564  6623  6623 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:14:10.604  6623  6623 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:14:10.974  6623  6623 D AndroidRuntime: Shutting down VM
+12-31 09:14:12.400  6634  6634 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:14:12.502  6634  6634 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:14:12.924  6634  6634 D AndroidRuntime: Shutting down VM
+12-31 09:14:14.709  6645  6645 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:14:14.807  6645  6645 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:14:15.171  6645  6645 D AndroidRuntime: Shutting down VM
+12-31 09:14:16.197  6656  6656 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:14:16.305  6656  6656 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:14:16.693  6656  6656 D AndroidRuntime: Shutting down VM
+12-31 09:14:17.207  6219  6235 I E2E     :   ok    on the page guide: nothing
+12-31 09:14:03.967  1945  3285 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:14:17.231  1945  2860 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:14:19.294  6676  6676 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:14:19.334  6676  6676 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:14:19.644  6676  6676 D AndroidRuntime: Shutting down VM
+12-31 09:14:20.196  6687  6687 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:14:20.237  6687  6687 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:14:20.542  6687  6687 D AndroidRuntime: Shutting down VM
+12-31 09:14:21.092  6698  6698 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:14:21.132  6698  6698 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:14:21.439  6698  6698 D AndroidRuntime: Shutting down VM
+12-31 09:14:21.990  6709  6709 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:14:22.031  6709  6709 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:14:22.337  6709  6709 D AndroidRuntime: Shutting down VM
+12-31 09:14:22.887  6720  6720 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:14:22.929  6720  6720 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:14:23.235  6720  6720 D AndroidRuntime: Shutting down VM
+12-31 09:14:23.790  6731  6731 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:14:23.832  6731  6731 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:14:24.148  6731  6731 D AndroidRuntime: Shutting down VM
+12-31 09:14:24.611  6219  6235 I E2E     :   ok    on the page backup: nothing
+12-31 09:14:24.621  1945  3283 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:14:26.655  6748  6748 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:14:26.695  6748  6748 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:14:27.001  6748  6748 D AndroidRuntime: Shutting down VM
+12-31 09:14:27.570  6761  6761 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:14:27.612  6761  6761 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:14:27.915  6761  6761 D AndroidRuntime: Shutting down VM
+12-31 09:14:28.477  6772  6772 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:14:28.525  6772  6772 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:14:28.828  6772  6772 D AndroidRuntime: Shutting down VM
+12-31 09:14:29.381  6783  6783 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:14:29.421  6783  6783 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:14:29.727  6783  6783 D AndroidRuntime: Shutting down VM
+12-31 09:14:30.284  6794  6794 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:14:30.326  6794  6794 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:14:30.641  6794  6794 D AndroidRuntime: Shutting down VM
+12-31 09:14:31.191  6805  6805 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:14:31.231  6805  6805 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:14:31.539  6805  6805 D AndroidRuntime: Shutting down VM
+12-31 09:14:32.001  6219  6235 I E2E     :   ok    on the page move: nothing
+12-31 09:14:32.002  6219  6235 I E2E     : - a backup, there and back
+12-31 09:14:32.012  1945  2856 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:14:33.603  1945  3283 I ActivityManager: START u0 {act=android.intent.action.CREATE_DOCUMENT cat=[android.intent.category.OPENABLE] typ=application/json cmp=com.android.documentsui/.picker.PickActivity (has extras)} from uid 10088
+12-31 09:14:33.812  5808  6823 D ProvidersAccess: Matched roots: [Root{authority=com.android.providers.downloads.documents, rootId=downloads, title=Downloads, isUsb=false, isSd=false, isMtp=false} @ content://com.android.providers.downloads.documents/root/downloads, Root{authority=com.android.externalstorage.documents, rootId=home, title=Documents, isUsb=false, isSd=false, isMtp=false} @ content://com.android.externalstorage.documents/root/home]
+12-31 09:14:33.824  5808  6825 D ProvidersAccess: Matched roots: [Root{authority=com.android.providers.downloads.documents, rootId=downloads, title=Downloads, isUsb=false, isSd=false, isMtp=false} @ content://com.android.providers.downloads.documents/root/downloads, Root{authority=com.android.externalstorage.documents, rootId=home, title=Documents, isUsb=false, isSd=false, isMtp=false} @ content://com.android.externalstorage.documents/root/home]
+12-31 09:14:33.891  5808  6827 D LoadRootTask: Loading root: content://com.android.providers.downloads.documents/root/downloads
+12-31 09:14:34.015  6219  6235 I E2E     :   ok    save
+12-31 09:14:34.015  5808  5808 D LoadRootTask: Loaded root: Root{authority=com.android.providers.downloads.documents, rootId=downloads, title=Downloads, isUsb=false, isSd=false, isMtp=false} @ content://com.android.providers.downloads.documents/root/downloads
+12-31 09:14:34.015  5808  5808 D DocumentStack: Root changed to: Root{authority=com.android.providers.downloads.documents, rootId=downloads, title=Downloads, isUsb=false, isSd=false, isMtp=false} @ content://com.android.providers.downloads.documents/root/downloads
+12-31 09:14:34.717  1945  1968 I ActivityManager: Displayed com.android.documentsui/.picker.PickActivity: +1s88ms
+12-31 09:14:34.720  5808  5808 D DocumentStack: Adding doc to stack: DocumentInfo{docId=downloads, name=Downloads, mimeType=vnd.android.document/directory, isContainer=true, isDirectory=true, isArchive=false, isInArchive=false, isPartial=false, isVirtual=false, isDeleteSupported=false, isCreateSupported=true, isRenameSupported=false, isMetadataSupported=false} @ content://com.android.providers.downloads.documents/document/downloads
+12-31 09:14:34.720  5808  5808 D DirectoryFragment: Showing directory: content://com.android.providers.downloads.documents/document/downloads
+12-31 09:14:34.720  5808  5808 D DirectoryFragment: Creating new fragment for directory: content://com.android.providers.downloads.documents/document/downloads
+12-31 09:14:34.843  5808  5808 D AbstractActionHandler: Creating new directory loader for: content://com.android.providers.downloads.documents/document/downloads
+12-31 09:14:35.093  5808  5808 D AbstractActionHandler: Loader has finished for: content://com.android.providers.downloads.documents/document/downloads
+12-31 09:14:38.327  5808  5808 D PickerActionHandler: onFinished() [content://com.android.providers.downloads.documents/document/6]
+12-31 09:14:38.430  5808  5808 D AbstractActionHandler: Loader has finished for: content://com.android.providers.downloads.documents/document/downloads
+12-31 09:14:38.542  5808  5808 D AbstractActionHandler: Loader has finished for: content://com.android.providers.downloads.documents/document/downloads
+12-31 09:14:38.778  6262  6286 I chatty  : uid=10088(u0_a88) com.urujlabs.thumbolt identical 2 lines
+12-31 09:14:40.500  1945  3285 W NotificationService: Toast already killed. pkg=com.urujlabs.thumbolt callback=android.app.ITransientNotification$Stub$Proxy@39f9a9
+12-31 09:14:41.481  6219  6235 I E2E     :   ok    a file with the settings, 260 letters
+12-31 09:14:41.481  6219  6235 I E2E     :   ok    nothing in it that is no setting
+12-31 09:14:41.490  1945  3285 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:14:44.103  1945  2737 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10086
+12-31 09:14:47.365  6219  6235 I E2E     :   ok    made low: 812
+12-31 09:14:47.376  1945  2860 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:14:49.405  1945  3285 I ActivityManager: START u0 {act=android.intent.action.OPEN_DOCUMENT cat=[android.intent.category.OPENABLE] typ=*/* cmp=com.android.documentsui/.picker.PickActivity} from uid 10088
+12-31 09:14:49.504  5808  5836 I oid.documentsu: NativeAlloc concurrent copying GC freed 57(48KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 2007KB/3MB, paused 9.673ms total 65.640ms
+12-31 09:14:49.514  5808  6825 D ProvidersAccess: Matched roots: [Root{authority=null, rootId=null, title=Recent, isUsb=false, isSd=false, isMtp=false} @ content:/root/null, Root{authority=com.android.providers.downloads.documents, rootId=downloads, title=Downloads, isUsb=false, isSd=false, isMtp=false} @ content://com.android.providers.downloads.documents/root/downloads, Root{authority=com.android.externalstorage.documents, rootId=home, title=Documents, isUsb=false, isSd=false, isMtp=false} @ content://com.android.externalstorage.documents/root/home]
+12-31 09:14:49.515  5808  6823 D ProvidersAccess: Matched roots: [Root{authority=null, rootId=null, title=Recent, isUsb=false, isSd=false, isMtp=false} @ content:/root/null, Root{authority=com.android.providers.downloads.documents, rootId=downloads, title=Downloads, isUsb=false, isSd=false, isMtp=false} @ content://com.android.providers.downloads.documents/root/downloads, Root{authority=com.android.externalstorage.documents, rootId=home, title=Documents, isUsb=false, isSd=false, isMtp=false} @ content://com.android.externalstorage.documents/root/home]
+12-31 09:14:49.629  5808  5808 D DocumentStack: Resetting the whole darn stack to: DocumentStack{root=Root{authority=com.android.providers.downloads.documents, rootId=downloads, title=Downloads, isUsb=false, isSd=false, isMtp=false} @ content://com.android.providers.downloads.documents/root/downloads, docStack=[DocumentInfo{docId=downloads, name=Downloads, mimeType=vnd.android.document/directory, isContainer=true, isDirectory=true, isArchive=false, isInArchive=false, isPartial=false, isVirtual=false, isDeleteSupported=false, isCreateSupported=true, isRenameSupported=false, isMetadataSupported=false} @ content://com.android.providers.downloads.documents/document/downloads], stackTouched=true}
+12-31 09:14:49.629  5808  5808 D DirectoryFragment: Showing directory: content://com.android.providers.downloads.documents/document/downloads
+12-31 09:14:49.629  5808  5808 D DirectoryFragment: Creating new fragment for directory: content://com.android.providers.downloads.documents/document/downloads
+12-31 09:14:49.697  5808  5808 D AbstractActionHandler: Creating new directory loader for: content://com.android.providers.downloads.documents/document/downloads
+12-31 09:14:49.757  1945  1968 I ActivityManager: Displayed com.android.documentsui/.picker.PickActivity: +300ms
+12-31 09:14:49.778  5808  5808 D AbstractActionHandler: Loader has finished for: content://com.android.providers.downloads.documents/document/downloads
+12-31 09:14:49.815  6219  6235 I E2E     :   ok    bring it back
+12-31 09:14:53.789  6219  6235 I E2E     :   ok    the file is offered
+12-31 09:14:53.860  6867  6867 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:14:53.903  6867  6867 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:14:54.000  6867  6867 D AndroidRuntime: Shutting down VM
+12-31 09:14:54.001  5808  5808 D PickerActionHandler: onFinished() [content://com.android.providers.downloads.documents/document/6]
+12-31 09:14:54.412  6262  6286 I chatty  : uid=10088(u0_a88) com.urujlabs.thumbolt identical 1 line
+12-31 09:14:56.051  1945  3285 W NotificationService: Toast already killed. pkg=com.urujlabs.thumbolt callback=android.app.ITransientNotification$Stub$Proxy@7a00e4f
+12-31 09:14:57.070  6219  6235 I E2E     :   ok    back in the app
+12-31 09:14:58.528  1945  3285 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10086
+12-31 09:15:02.169  6219  6235 I E2E     :   ok    as tall as before again: 948
+12-31 09:15:02.210  6219  6235 I E2E     :   ok    and the same look: 99 of 100 points
+12-31 09:15:02.219  1945  3285 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:15:04.389  6219  6235 I E2E     :   ok    what it learned stayed
+12-31 09:15:04.529  6887  6887 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:15:04.704  6887  6887 D AndroidRuntime: Calling main entry com.android.commands.locksettings.LockSettingsCmd
+12-31 09:15:04.873  6887  6887 D AndroidRuntime: Shutting down VM
+12-31 09:15:04.899  6219  6235 I E2E     : ALL GOOD
+12-31 09:15:04.905  1945  2738 I ActivityManager: Force stopping com.urujlabs.thumbolt.pairtest appid=10086 user=0: finished inst
+12-31 09:15:04.906  1945  2738 I ActivityManager: Killing 6219:com.urujlabs.thumbolt.pairtest/u0a86 (adj 0): stop com.urujlabs.thumbolt.pairtest
+12-31 09:15:04.909  1945  2738 I ActivityManager:   Force finishing activity ActivityRecord{1997378 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity t9}
+12-31 09:15:04.915  6209  6209 D AndroidRuntime: Shutting down VM
+12-31 09:15:04.943  1781  1818 W SurfaceFlinger: Attempting to destroy on removed layer: AppWindowToken{d32a2b6 token=Token{654ea51 ActivityRecord{1997378 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity t9}}}#0
+12-31 09:15:05.301  6914  6914 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:15:05.344  6914  6914 D AndroidRuntime: Calling main entry com.android.commands.locksettings.LockSettingsCmd
+12-31 09:15:05.387  6914  6914 D AndroidRuntime: Shutting down VM
+12-31 09:15:05.428  1945  1960 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10088 user=-1: deletePackageX
+12-31 09:15:05.428  1945  1960 I ActivityManager: Killing 6262:com.urujlabs.thumbolt/u0a88 (adj 0): stop com.urujlabs.thumbolt
+12-31 09:15:05.429  1945  1960 W ActivityManager: Scheduling restart of crashed service com.urujlabs.thumbolt/.ime.KeyboardService in 1000ms
+12-31 09:15:05.429  1945  1960 W ActivityManager: Force removing ActivityRecord{3f2d24b u0 com.urujlabs.thumbolt/.ui.MainActivity t10}: app died, no saved state
+12-31 09:15:05.442  1781  2408 W SurfaceFlinger: Attempting to destroy on removed layer: AppWindowToken{e6b7541 token=Token{b789428 ActivityRecord{3f2d24b u0 com.urujlabs.thumbolt/.ui.MainActivity t10}}}#0
+12-31 09:15:05.502  1945  1960 I ActivityManager:   Force stopping service ServiceRecord{a3abff0 u0 com.urujlabs.thumbolt/.ime.KeyboardService}
+12-31 09:15:05.623  1945  1973 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10088 user=0: pkg removed
+12-31 09:15:05.674  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-31 09:15:05.675  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-31 09:15:05.759  2119  2119 I GeofencerStateMachine: removeGeofences: removeRequest=RemoveGeofencingRequest[REMOVE_ALL packageName=com.urujlabs.thumbolt]
+12-31 09:15:05.764  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-31 09:15:05.764  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-31 09:15:05.793  1945  1945 I ConditionProviders: Disallowing condition provider com.urujlabs.thumbolt
+12-31 09:15:05.904  1945  1959 I InputMethodManagerService: Input method uninstalled, disabling: ComponentInfo{com.urujlabs.thumbolt/com.urujlabs.thumbolt.ime.KeyboardService}
+12-31 09:15:05.914  1945  1959 I InputMethodManagerService: Current input method removed: com.urujlabs.thumbolt/.ime.KeyboardService
+12-31 09:15:05.943  1945  2092 D WifiConfigManager: Remove all networks for app ApplicationInfo{6e9898f com.urujlabs.thumbolt}
+12-31 09:15:06.181  2454  5049 I Icing   : doRemovePackageData com.urujlabs.thumbolt
+12-31 09:15:08.688  6966  6966 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:15:08.731  6966  6966 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-31 09:15:08.736  1945  2738 I ActivityManager: Force stopping com.urujlabs.thumbolt.pairtest appid=10086 user=0: start instr
+12-31 09:15:08.748  1945  1962 I ActivityManager: Start proc 6977:com.urujlabs.thumbolt.pairtest/u0a86 for added application com.urujlabs.thumbolt.pairtest
+12-31 09:15:08.844  6977  6993 I E2E     : Android 28, ?
+12-31 09:15:08.945  7006  7006 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:15:09.103  7006  7006 D AndroidRuntime: Calling main entry com.android.commands.locksettings.LockSettingsCmd
+12-31 09:15:09.757  7006  7006 D AndroidRuntime: Shutting down VM
+12-31 09:15:09.809  6977  6993 I E2E     : - 0.202, lived with
+12-31 09:15:09.987  1945  1973 I PackageManager.DexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/com.urujlabs.thumbolt-AazvqBjw9ADEIn5zY33Org==/base.apk pkg=com.urujlabs.thumbolt isa=x86_64 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/com.urujlabs.thumbolt-AazvqBjw9ADEIn5zY33Org==/oat classLoaderContext=PCL[]
+12-31 09:15:09.988  1787  1991 V installed: DexInv: --- BEGIN '/data/app/com.urujlabs.thumbolt-AazvqBjw9ADEIn5zY33Org==/base.apk' ---
+12-31 09:15:09.998  7029  7029 I dex2oat : /system/bin/dex2oat --input-vdex-fd=-1 --output-vdex-fd=10 --compiler-filter=speed-profile --classpath-dir=/data/app/com.urujlabs.thumbolt-AazvqBjw9ADEIn5zY33Org== --class-loader-context=PCL[] --generate-mini-debug-info --compact-dex-level=none --compilation-reason=install
+12-31 09:15:10.975  1787  1991 V installed: DexInv: --- END '/data/app/com.urujlabs.thumbolt-AazvqBjw9ADEIn5zY33Org==/base.apk' (success) ---
+12-31 09:15:10.988  1945  2736 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-31 09:15:10.989  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-31 09:15:10.990  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-31 09:15:10.991  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-31 09:15:10.993  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-31 09:15:10.994  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-31 09:15:11.005  6977  6993 I E2E     :         Success, 0.202
+12-31 09:15:11.021  2119  6937 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-31 09:15:11.023  2119  6943 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-31 09:15:11.048  2454  6951 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-31 09:15:11.053  2454  6949 I FontLog : Package com.urujlabs.thumbolt has no metadata [CONTEXT service_id=132 ]
+12-31 09:15:11.067  2249  2249 D ImsResolver: maybeAddedImsService, packageName: com.urujlabs.thumbolt
+12-31 09:15:11.526  2454  6951 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://hyodnlmDliEgLU_nJBNu_t5hIz0oTV3D4swLy14tjzKZ3d6WWcfs0vMuPOc4ZpJhOXOAmAvDXCCRDRVGCCp0uA==@com.urujlabs.thumbolt/ was not found. Marking affiliation data as stale...
+12-31 09:15:11.977  1945  1962 I ActivityManager: Start proc 7076:com.urujlabs.thumbolt/u0a89 for service com.urujlabs.thumbolt/.ime.KeyboardService
+12-31 09:15:12.633  6977  6993 I E2E     :   ok    com.urujlabs.thumbolt is the keyboard
+12-31 09:15:12.634  1945  2863 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10086
+12-31 09:15:12.687  6977  6977 I E2E     : field made, again=false
+12-31 09:15:13.664  1945  1968 I ActivityManager: Displayed com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity: +970ms
+12-31 09:15:13.856  1781  2408 W SurfaceFlinger: Attempting to set client state on removed layer: Splash Screen com.urujlabs.thumbolt.pairtest#0
+12-31 09:15:13.856  1781  2408 W SurfaceFlinger: Attempting to destroy on removed layer: Splash Screen com.urujlabs.thumbolt.pairtest#0
+12-31 09:15:51.069  6977  6993 I E2E     :   ok    it types: Chaloge kal chaloge kal chaloge kal chaloge kal 
+12-31 09:15:51.090  1945  2736 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:15:51.955  1945  1968 I ActivityManager: Displayed com.urujlabs.thumbolt/.ui.MainActivity: +676ms
+12-31 09:15:52.246  1781  1818 W SurfaceFlinger: Attempting to set client state on removed layer: Splash Screen com.urujlabs.thumbolt#0
+12-31 09:15:52.246  1781  1818 W SurfaceFlinger: Attempting to destroy on removed layer: Splash Screen com.urujlabs.thumbolt#0
+12-31 09:15:54.223  6977  6993 I E2E     :   ok    keys made tall
+12-31 09:15:54.833  1945  2736 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:15:55.259  7076  7076 I chatty  : uid=10089(u0_a89) com.urujlabs.thumbolt identical 5 lines
+12-31 09:15:56.436  7193  7193 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:15:56.479  7193  7193 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:15:56.935  7193  7193 D AndroidRuntime: Shutting down VM
+12-31 09:15:58.007  7076  7076 I chatty  : uid=10089(u0_a89) com.urujlabs.thumbolt identical 2 lines
+12-31 09:15:58.210  6977  6993 I E2E     :   ok    another theme picked
+12-31 09:15:59.111  1945  2862 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10086
+12-31 09:16:00.849  6977  6993 I E2E     :   ok    this is 0.202
+12-31 09:16:00.900  1945  3285 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:16:02.894  6977  6993 I E2E     :   ok    the history asks what to keep
+12-31 09:16:06.913  6977  6993 I E2E     :         asks for the lock: true
+12-31 09:16:06.978  7218  7218 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:16:07.020  7218  7218 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:16:07.038  7218  7218 D AndroidRuntime: Shutting down VM
+12-31 09:16:07.714  7229  7229 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:16:07.757  7229  7229 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:16:07.764  7229  7229 D AndroidRuntime: Shutting down VM
+12-31 09:16:11.208  1781  1818 W SurfaceFlinger: Attempting to set client state on removed layer: com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity#0
+12-31 09:16:11.208  1781  1818 W SurfaceFlinger: Attempting to destroy on removed layer: com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity#0
+12-31 09:16:11.218  1781  1813 W SurfaceFlinger: Attempting to set client state on removed layer: com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity#0
+12-31 09:16:11.218  1781  1813 W SurfaceFlinger: Attempting to destroy on removed layer: com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity#0
+12-31 09:16:11.793  1945  2363 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10086
+12-31 09:16:30.096  6977  6993 I E2E     :   ok    typed for the history: The river was cold 
+12-31 09:16:31.154  1781  2452 W SurfaceFlinger: Attempting to set client state on removed layer: com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity#0
+12-31 09:16:31.154  1781  2452 W SurfaceFlinger: Attempting to destroy on removed layer: com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity#0
+12-31 09:16:31.168  1781  1813 W SurfaceFlinger: Attempting to set client state on removed layer: com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity#0
+12-31 09:16:31.168  1781  1813 W SurfaceFlinger: Attempting to destroy on removed layer: com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity#0
+12-31 09:16:33.107  1945  2863 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10086
+12-31 09:16:47.608  6977  6993 I E2E     :         left: half a thought
+12-31 09:16:48.521  1781  2015 W SurfaceFlinger: Attempting to set client state on removed layer: com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity#0
+12-31 09:16:48.521  1781  2015 W SurfaceFlinger: Attempting to destroy on removed layer: com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity#0
+12-31 09:16:48.525  1781  2452 W SurfaceFlinger: Attempting to set client state on removed layer: com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity#0
+12-31 09:16:48.525  1781  2452 W SurfaceFlinger: Attempting to destroy on removed layer: com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity#0
+12-31 09:16:50.613  1945  2233 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10086
+12-31 09:16:57.446  1781  1818 W SurfaceFlinger: Attempting to set client state on removed layer: com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity#0
+12-31 09:16:57.446  1781  1818 W SurfaceFlinger: Attempting to destroy on removed layer: com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity#0
+12-31 09:16:57.447  1781  1818 W SurfaceFlinger: Attempting to set client state on removed layer: com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity#0
+12-31 09:16:57.447  1781  1818 W SurfaceFlinger: Attempting to destroy on removed layer: com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity#0
+12-31 09:17:00.677  1945  2233 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:17:05.069  6977  6993 I E2E     :   ok    and it is in the history
+12-31 09:17:05.942  1781  1818 W SurfaceFlinger: Attempting to set client state on removed layer: com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity#0
+12-31 09:17:05.942  1781  1818 W SurfaceFlinger: Attempting to destroy on removed layer: com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity#0
+12-31 09:17:05.943  1781  1818 W SurfaceFlinger: Attempting to set client state on removed layer: com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity#0
+12-31 09:17:05.943  1781  1818 W SurfaceFlinger: Attempting to destroy on removed layer: com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity#0
+12-31 09:17:08.072  6977  6993 I E2E     : ALL GOOD
+12-31 09:17:08.076  1945  2856 I ActivityManager: Force stopping com.urujlabs.thumbolt.pairtest appid=10086 user=0: finished inst
+12-31 09:17:08.077  1945  2856 I ActivityManager: Killing 6977:com.urujlabs.thumbolt.pairtest/u0a86 (adj 0): stop com.urujlabs.thumbolt.pairtest
+12-31 09:17:08.077  6966  6966 D AndroidRuntime: Shutting down VM
+12-31 09:17:08.099  1945  2856 I ActivityManager:   Force finishing activity ActivityRecord{7ab4c5a u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity t11}
+12-31 09:17:08.130  1781  1813 W SurfaceFlinger: Attempting to destroy on removed layer: AppWindowToken{a008b68 token=Token{ccf1e8b ActivityRecord{7ab4c5a u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity t11}}}#0
+12-31 09:17:08.329  1945  2736 I ActivityManager: Force stopping com.urujlabs.thumbolt.pairtest appid=10086 user=0: from pid 7315
+12-31 09:17:09.620  1945  1960 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10089 user=-1: installPackageLI
+12-31 09:17:09.620  1945  1960 I ActivityManager: Killing 7076:com.urujlabs.thumbolt/u0a89 (adj 200): stop com.urujlabs.thumbolt
+12-31 09:17:09.621  1945  1960 W ActivityManager: Scheduling restart of crashed service com.urujlabs.thumbolt/.ime.KeyboardService in 1000ms
+12-31 09:17:09.622  1945  1960 I ActivityManager:   Force finishing activity ActivityRecord{1382fa1 u0 com.urujlabs.thumbolt/.ui.MainActivity t12}
+12-31 09:17:09.623  1945  1960 I ActivityManager:   Force stopping service ServiceRecord{3b6c250 u0 com.urujlabs.thumbolt/.ime.KeyboardService}
+12-31 09:17:09.627  1781  2452 W SurfaceFlinger: Attempting to destroy on removed layer: AppWindowToken{6707987 token=Token{af585c6 ActivityRecord{1382fa1 u0 com.urujlabs.thumbolt/.ui.MainActivity t12}}}#0
+12-31 09:17:09.698  1945  1973 I PackageManager: Update package com.urujlabs.thumbolt code path from /data/app/com.urujlabs.thumbolt-AazvqBjw9ADEIn5zY33Org== to /data/app/com.urujlabs.thumbolt-uk0gj2rJ0ItsVu3u1P7AxQ==; Retain data and using new
+12-31 09:17:09.699  1945  1973 I PackageManager: Update package com.urujlabs.thumbolt resource path from /data/app/com.urujlabs.thumbolt-AazvqBjw9ADEIn5zY33Org== to /data/app/com.urujlabs.thumbolt-uk0gj2rJ0ItsVu3u1P7AxQ==; Retain data and using new
+12-31 09:17:09.739  1945  1973 I PackageManager.DexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/com.urujlabs.thumbolt-uk0gj2rJ0ItsVu3u1P7AxQ==/base.apk pkg=com.urujlabs.thumbolt isa=x86_64 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/com.urujlabs.thumbolt-uk0gj2rJ0ItsVu3u1P7AxQ==/oat classLoaderContext=PCL[]
+12-31 09:17:09.740  1787  1991 V installed: DexInv: --- BEGIN '/data/app/com.urujlabs.thumbolt-uk0gj2rJ0ItsVu3u1P7AxQ==/base.apk' ---
+12-31 09:17:09.752  7331  7331 I dex2oat : /system/bin/dex2oat --input-vdex-fd=-1 --output-vdex-fd=10 --compiler-filter=speed-profile --classpath-dir=/data/app/com.urujlabs.thumbolt-uk0gj2rJ0ItsVu3u1P7AxQ== --class-loader-context=PCL[] --generate-mini-debug-info --compact-dex-level=none --compilation-reason=install
+12-31 09:17:10.688  1787  1991 V installed: DexInv: --- END '/data/app/com.urujlabs.thumbolt-uk0gj2rJ0ItsVu3u1P7AxQ==/base.apk' (success) ---
+12-31 09:17:10.739  1945  1973 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10089 user=0: pkg removed
+12-31 09:17:10.813  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-31 09:17:10.817  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-31 09:17:10.817  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-31 09:17:10.817  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-31 09:17:10.818  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-31 09:17:10.818  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-31 09:17:10.818  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-31 09:17:10.818  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-31 09:17:10.818  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-31 09:17:10.818  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-31 09:17:10.819  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-31 09:17:10.820  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.apps.photos/.account.full.FetchAccountPropertiesAppUpgradeBroadcastReceiver
+12-31 09:17:10.836  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.apps.photos/.account.full.SyncAccountsForLoginBroadcastReceiver
+12-31 09:17:10.836  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.apps.photos/.experiments.phenotype.full.PhenotypeAppUpgradeBroadcastReceiver
+12-31 09:17:10.836  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.apps.photos/.notificationchannels.AppUpdateBroadcastReceiver
+12-31 09:17:10.837  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-31 09:17:10.837  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-31 09:17:10.837  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-31 09:17:10.837  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-31 09:17:11.282  2454  7354 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-31 09:17:11.283  2454  7360 I FontLog : Package com.urujlabs.thumbolt has no metadata [CONTEXT service_id=132 ]
+12-31 09:17:11.491  2249  2249 D ImsResolver: maybeAddedImsService, packageName: com.urujlabs.thumbolt
+12-31 09:17:11.688  2454  7354 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://hyodnlmDliEgLU_nJBNu_t5hIz0oTV3D4swLy14tjzKZ3d6WWcfs0vMuPOc4ZpJhOXOAmAvDXCCRDRVGCCp0uA==@com.urujlabs.thumbolt/ was not found. Marking affiliation data as stale...
+12-31 09:17:14.861  7398  7398 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:17:14.906  7398  7398 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-31 09:17:14.910  1945  3289 I ActivityManager: Force stopping com.urujlabs.thumbolt.pairtest appid=10086 user=0: start instr
+12-31 09:17:14.923  1945  1962 I ActivityManager: Start proc 7408:com.urujlabs.thumbolt.pairtest/u0a86 for added application com.urujlabs.thumbolt.pairtest
+12-31 09:17:15.031  7408  7424 I E2E     : Android 28, 0.210
+12-31 09:17:15.182  7408  7424 I E2E     : - updated: 0.210
+12-31 09:17:15.233  7408  7424 I E2E     :   ok    a newer version
+12-31 09:17:15.283  7408  7424 I E2E     :   ok    it is still the keyboard
+12-31 09:17:15.285  1945  2860 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10086
+12-31 09:17:15.589  7408  7408 I E2E     : field made, again=false
+12-31 09:17:16.045  1945  1962 I ActivityManager: Start proc 7452:com.urujlabs.thumbolt/u0a89 for service com.urujlabs.thumbolt/.ime.KeyboardService
+12-31 09:17:16.511  1945  1968 I ActivityManager: Displayed com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity: +915ms
+12-31 09:17:16.731  1781  2015 W SurfaceFlinger: Attempting to set client state on removed layer: Splash Screen com.urujlabs.thumbolt.pairtest#0
+12-31 09:17:16.731  1781  2015 W SurfaceFlinger: Attempting to destroy on removed layer: Splash Screen com.urujlabs.thumbolt.pairtest#0
+12-31 09:17:21.487  7408  7424 I E2E     :   ok    as tall as before: 948 and 948
+12-31 09:17:21.512  7408  7424 I E2E     :   ok    and it looks the same: 99 of 100 points
+12-31 09:17:21.513  1945  2860 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10086
+12-31 09:17:31.598  7408  7424 I E2E     :   ok    it types: Hello there 
+12-31 09:17:33.646  7408  7424 I E2E     :   ok    the menu opens
+12-31 09:17:33.669  7408  7424 I E2E     :   ok    the draft is there
+12-31 09:17:34.142  1945  2856 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10086
+12-31 09:17:39.231  7408  7424 I E2E     :   ok    and the copy
+12-31 09:17:39.722  1945  2737 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:17:40.170  1945  1968 I ActivityManager: Displayed com.urujlabs.thumbolt/.ui.MainActivity: +415ms
+12-31 09:17:40.421  1781  1818 W SurfaceFlinger: Attempting to set client state on removed layer: Splash Screen com.urujlabs.thumbolt#0
+12-31 09:17:40.421  1781  1818 W SurfaceFlinger: Attempting to destroy on removed layer: Splash Screen com.urujlabs.thumbolt#0
+12-31 09:17:41.868  7408  7424 I E2E     :   ok    and what it learned
+12-31 09:17:42.325  1945  3289 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:17:46.420  7513  7513 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:17:46.463  7513  7513 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:17:46.480  7513  7513 D AndroidRuntime: Shutting down VM
+12-31 09:17:47.153  7524  7524 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:17:47.197  7524  7524 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:17:47.202  7524  7524 D AndroidRuntime: Shutting down VM
+12-31 09:17:47.687  7408  7424 I E2E     :   ok    and the history, behind the screen lock
+12-31 09:17:47.844  1781  2408 W SurfaceFlinger: Attempting to set client state on removed layer: com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity#0
+12-31 09:17:47.845  1781  2408 W SurfaceFlinger: Attempting to destroy on removed layer: com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity#0
+12-31 09:17:49.188  7408  7424 I E2E     : - nothing speaks of the move any more
+12-31 09:17:49.220  1945  2737 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:17:52.370  7562  7562 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:17:52.417  7562  7562 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:17:52.785  7562  7562 D AndroidRuntime: Shutting down VM
+12-31 09:17:53.443  7573  7573 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:17:53.488  7573  7573 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:17:53.882  7573  7573 D AndroidRuntime: Shutting down VM
+12-31 09:17:54.515  7584  7584 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:17:54.557  7584  7584 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:17:54.942  7584  7584 D AndroidRuntime: Shutting down VM
+12-31 09:17:55.623  7595  7595 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:17:55.665  7595  7595 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:17:56.035  7595  7595 D AndroidRuntime: Shutting down VM
+12-31 09:17:56.874  7607  7607 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:17:56.915  7607  7607 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:17:57.259  7607  7607 D AndroidRuntime: Shutting down VM
+12-31 09:17:57.900  7619  7619 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:17:57.943  7619  7619 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:17:58.313  7619  7619 D AndroidRuntime: Shutting down VM
+12-31 09:17:58.851  7408  7424 I E2E     :   ok    on the page home: nothing
+12-31 09:17:58.882  1945  3283 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:18:00.962  7635  7635 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:01.004  7635  7635 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:01.316  7635  7635 D AndroidRuntime: Shutting down VM
+12-31 09:18:01.870  7646  7646 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:01.910  7646  7646 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:02.215  7646  7646 D AndroidRuntime: Shutting down VM
+12-31 09:18:02.769  7657  7657 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:02.810  7657  7657 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:03.113  7657  7657 D AndroidRuntime: Shutting down VM
+12-31 09:18:03.668  7668  7668 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:03.708  7668  7668 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:04.011  7668  7668 D AndroidRuntime: Shutting down VM
+12-31 09:18:04.568  7679  7679 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:04.611  7679  7679 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:04.926  7679  7679 D AndroidRuntime: Shutting down VM
+12-31 09:18:05.481  7690  7690 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:05.522  7690  7690 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:05.838  7690  7690 D AndroidRuntime: Shutting down VM
+12-31 09:18:06.300  7408  7424 I E2E     :   ok    on the page about: nothing
+12-31 09:18:08.377  7706  7706 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:08.419  7706  7706 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:08.802  7706  7706 D AndroidRuntime: Shutting down VM
+12-31 09:18:09.632  7717  7717 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:09.671  7717  7717 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:10.050  7717  7717 D AndroidRuntime: Shutting down VM
+12-31 09:18:10.879  7728  7728 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:10.921  7728  7728 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:11.310  7728  7728 D AndroidRuntime: Shutting down VM
+12-31 09:18:12.095  7739  7739 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:12.136  7739  7739 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:12.526  7739  7739 D AndroidRuntime: Shutting down VM
+12-31 09:18:13.352  7750  7750 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:13.393  7750  7750 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:13.790  7750  7750 D AndroidRuntime: Shutting down VM
+12-31 09:18:14.637  7762  7762 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:14.679  7762  7762 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:15.054  7762  7762 D AndroidRuntime: Shutting down VM
+12-31 09:18:15.599  7408  7424 I E2E     :   ok    on the page privacy: nothing
+12-31 09:18:19.096  7778  7778 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:19.184  7778  7778 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:19.569  7778  7778 D AndroidRuntime: Shutting down VM
+12-31 09:18:21.220  7789  7789 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:21.317  7789  7789 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:21.702  7789  7789 D AndroidRuntime: Shutting down VM
+12-31 09:18:22.286  7800  7800 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:22.329  7800  7800 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:22.661  7800  7800 D AndroidRuntime: Shutting down VM
+12-31 09:18:24.102  7811  7811 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:24.286  7811  7811 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:24.652  7811  7811 D AndroidRuntime: Shutting down VM
+12-31 09:18:26.102  7822  7822 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:26.254  7822  7822 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:26.656  7822  7822 D AndroidRuntime: Shutting down VM
+12-31 09:18:27.646  7833  7833 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:27.688  7833  7833 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:27.999  7833  7833 D AndroidRuntime: Shutting down VM
+12-31 09:18:28.463  7408  7424 I E2E     :   ok    on the page guide: nothing
+12-31 09:18:28.473  1945  3283 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:18:30.511  7850  7850 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:30.554  7850  7850 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:30.856  7850  7850 D AndroidRuntime: Shutting down VM
+12-31 09:18:31.407  7861  7861 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:31.450  7861  7861 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:31.753  7861  7861 D AndroidRuntime: Shutting down VM
+12-31 09:18:32.311  7872  7872 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:32.352  7872  7872 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:32.666  7872  7872 D AndroidRuntime: Shutting down VM
+12-31 09:18:33.217  7883  7883 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:33.257  7883  7883 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:33.564  7883  7883 D AndroidRuntime: Shutting down VM
+12-31 09:18:34.118  7894  7894 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:34.160  7894  7894 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:34.478  7894  7894 D AndroidRuntime: Shutting down VM
+12-31 09:18:35.030  7905  7905 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:35.072  7905  7905 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:35.376  7905  7905 D AndroidRuntime: Shutting down VM
+12-31 09:18:35.840  7408  7424 I E2E     :   ok    on the page backup: nothing
+12-31 09:18:35.850  1945  3283 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:18:37.883  7921  7921 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:37.924  7921  7921 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:38.226  7921  7921 D AndroidRuntime: Shutting down VM
+12-31 09:18:38.778  7932  7932 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:38.818  7932  7932 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:39.124  7932  7932 D AndroidRuntime: Shutting down VM
+12-31 09:18:39.674  7943  7943 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:39.715  7943  7943 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:40.020  7943  7943 D AndroidRuntime: Shutting down VM
+12-31 09:18:40.575  7954  7954 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:40.616  7954  7954 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:40.918  7954  7954 D AndroidRuntime: Shutting down VM
+12-31 09:18:41.468  7965  7965 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:41.511  7965  7965 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:41.816  7965  7965 D AndroidRuntime: Shutting down VM
+12-31 09:18:42.366  7976  7976 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:18:42.407  7976  7976 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:18:42.714  7976  7976 D AndroidRuntime: Shutting down VM
+12-31 09:18:43.178  7408  7424 I E2E     :   ok    on the page move: nothing
+12-31 09:18:43.179  7408  7424 I E2E     : - a backup, there and back
+12-31 09:18:43.188  1945  3285 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:18:44.783  1945  3283 I ActivityManager: START u0 {act=android.intent.action.CREATE_DOCUMENT cat=[android.intent.category.OPENABLE] typ=application/json cmp=com.android.documentsui/.picker.PickActivity (has extras)} from uid 10089
+12-31 09:18:44.867  5808  7994 D ProvidersAccess: Matched roots: [Root{authority=com.android.providers.downloads.documents, rootId=downloads, title=Downloads, isUsb=false, isSd=false, isMtp=false} @ content://com.android.providers.downloads.documents/root/downloads, Root{authority=com.android.externalstorage.documents, rootId=home, title=Documents, isUsb=false, isSd=false, isMtp=false} @ content://com.android.externalstorage.documents/root/home]
+12-31 09:18:44.895  5808  7995 D ProvidersAccess: Matched roots: [Root{authority=com.android.providers.downloads.documents, rootId=downloads, title=Downloads, isUsb=false, isSd=false, isMtp=false} @ content://com.android.providers.downloads.documents/root/downloads, Root{authority=com.android.externalstorage.documents, rootId=home, title=Documents, isUsb=false, isSd=false, isMtp=false} @ content://com.android.externalstorage.documents/root/home]
+12-31 09:18:44.908  5808  5836 I oid.documentsu: Background concurrent copying GC freed 4359(372KB) AllocSpace objects, 3(60KB) LOS objects, 49% free, 2MB/4MB, paused 16.615ms total 38.220ms
+12-31 09:18:45.019  5808  5808 D DocumentStack: Resetting the whole darn stack to: DocumentStack{root=Root{authority=com.android.providers.downloads.documents, rootId=downloads, title=Downloads, isUsb=false, isSd=false, isMtp=false} @ content://com.android.providers.downloads.documents/root/downloads, docStack=[DocumentInfo{docId=downloads, name=Downloads, mimeType=vnd.android.document/directory, isContainer=true, isDirectory=true, isArchive=false, isInArchive=false, isPartial=false, isVirtual=false, isDeleteSupported=false, isCreateSupported=true, isRenameSupported=false, isMetadataSupported=false} @ content://com.android.providers.downloads.documents/document/downloads], stackTouched=true}
+12-31 09:18:45.019  5808  5808 D DirectoryFragment: Showing directory: content://com.android.providers.downloads.documents/document/downloads
+12-31 09:18:45.019  5808  5808 D DirectoryFragment: Creating new fragment for directory: content://com.android.providers.downloads.documents/document/downloads
+12-31 09:18:45.099  1945  1968 I ActivityManager: Displayed com.android.documentsui/.picker.PickActivity: +280ms
+12-31 09:18:45.107  5808  5808 D AbstractActionHandler: Creating new directory loader for: content://com.android.providers.downloads.documents/document/downloads
+12-31 09:18:45.188  7408  7424 I E2E     :   ok    save
+12-31 09:18:45.227  5808  5808 D AbstractActionHandler: Loader has finished for: content://com.android.providers.downloads.documents/document/downloads
+12-31 09:18:49.387  5808  5808 D PickerActionHandler: onFinished() [content://com.android.providers.downloads.documents/document/7]
+12-31 09:18:49.513  5808  5808 D AbstractActionHandler: Loader has finished for: content://com.android.providers.downloads.documents/document/downloads
+12-31 09:18:49.609  5808  5808 D AbstractActionHandler: Loader has finished for: content://com.android.providers.downloads.documents/document/downloads
+12-31 09:18:49.942  7452  7475 I chatty  : uid=10089(u0_a89) com.urujlabs.thumbolt identical 2 lines
+12-31 09:18:51.609  1945  3285 W NotificationService: Toast already killed. pkg=com.urujlabs.thumbolt callback=android.app.ITransientNotification$Stub$Proxy@d1358b5
+12-31 09:18:52.636  7408  7424 I E2E     :   ok    a file with the settings, 260 letters
+12-31 09:18:52.637  7408  7424 I E2E     :   ok    nothing in it that is no setting
+12-31 09:18:52.646  1945  3283 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:18:55.254  1945  3285 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10086
+12-31 09:18:58.546  7408  7424 I E2E     :   ok    made low: 812
+12-31 09:18:58.557  1945  2761 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:19:00.621  1945  2736 I ActivityManager: START u0 {act=android.intent.action.OPEN_DOCUMENT cat=[android.intent.category.OPENABLE] typ=*/* cmp=com.android.documentsui/.picker.PickActivity} from uid 10089
+12-31 09:19:00.724  5808  7995 D ProvidersAccess: Matched roots: [Root{authority=null, rootId=null, title=Recent, isUsb=false, isSd=false, isMtp=false} @ content:/root/null, Root{authority=com.android.providers.downloads.documents, rootId=downloads, title=Downloads, isUsb=false, isSd=false, isMtp=false} @ content://com.android.providers.downloads.documents/root/downloads, Root{authority=com.android.externalstorage.documents, rootId=home, title=Documents, isUsb=false, isSd=false, isMtp=false} @ content://com.android.externalstorage.documents/root/home]
+12-31 09:19:00.728  5808  7994 D ProvidersAccess: Matched roots: [Root{authority=null, rootId=null, title=Recent, isUsb=false, isSd=false, isMtp=false} @ content:/root/null, Root{authority=com.android.providers.downloads.documents, rootId=downloads, title=Downloads, isUsb=false, isSd=false, isMtp=false} @ content://com.android.providers.downloads.documents/root/downloads, Root{authority=com.android.externalstorage.documents, rootId=home, title=Documents, isUsb=false, isSd=false, isMtp=false} @ content://com.android.externalstorage.documents/root/home]
+12-31 09:19:00.819  5808  5808 D DocumentStack: Resetting the whole darn stack to: DocumentStack{root=Root{authority=com.android.providers.downloads.documents, rootId=downloads, title=Downloads, isUsb=false, isSd=false, isMtp=false} @ content://com.android.providers.downloads.documents/root/downloads, docStack=[DocumentInfo{docId=downloads, name=Downloads, mimeType=vnd.android.document/directory, isContainer=true, isDirectory=true, isArchive=false, isInArchive=false, isPartial=false, isVirtual=false, isDeleteSupported=false, isCreateSupported=true, isRenameSupported=false, isMetadataSupported=false} @ content://com.android.providers.downloads.documents/document/downloads], stackTouched=true}
+12-31 09:19:00.819  5808  5808 D DirectoryFragment: Showing directory: content://com.android.providers.downloads.documents/document/downloads
+12-31 09:19:00.819  5808  5808 D DirectoryFragment: Creating new fragment for directory: content://com.android.providers.downloads.documents/document/downloads
+12-31 09:19:00.996  5808  5808 D AbstractActionHandler: Creating new directory loader for: content://com.android.providers.downloads.documents/document/downloads
+12-31 09:19:01.002  1945  1968 I ActivityManager: Displayed com.android.documentsui/.picker.PickActivity: +300ms
+12-31 09:19:01.008  7408  7424 I E2E     :   ok    bring it back
+12-31 09:19:01.065  5808  5808 D AbstractActionHandler: Loader has finished for: content://com.android.providers.downloads.documents/document/downloads
+12-31 09:19:04.981  7408  7424 I E2E     :   ok    the file is offered
+12-31 09:19:05.052  8022  8022 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:19:05.093  8022  8022 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 09:19:05.185  8022  8022 D AndroidRuntime: Shutting down VM
+12-31 09:19:05.187  5808  5808 D PickerActionHandler: onFinished() [content://com.android.providers.downloads.documents/document/7]
+12-31 09:19:05.611  7452  7475 I chatty  : uid=10089(u0_a89) com.urujlabs.thumbolt identical 1 line
+12-31 09:19:06.027  1781  2408 W SurfaceFlinger: Attempting to set client state on removed layer: Surface(name=AppWindowToken{b4eaf73 token=Token{1ac6fe2 ActivityRecord{68640ad u0 com.urujlabs.thumbolt/.ui.MainActivity t14}}})/@0xa754abf - animation-leash#0
+12-31 09:19:06.027  1781  2408 W SurfaceFlinger: Attempting to set client state on removed layer: Surface(name=AppWindowToken{ca9e44 token=Token{2d48357 ActivityRecord{abf54d6 u0 com.android.documentsui/.picker.PickActivity t14}}})/@0xed621ba - animation-leash#0
+12-31 09:19:06.027  1781  2408 W SurfaceFlinger: Attempting to destroy on removed layer: Surface(name=AppWindowToken{b4eaf73 token=Token{1ac6fe2 ActivityRecord{68640ad u0 com.urujlabs.thumbolt/.ui.MainActivity t14}}})/@0xa754abf - animation-leash#0
+12-31 09:19:06.028  1781  2408 W SurfaceFlinger: Attempting to destroy on removed layer: Surface(name=AppWindowToken{ca9e44 token=Token{2d48357 ActivityRecord{abf54d6 u0 com.android.documentsui/.picker.PickActivity t14}}})/@0xed621ba - animation-leash#0
+12-31 09:19:07.231  1945  2856 W NotificationService: Toast already killed. pkg=com.urujlabs.thumbolt callback=android.app.ITransientNotification$Stub$Proxy@d3dbe40
+12-31 09:19:08.259  7408  7424 I E2E     :   ok    back in the app
+12-31 09:19:09.728  1945  2856 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10086
+12-31 09:19:13.362  7408  7424 I E2E     :   ok    as tall as before again: 948
+12-31 09:19:13.390  7408  7424 I E2E     :   ok    and the same look: 99 of 100 points
+12-31 09:19:13.400  1945  2736 I ActivityManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 0
+12-31 09:19:15.399  7408  7424 I E2E     :   ok    what it learned stayed
+12-31 09:19:15.529  8039  8039 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:19:15.625  8039  8039 D AndroidRuntime: Calling main entry com.android.commands.locksettings.LockSettingsCmd
+12-31 09:19:15.952  8039  8039 D AndroidRuntime: Shutting down VM
+12-31 09:19:15.969  7408  7424 I E2E     : ALL GOOD
+12-31 09:19:15.974  1945  2856 I ActivityManager: Force stopping com.urujlabs.thumbolt.pairtest appid=10086 user=0: finished inst
+12-31 09:19:15.975  1945  2856 I ActivityManager: Killing 7408:com.urujlabs.thumbolt.pairtest/u0a86 (adj 0): stop com.urujlabs.thumbolt.pairtest
+12-31 09:19:15.976  1945  2856 I ActivityManager:   Force finishing activity ActivityRecord{d68e95f u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity t13}
+12-31 09:19:15.980  7398  7398 D AndroidRuntime: Shutting down VM
+12-31 09:19:15.983  1781  1813 W SurfaceFlinger: Attempting to destroy on removed layer: AppWindowToken{c64f475 token=Token{b407fac ActivityRecord{d68e95f u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity t13}}}#0
+12-31 09:19:16.306  8065  8065 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 09:19:16.348  8065  8065 D AndroidRuntime: Calling main entry com.android.commands.locksettings.LockSettingsCmd
+12-31 09:19:16.391  8065  8065 D AndroidRuntime: Shutting down VM
+12-31 09:19:16.430  1945  1960 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10089 user=-1: deletePackageX
+12-31 09:19:16.430  1945  1960 I ActivityManager: Killing 7452:com.urujlabs.thumbolt/u0a89 (adj 0): stop com.urujlabs.thumbolt
+12-31 09:19:16.431  1945  1960 W ActivityManager: Scheduling restart of crashed service com.urujlabs.thumbolt/.ime.KeyboardService in 1000ms
+12-31 09:19:16.437  1945  1960 W ActivityManager: Force removing ActivityRecord{68640ad u0 com.urujlabs.thumbolt/.ui.MainActivity t14}: app died, no saved state
+12-31 09:19:16.448  1781  1813 W SurfaceFlinger: Attempting to destroy on removed layer: AppWindowToken{b4eaf73 token=Token{1ac6fe2 ActivityRecord{68640ad u0 com.urujlabs.thumbolt/.ui.MainActivity t14}}}#0
+12-31 09:19:16.529  1945  1960 I ActivityManager:   Force stopping service ServiceRecord{ec049c2 u0 com.urujlabs.thumbolt/.ime.KeyboardService}
+12-31 09:19:16.594  1945  1973 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10089 user=0: pkg removed
+12-31 09:19:16.624  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-31 09:19:16.633  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-31 09:19:16.636  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-31 09:19:16.638  1945  1960 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-31 09:19:16.661  2119  2119 I GeofencerStateMachine: removeGeofences: removeRequest=RemoveGeofencingRequest[REMOVE_ALL packageName=com.urujlabs.thumbolt]
+12-31 09:19:16.727  1945  1945 I ConditionProviders: Disallowing condition provider com.urujlabs.thumbolt
+12-31 09:19:16.825  1945  2092 D WifiConfigManager: Remove all networks for app ApplicationInfo{8e29a52 com.urujlabs.thumbolt}
+12-31 09:19:16.890  1945  1959 I InputMethodManagerService: Input method uninstalled, disabling: ComponentInfo{com.urujlabs.thumbolt/com.urujlabs.thumbolt.ime.KeyboardService}
+12-31 09:19:16.903  1945  1959 I InputMethodManagerService: Current input method removed: com.urujlabs.thumbolt/.ime.KeyboardService
+12-31 09:19:17.106  2454  5049 I Icing   : doRemovePackageData com.urujlabs.thumbolt
