@@ -1,0 +1,400 @@
+12-31 14:36:41.842   514   758 D WifiService: Remove settings for package:com.urujlabs.linkwand
+12-31 14:36:41.842   514   758 D WifiConfigManager: Remove all networks for app ApplicationInfo{1a24658 com.urujlabs.linkwand}
+12-31 14:36:41.856   514   567 I ActivityManager: Force stopping com.uruj.sidekick appid=10176 user=0: pkg removed
+12-31 14:36:41.863   514   628 V StorageManagerService: Package com.uruj.sidekick does not have legacy storage
+12-31 14:36:41.865   514   603 I RollbackManager: broadcast=ACTION_PACKAGE_FULLY_REMOVED pkg=com.uruj.sidekick
+12-31 14:36:41.890  1066  1066 D CarrierSvcBindHelper: onPackageRemoved: com.uruj.sidekick
+12-31 14:36:41.906  6322 12206 I BlockstoreStorage: Clearing all the Blockstore Data for package com.urujlabs.linkwand [CONTEXT service_id=258 ]
+12-31 14:36:41.927  6270 12202 I ProximityAuth: [RecentAppsMediator] Package removed: (user=UserHandle{0}) com.urujlabs.linkwand
+12-31 14:36:41.945  6270 12202 I ProximityAuth: [RecentAppsMediator] Package removed: (user=UserHandle{0}) com.uruj.sidekick
+12-31 14:36:41.983  6322 12128 I Icing   : doRemovePackageData com.urujlabs.linkwand
+12-31 14:36:42.084   514   758 I PasspointManager: No app ops listener found for com.urujlabs.linkwand
+12-31 14:36:42.084   514   758 W WifiService: Couldn't get PackageInfo for package:com.uruj.sidekick
+12-31 14:36:42.084   514   758 D WifiService: Remove settings for package:com.uruj.sidekick
+12-31 14:36:42.084   514   758 D WifiConfigManager: Remove all networks for app ApplicationInfo{edbc4af com.uruj.sidekick}
+12-31 14:36:42.119   514   514 I GameManagerService: Disabling downscale for com.urujlabs.linkwand
+12-31 14:36:42.201   514   514 I Telecom : CarModeTracker: Package com.urujlabs.linkwand is not tracked.: SSH.oR@Ai0
+12-31 14:36:42.203  6322 12204 W SQLiteLog: (28) double-quoted string literal: "com.urujlabs.linkwand"
+12-31 14:36:42.206   514   758 I PasspointManager: No app ops listener found for com.uruj.sidekick
+12-31 14:36:42.206   514   758 W WifiService: Couldn't get PackageInfo for package:com.uruj.sidekick
+12-31 14:36:42.206   514   758 D WifiService: Remove settings for package:com.uruj.sidekick
+12-31 14:36:42.206   514   758 D WifiConfigManager: Remove all networks for app ApplicationInfo{f247cbf com.uruj.sidekick}
+12-31 14:36:42.224   514   758 I PasspointManager: No app ops listener found for com.uruj.sidekick
+12-31 14:36:42.278   514   514 I ConditionProviders: Disallowing condition provider com.urujlabs.linkwand (userSet: true)
+12-31 14:36:42.288   514   514 I GameManagerService: Disabling downscale for com.uruj.sidekick
+12-31 14:36:42.295  6322 12207 W SQLiteLog: (28) double-quoted string literal: "com.uruj.sidekick"
+12-31 14:36:42.303   514   514 I Telecom : CarModeTracker: Package com.uruj.sidekick is not tracked.: SSH.oR@AjA
+12-31 14:36:42.304   514   514 I ConditionProviders: Disallowing condition provider com.uruj.sidekick (userSet: true)
+12-31 14:36:42.326  6322 12203 I BlockstoreStorage: Clearing all the Blockstore Data for package com.uruj.sidekick [CONTEXT service_id=258 ]
+12-31 14:36:42.435  1101  1101 D Launcher.Model: package removed received com.urujlabs.linkwand
+12-31 14:36:42.440  1101  1132 D PackageUpdatedTask: Removing app iconcom.urujlabs.linkwand
+12-31 14:36:42.540  1101  1132 D ModelWriter: removing items from db . Reason: [removed because the corresponding package or component is removed. mOp=3 removedPackages=[com.urujlabs.linkwand] removedComponents=[]]
+12-31 14:36:42.598  1101  1101 D Launcher.Model: package removed received com.uruj.sidekick
+12-31 14:36:42.599  1101  1132 D PackageUpdatedTask: Removing app iconcom.uruj.sidekick
+12-31 14:36:42.638  1101  1132 D ModelWriter: removing items from db . Reason: [removed because the corresponding package or component is removed. mOp=3 removedPackages=[com.uruj.sidekick] removedComponents=[]]
+12-31 14:36:42.641  6322 12128 I Icing   : doRemovePackageData com.uruj.sidekick
+12-31 14:36:42.795  6744  6762 I E2E     :   ok    both gone, nothing left of it
+12-31 14:36:42.795  6744  6762 I E2E     : - every theme types
+12-31 14:36:42.949   514  2237 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10174
+12-31 14:36:42.966   514   752 D AutofillSession: createPendingIntent for request 107
+12-31 14:36:42.966   514   752 D ContentCapturePerUserService: Notified activity assist data for activity: Token{425cfa0 ActivityRecord{f1c5759 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity} t9}} without a session Id
+12-31 14:36:42.970   514   514 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073741946@85588363
+12-31 14:36:42.991   514   817 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@35bb5b3, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 14:36:43.015   514  1176 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:36:43.030   514  1414 D CoreBackPreview: Window{4a61539 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@22fd005, mPriority=0}
+12-31 14:36:43.030   514  1414 D CoreBackPreview: Window{4a61539 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@89b485a, mPriority=0}
+12-31 14:36:43.047  6270  6270 W AutofillChimeraService: Pending fill request while another request in the same session was triggered. [CONTEXT service_id=177 ]
+12-31 14:36:43.054   514   514 D AutofillSession: clearPendingIntentLocked
+12-31 14:36:43.054   514   514 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsResponseLocked called for:1073741946@85588363
+12-31 14:36:43.054   514   514 D AutofillInlineSuggestionsRequestSession: maybeNotifyFillUiEventLoked(): hasSuggestionToShow=false, mPreviousHasNonPinSuggestionShow=false
+12-31 14:36:43.054   514   514 D AutofillInlineSuggestionsRequestSession: Send inline response: 0
+12-31 14:36:43.055  1652  1652 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:85588363
+12-31 14:36:43.059  6834  6834 D InputMethodManager: showSoftInput() view=android.widget.EditText{237a88c VFED..CL. .F...... 40,160-1040,286 #1267 aid=1073741946} flags=0 reason=SHOW_SOFT_INPUT
+12-31 14:36:43.076   514   534 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:36:43.437  1667  1667 D PersistedStoragePackageUninstalledReceiver: Received android.intent.action.PACKAGE_FULLY_REMOVED for com.urujlabs.linkwand for u0
+12-31 14:36:43.457  6834  6834 D InputMethodManager: showSoftInput() view=android.widget.EditText{237a88c VFED..CL. .F....ID 40,160-1040,286 #1267 aid=1073741946} flags=0 reason=SHOW_SOFT_INPUT
+12-31 14:36:43.533  1777  2558 D MediaProvider: Deleted 0 Android/media items belonging to com.urujlabs.linkwand on /data/user/0/com.google.android.providers.media.module/databases/external.db
+12-31 14:36:43.542  1777  2558 D MediaGrants: Removed 0 media_grants for com.urujlabs.linkwand. Reason: Package orphaned
+12-31 14:36:44.158  6834  6834 D InputMethodManager: showSoftInput() view=android.widget.EditText{237a88c VFED..CL. .F...... 40,160-1040,286 #1267 aid=1073741946} flags=0 reason=SHOW_SOFT_INPUT
+12-31 14:36:44.528   514  1176 D InputDispatcher: Touch mode switch rejected, caller (pid=0, uid=10174) doesn't own the focused window nor none of the previously interacted window
+12-31 14:36:44.537  6744  6744 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-31 14:36:45.037   514   620 W InputDispatcher: Window [Gesture Monitor] clipboard overlay already unregistered input channel
+12-31 14:36:45.395  1667  1667 D PersistedStoragePackageUninstalledReceiver: Received android.intent.action.PACKAGE_FULLY_REMOVED for com.uruj.sidekick for u0
+12-31 14:36:45.407  1777  2558 D MediaProvider: Deleted 0 Android/media items belonging to com.uruj.sidekick on /data/user/0/com.google.android.providers.media.module/databases/external.db
+12-31 14:36:45.407  1777  2558 D MediaGrants: Removed 0 media_grants for com.uruj.sidekick. Reason: Package orphaned
+12-31 14:36:45.456  6834  6834 D InputMethodManager: showSoftInput() view=android.widget.EditText{237a88c VFED..CL. .F...... 40,160-1040,286 #1267 aid=1073741946} flags=0 reason=SHOW_SOFT_INPUT
+12-31 14:38:31.312  6744  6762 I E2E     :   ok    37 themes typed on
+12-31 14:38:31.320  6744  6762 I E2E     : - the app's own pages
+12-31 14:38:31.471   514   817 I ActivityTaskManager: START u0 {flg=0x14000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 10174
+12-31 14:38:31.752   514   536 W system_server: Long monitor contention with owner android.anim (537) at android.content.res.Configuration com.android.server.wm.ActivityTaskManagerService.getGlobalConfigurationForPid(int)(ActivityTaskManagerService.java:1128) waiters=0 in void com.android.server.wm.WindowManagerService$H.handleMessage(android.os.Message) for 144ms
+12-31 14:38:31.813   514   817 D CoreBackPreview: Window{4a61539 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@5679a8a, mPriority=0}
+12-31 14:38:33.267  6744  6762 I E2E     :   bars: [126, 126, 126, 0, 2400, 2400]
+12-31 14:38:33.276   514   534 D AutofillManagerService: onBackKeyPressed()
+12-31 14:38:33.277   514  2237 I ActivityTaskManager: moveTaskToBack: Task{eda1180 #17 type=standard A=10174:com.urujlabs.thumbolt}
+12-31 14:38:33.607   514  2659 D CoreBackPreview: Window{4a61539 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@858324, mPriority=0}
+12-31 14:38:33.781   514   817 I ActivityTaskManager: START u0 {flg=0x14000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 10174
+12-31 14:38:34.007   514   537 W system_server: Long monitor contention with owner binder:514_1 (530) at android.content.res.Configuration com.android.server.wm.ActivityTaskManagerService.getGlobalConfigurationForPid(int)(ActivityTaskManagerService.java:1128) waiters=0 in void com.android.server.wm.InputMonitor$UpdateInputWindows.run() for 205ms
+12-31 14:38:34.478   514   817 D CoreBackPreview: Window{4a61539 u0 com.urujlabs.thumbolt.test/com.urujlabs.thumbolt.FieldActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@72a01d8, mPriority=0}
+12-31 14:38:37.899   514   534 D AutofillManagerService: onBackKeyPressed()
+12-31 14:38:38.405   514  2659 I ActivityTaskManager: START u0 {flg=0x14000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 10174
+12-31 14:38:40.213   514   534 D AutofillManagerService: onBackKeyPressed()
+12-31 14:38:40.719   514  1231 I ActivityTaskManager: START u0 {flg=0x14000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 10174
+12-31 14:38:42.526   514   534 D AutofillManagerService: onBackKeyPressed()
+12-31 14:38:43.032   514   817 I ActivityTaskManager: START u0 {flg=0x14000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 10174
+12-31 14:38:44.815   514   534 D AutofillManagerService: onBackKeyPressed()
+12-31 14:38:45.321   514  1231 I ActivityTaskManager: START u0 {flg=0x14000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 10174
+12-31 14:38:47.100   514   534 D AutofillManagerService: onBackKeyPressed()
+12-31 14:38:47.605   514  1231 I ActivityTaskManager: START u0 {flg=0x14000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 10174
+12-31 14:38:49.407   514   534 D AutofillManagerService: onBackKeyPressed()
+12-31 14:38:49.913   514  2659 I ActivityTaskManager: START u0 {flg=0x14000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 10174
+12-31 14:38:51.704   514   534 D AutofillManagerService: onBackKeyPressed()
+12-31 14:38:52.210   514  1231 I ActivityTaskManager: START u0 {flg=0x14000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 10174
+12-31 14:38:53.988   514   534 D AutofillManagerService: onBackKeyPressed()
+12-31 14:38:54.494   514   817 I ActivityTaskManager: START u0 {flg=0x14000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 10174
+12-31 14:38:56.269   514   534 D AutofillManagerService: onBackKeyPressed()
+12-31 14:38:56.774   514   817 I ActivityTaskManager: START u0 {flg=0x14000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 10174
+12-31 14:38:58.553   514   534 D AutofillManagerService: onBackKeyPressed()
+12-31 14:38:59.058   514  2659 I ActivityTaskManager: START u0 {flg=0x14000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 10174
+12-31 14:38:59.078   514   514 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073742486@1160737033
+12-31 14:38:59.078  6744  6744 D InputMethodManager: showSoftInput() view=com.urujlabs.thumbolt.ui.RaceBox{da874 VFED..C.. .F....ID 0,0-996,311 aid=1073742486} flags=0 reason=SHOW_SOFT_INPUT
+12-31 14:38:59.079  6744  6744 D InputMethodManager: showSoftInput() view=com.urujlabs.thumbolt.ui.RaceBox{da874 VFED..C.. .F....ID 0,0-996,311 aid=1073742486} flags=0 reason=SHOW_SOFT_INPUT
+12-31 14:38:59.079   514  1231 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:38:59.080   514   817 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@35bb5b3, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 14:38:59.191   514   752 D AutofillSession: createPendingIntent for request 108
+12-31 14:38:59.191   514   752 D ContentCapturePerUserService: Notified activity assist data for activity: Token{d2ea3b9 ActivityRecord{cd443fe u0 com.urujlabs.thumbolt/.ui.MainActivity} t17}} without a session Id
+12-31 14:38:59.197   514   752 D CoreBackPreview: Window{dbfbfd4 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@1de066b, mPriority=0}
+12-31 14:38:59.208  6270  6270 W AutofillChimeraService: Pending fill request while another request in the same session was triggered. [CONTEXT service_id=177 ]
+12-31 14:38:59.252   514   514 D AutofillSession: clearPendingIntentLocked
+12-31 14:38:59.252   514   514 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsResponseLocked called for:1073742486@1160737033
+12-31 14:38:59.252   514   514 D AutofillInlineSuggestionsRequestSession: maybeNotifyFillUiEventLoked(): hasSuggestionToShow=false, mPreviousHasNonPinSuggestionShow=false
+12-31 14:38:59.252   514   514 D AutofillInlineSuggestionsRequestSession: Send inline response: 0
+12-31 14:38:59.253  1652  1652 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:1160737033
+12-31 14:38:59.253   514   534 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:39:00.886   514   534 D AutofillManagerService: onBackKeyPressed()
+12-31 14:39:00.896   514  1231 D CoreBackPreview: Window{dbfbfd4 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@ea959d1, mPriority=0}
+12-31 14:39:01.389   514   817 I ActivityTaskManager: START u0 {flg=0x14000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 10174
+12-31 14:39:03.164   514   534 D AutofillManagerService: onBackKeyPressed()
+12-31 14:39:03.177  6744  6744 D InputMethodManager: showSoftInput() view=com.urujlabs.thumbolt.ui.RaceBox{5101477 VFED..C.. .F....ID 0,0-996,311 aid=1073742495} flags=0 reason=SHOW_SOFT_INPUT
+12-31 14:39:03.319   514   817 D CoreBackPreview: Window{dbfbfd4 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@dc4643c, mPriority=0}
+12-31 14:39:03.384   514   514 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073742495@1600916818
+12-31 14:39:03.387   514   817 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:39:03.388   514   817 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@35bb5b3, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 14:39:03.388   514   817 D AutofillSession: createPendingIntent for request 109
+12-31 14:39:03.389   514   817 D ContentCapturePerUserService: Notified activity assist data for activity: Token{d2ea3b9 ActivityRecord{cd443fe u0 com.urujlabs.thumbolt/.ui.MainActivity} t17}} without a session Id
+12-31 14:39:03.395  6270  6270 W AutofillChimeraService: Pending fill request while another request in the same session was triggered. [CONTEXT service_id=177 ]
+12-31 14:39:03.415   514   514 D AutofillSession: clearPendingIntentLocked
+12-31 14:39:03.415   514   514 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsResponseLocked called for:1073742495@1600916818
+12-31 14:39:03.415   514   514 D AutofillInlineSuggestionsRequestSession: maybeNotifyFillUiEventLoked(): hasSuggestionToShow=false, mPreviousHasNonPinSuggestionShow=false
+12-31 14:39:03.415   514   514 D AutofillInlineSuggestionsRequestSession: Send inline response: 0
+12-31 14:39:03.416  1652  1652 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:1600916818
+12-31 14:39:03.416   514   534 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:39:03.671   514  1231 I ActivityTaskManager: START u0 {flg=0x14000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 10174
+12-31 14:39:03.682   514   914 D CoreBackPreview: Window{dbfbfd4 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@21b04be, mPriority=0}
+12-31 14:39:05.452   514   534 D AutofillManagerService: onBackKeyPressed()
+12-31 14:39:05.461  6744  6744 D InputMethodManager: showSoftInput() view=com.urujlabs.thumbolt.ui.RaceBox{8d340e VFED..C.. .F....ID 0,0-996,229 aid=1073742506} flags=0 reason=SHOW_SOFT_INPUT
+12-31 14:39:05.595   514   914 D CoreBackPreview: Window{dbfbfd4 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@3d5c504, mPriority=0}
+12-31 14:39:05.641   514   514 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073742506@634677374
+12-31 14:39:05.646   514  1231 D AutofillSession: createPendingIntent for request 110
+12-31 14:39:05.646   514  1231 D ContentCapturePerUserService: Notified activity assist data for activity: Token{d2ea3b9 ActivityRecord{cd443fe u0 com.urujlabs.thumbolt/.ui.MainActivity} t17}} without a session Id
+12-31 14:39:05.646   514  1231 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:39:05.646   514  1231 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@35bb5b3, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 14:39:05.706  6270  6270 W AutofillChimeraService: Pending fill request while another request in the same session was triggered. [CONTEXT service_id=177 ]
+12-31 14:39:05.708   514   514 D AutofillSession: clearPendingIntentLocked
+12-31 14:39:05.708   514   514 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsResponseLocked called for:1073742506@634677374
+12-31 14:39:05.708   514   514 D AutofillInlineSuggestionsRequestSession: maybeNotifyFillUiEventLoked(): hasSuggestionToShow=false, mPreviousHasNonPinSuggestionShow=false
+12-31 14:39:05.708   514   514 D AutofillInlineSuggestionsRequestSession: Send inline response: 0
+12-31 14:39:05.709  1652  1652 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:634677374
+12-31 14:39:05.721   514   534 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:39:05.957   514   914 I ActivityTaskManager: START u0 {flg=0x14000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 10174
+12-31 14:39:05.970   514   752 D CoreBackPreview: Window{dbfbfd4 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@ce28c21, mPriority=0}
+12-31 14:39:07.726   514   534 D AutofillManagerService: onBackKeyPressed()
+12-31 14:39:07.744  6744  6744 D InputMethodManager: showSoftInput() view=com.urujlabs.thumbolt.ui.RaceBox{d77f09a VFED..C.. .F....ID 0,0-996,311 aid=1073742515} flags=0 reason=SHOW_SOFT_INPUT
+12-31 14:39:07.902   514   752 D CoreBackPreview: Window{dbfbfd4 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@82792ff, mPriority=0}
+12-31 14:39:07.950   514   514 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073742515@1435705868
+12-31 14:39:07.952   514   817 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:39:07.952   514   817 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@35bb5b3, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 14:39:07.955   514   531 D AutofillSession: createPendingIntent for request 111
+12-31 14:39:07.955   514   531 D ContentCapturePerUserService: Notified activity assist data for activity: Token{d2ea3b9 ActivityRecord{cd443fe u0 com.urujlabs.thumbolt/.ui.MainActivity} t17}} without a session Id
+12-31 14:39:07.962  6270  6270 W AutofillChimeraService: Pending fill request while another request in the same session was triggered. [CONTEXT service_id=177 ]
+12-31 14:39:07.964   514   514 D AutofillSession: clearPendingIntentLocked
+12-31 14:39:07.965   514   514 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsResponseLocked called for:1073742515@1435705868
+12-31 14:39:07.965   514   514 D AutofillInlineSuggestionsRequestSession: maybeNotifyFillUiEventLoked(): hasSuggestionToShow=false, mPreviousHasNonPinSuggestionShow=false
+12-31 14:39:07.965   514   514 D AutofillInlineSuggestionsRequestSession: Send inline response: 0
+12-31 14:39:07.965  1652  1652 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:1435705868
+12-31 14:39:07.966   514   534 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:39:08.235   514   914 I ActivityTaskManager: START u0 {flg=0x14000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 10174
+12-31 14:39:08.249   514   531 D CoreBackPreview: Window{dbfbfd4 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@25b23d0, mPriority=0}
+12-31 14:39:10.018   514   534 D AutofillManagerService: onBackKeyPressed()
+12-31 14:39:10.028  6744  6744 D InputMethodManager: showSoftInput() view=com.urujlabs.thumbolt.ui.RaceBox{532ab46 VFED..C.. .F....ID 0,0-996,311 aid=1073742526} flags=0 reason=SHOW_SOFT_INPUT
+12-31 14:39:10.177   514   817 D CoreBackPreview: Window{dbfbfd4 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@96077e7, mPriority=0}
+12-31 14:39:10.242   514   514 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073742526@1778434441
+12-31 14:39:10.246   514   531 D AutofillSession: createPendingIntent for request 112
+12-31 14:39:10.246   514   531 D ContentCapturePerUserService: Notified activity assist data for activity: Token{d2ea3b9 ActivityRecord{cd443fe u0 com.urujlabs.thumbolt/.ui.MainActivity} t17}} without a session Id
+12-31 14:39:10.246   514   531 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:39:10.247   514   531 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@35bb5b3, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 14:39:10.252  6270  6270 W AutofillChimeraService: Pending fill request while another request in the same session was triggered. [CONTEXT service_id=177 ]
+12-31 14:39:10.254   514   514 D AutofillSession: clearPendingIntentLocked
+12-31 14:39:10.254   514   514 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsResponseLocked called for:1073742526@1778434441
+12-31 14:39:10.254   514   514 D AutofillInlineSuggestionsRequestSession: maybeNotifyFillUiEventLoked(): hasSuggestionToShow=false, mPreviousHasNonPinSuggestionShow=false
+12-31 14:39:10.254   514   514 D AutofillInlineSuggestionsRequestSession: Send inline response: 0
+12-31 14:39:10.255  1652  1652 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:1778434441
+12-31 14:39:10.257   514   534 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:39:10.524   514   531 I ActivityTaskManager: START u0 {flg=0x14000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 10174
+12-31 14:39:10.547   514   752 D CoreBackPreview: Window{dbfbfd4 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@5681018, mPriority=0}
+12-31 14:39:12.304   514   534 D AutofillManagerService: onBackKeyPressed()
+12-31 14:39:12.310  6744  6744 D InputMethodManager: showSoftInput() view=com.urujlabs.thumbolt.ui.RaceBox{3416177 VFED..C.. .F....ID 0,0-996,229 aid=1073742535} flags=0 reason=SHOW_SOFT_INPUT
+12-31 14:39:12.448   514   752 D CoreBackPreview: Window{dbfbfd4 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@a64595c, mPriority=0}
+12-31 14:39:12.486   514   514 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073742535@1283414671
+12-31 14:39:12.509   514   914 D AutofillSession: createPendingIntent for request 113
+12-31 14:39:12.509   514   914 D ContentCapturePerUserService: Notified activity assist data for activity: Token{d2ea3b9 ActivityRecord{cd443fe u0 com.urujlabs.thumbolt/.ui.MainActivity} t17}} without a session Id
+12-31 14:39:12.509   514   914 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:39:12.509   514   914 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@35bb5b3, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 14:39:12.514  6270  6270 W AutofillChimeraService: Pending fill request while another request in the same session was triggered. [CONTEXT service_id=177 ]
+12-31 14:39:12.516   514   514 D AutofillSession: clearPendingIntentLocked
+12-31 14:39:12.516   514   514 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsResponseLocked called for:1073742535@1283414671
+12-31 14:39:12.516   514   514 D AutofillInlineSuggestionsRequestSession: maybeNotifyFillUiEventLoked(): hasSuggestionToShow=false, mPreviousHasNonPinSuggestionShow=false
+12-31 14:39:12.516   514   514 D AutofillInlineSuggestionsRequestSession: Send inline response: 0
+12-31 14:39:12.517  1652  1652 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:1283414671
+12-31 14:39:12.517   514   534 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:39:12.811   514   914 I ActivityTaskManager: START u0 {flg=0x14000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 10174
+12-31 14:39:12.827   514  2659 D CoreBackPreview: Window{dbfbfd4 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@d07cc19, mPriority=0}
+12-31 14:39:14.602   514   534 D AutofillManagerService: onBackKeyPressed()
+12-31 14:39:14.611  6744  6744 D InputMethodManager: showSoftInput() view=com.urujlabs.thumbolt.ui.RaceBox{3711f8e VFED..C.. .F....ID 0,0-996,229 aid=1073742544} flags=0 reason=SHOW_SOFT_INPUT
+12-31 14:39:14.758   514  1231 D CoreBackPreview: Window{dbfbfd4 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@2fbc624, mPriority=0}
+12-31 14:39:14.811   514   514 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073742544@1906187324
+12-31 14:39:14.820   514  1231 D AutofillSession: createPendingIntent for request 114
+12-31 14:39:14.820   514  1231 D ContentCapturePerUserService: Notified activity assist data for activity: Token{d2ea3b9 ActivityRecord{cd443fe u0 com.urujlabs.thumbolt/.ui.MainActivity} t17}} without a session Id
+12-31 14:39:14.820   514  1231 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:39:14.820   514  1231 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@35bb5b3, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 14:39:14.827  6270  6270 W AutofillChimeraService: Pending fill request while another request in the same session was triggered. [CONTEXT service_id=177 ]
+12-31 14:39:14.839   514   514 D AutofillSession: clearPendingIntentLocked
+12-31 14:39:14.839   514   514 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsResponseLocked called for:1073742544@1906187324
+12-31 14:39:14.839   514   514 D AutofillInlineSuggestionsRequestSession: maybeNotifyFillUiEventLoked(): hasSuggestionToShow=false, mPreviousHasNonPinSuggestionShow=false
+12-31 14:39:14.839   514   514 D AutofillInlineSuggestionsRequestSession: Send inline response: 0
+12-31 14:39:14.839  1652  1652 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:1906187324
+12-31 14:39:14.840   514   534 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:39:15.107   514   531 I ActivityTaskManager: START u0 {flg=0x14000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 10174
+12-31 14:39:15.137   514   914 D CoreBackPreview: Window{dbfbfd4 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@269c466, mPriority=0}
+12-31 14:39:16.882   514   534 D AutofillManagerService: onBackKeyPressed()
+12-31 14:39:16.894  6744  6744 D InputMethodManager: showSoftInput() view=com.urujlabs.thumbolt.ui.RaceBox{7826ada VFED..C.. .F....ID 0,0-996,311 aid=1073742553} flags=0 reason=SHOW_SOFT_INPUT
+12-31 14:39:17.033   514   531 D CoreBackPreview: Window{dbfbfd4 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@6ba05ec, mPriority=0}
+12-31 14:39:17.056   514   514 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073742553@58732279
+12-31 14:39:17.075   514  2659 D AutofillSession: createPendingIntent for request 115
+12-31 14:39:17.075   514  2659 D ContentCapturePerUserService: Notified activity assist data for activity: Token{d2ea3b9 ActivityRecord{cd443fe u0 com.urujlabs.thumbolt/.ui.MainActivity} t17}} without a session Id
+12-31 14:39:17.078   514   530 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@35bb5b3, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 14:39:17.079   514   914 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:39:17.091  6270  6270 W AutofillChimeraService: Pending fill request while another request in the same session was triggered. [CONTEXT service_id=177 ]
+12-31 14:39:17.093   514   514 D AutofillSession: clearPendingIntentLocked
+12-31 14:39:17.093   514   514 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsResponseLocked called for:1073742553@58732279
+12-31 14:39:17.093   514   514 D AutofillInlineSuggestionsRequestSession: maybeNotifyFillUiEventLoked(): hasSuggestionToShow=false, mPreviousHasNonPinSuggestionShow=false
+12-31 14:39:17.093   514   514 D AutofillInlineSuggestionsRequestSession: Send inline response: 0
+12-31 14:39:17.094  1652  1652 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:58732279
+12-31 14:39:17.096   514   534 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:39:17.388   514   914 I ActivityTaskManager: START u0 {flg=0x14000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 10174
+12-31 14:39:17.452   514   531 D CoreBackPreview: Window{dbfbfd4 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@fd5e469, mPriority=0}
+12-31 14:39:19.200   514   534 D AutofillManagerService: onBackKeyPressed()
+12-31 14:39:19.210  6744  6744 D InputMethodManager: showSoftInput() view=com.urujlabs.thumbolt.ui.RaceBox{428345b VFED..C.. .F....ID 0,0-996,311 aid=1073742562} flags=0 reason=SHOW_SOFT_INPUT
+12-31 14:39:19.370   514   914 D CoreBackPreview: Window{dbfbfd4 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@6ac4187, mPriority=0}
+12-31 14:39:19.432   514   514 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073742562@1376195304
+12-31 14:39:19.450   514   914 D AutofillSession: createPendingIntent for request 116
+12-31 14:39:19.450   514   914 D ContentCapturePerUserService: Notified activity assist data for activity: Token{d2ea3b9 ActivityRecord{cd443fe u0 com.urujlabs.thumbolt/.ui.MainActivity} t17}} without a session Id
+12-31 14:39:19.451   514   531 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@35bb5b3, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 14:39:19.454   514   530 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:39:19.467  6270  6270 W AutofillChimeraService: Pending fill request while another request in the same session was triggered. [CONTEXT service_id=177 ]
+12-31 14:39:19.470   514   514 D AutofillSession: clearPendingIntentLocked
+12-31 14:39:19.470   514   514 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsResponseLocked called for:1073742562@1376195304
+12-31 14:39:19.470   514   514 D AutofillInlineSuggestionsRequestSession: maybeNotifyFillUiEventLoked(): hasSuggestionToShow=false, mPreviousHasNonPinSuggestionShow=false
+12-31 14:39:19.470   514   514 D AutofillInlineSuggestionsRequestSession: Send inline response: 0
+12-31 14:39:19.470  1652  1652 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:1376195304
+12-31 14:39:19.470   514   534 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:39:19.705   514   914 I ActivityTaskManager: START u0 {flg=0x14000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 10174
+12-31 14:39:19.725   514  1231 D CoreBackPreview: Window{dbfbfd4 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@b9e5f38, mPriority=0}
+12-31 14:39:24.396   514   534 D AutofillManagerService: onBackKeyPressed()
+12-31 14:39:24.411  6744  6744 D InputMethodManager: showSoftInput() view=com.urujlabs.thumbolt.ui.RaceBox{a87df65 VFED..C.. .F....ID 0,0-996,311 aid=1073742571} flags=0 reason=SHOW_SOFT_INPUT
+12-31 14:39:24.546   514   914 D CoreBackPreview: Window{dbfbfd4 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@d358f5a, mPriority=0}
+12-31 14:39:24.661   514   530 D AutofillSession: createPendingIntent for request 117
+12-31 14:39:24.661   514   530 D ContentCapturePerUserService: Notified activity assist data for activity: Token{d2ea3b9 ActivityRecord{cd443fe u0 com.urujlabs.thumbolt/.ui.MainActivity} t17}} without a session Id
+12-31 14:39:24.687   514   514 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073742571@1923823214
+12-31 14:39:24.689   514   530 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:39:24.693   514   530 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@35bb5b3, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 14:39:24.699  6270  6270 W AutofillChimeraService: Pending fill request while another request in the same session was triggered. [CONTEXT service_id=177 ]
+12-31 14:39:24.713   514   514 D AutofillSession: clearPendingIntentLocked
+12-31 14:39:24.714   514   514 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsResponseLocked called for:1073742571@1923823214
+12-31 14:39:24.714   514   514 D AutofillInlineSuggestionsRequestSession: maybeNotifyFillUiEventLoked(): hasSuggestionToShow=false, mPreviousHasNonPinSuggestionShow=false
+12-31 14:39:24.720   514   514 D AutofillInlineSuggestionsRequestSession: Send inline response: 0
+12-31 14:39:24.722   514   534 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:39:24.723  1652  1652 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:1923823214
+12-31 14:39:24.903   514   530 I ActivityTaskManager: START u0 {flg=0x14000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 10174
+12-31 14:39:24.935   514   531 D CoreBackPreview: Window{dbfbfd4 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@aee845f, mPriority=0}
+12-31 14:39:26.725   514   534 D AutofillManagerService: onBackKeyPressed()
+12-31 14:39:26.744  6744  6744 D InputMethodManager: showSoftInput() view=com.urujlabs.thumbolt.ui.RaceBox{6046cb VFED..C.. .F....ID 0,0-996,311 aid=1073742582} flags=0 reason=SHOW_SOFT_INPUT
+12-31 14:39:26.920   514   530 D CoreBackPreview: Window{dbfbfd4 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@c15c30c, mPriority=0}
+12-31 14:39:26.931   514   514 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073742582@1206919346
+12-31 14:39:26.964   514   914 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@35bb5b3, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 14:39:26.965   514   531 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:39:26.966   514  2659 D AutofillSession: createPendingIntent for request 118
+12-31 14:39:26.966   514  2659 D ContentCapturePerUserService: Notified activity assist data for activity: Token{d2ea3b9 ActivityRecord{cd443fe u0 com.urujlabs.thumbolt/.ui.MainActivity} t17}} without a session Id
+12-31 14:39:26.976  6270  6270 W AutofillChimeraService: Pending fill request while another request in the same session was triggered. [CONTEXT service_id=177 ]
+12-31 14:39:26.978   514   514 D AutofillSession: clearPendingIntentLocked
+12-31 14:39:26.979   514   514 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsResponseLocked called for:1073742582@1206919346
+12-31 14:39:26.979   514   514 D AutofillInlineSuggestionsRequestSession: maybeNotifyFillUiEventLoked(): hasSuggestionToShow=false, mPreviousHasNonPinSuggestionShow=false
+12-31 14:39:26.979   514   514 D AutofillInlineSuggestionsRequestSession: Send inline response: 0
+12-31 14:39:26.979  1652  1652 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:1206919346
+12-31 14:39:26.980   514   534 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:39:27.238   514   531 I ActivityTaskManager: START u0 {flg=0x14000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 10174
+12-31 14:39:27.256   514  1231 D CoreBackPreview: Window{dbfbfd4 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@f63a70e, mPriority=0}
+12-31 14:39:31.943   514   534 D AutofillManagerService: onBackKeyPressed()
+12-31 14:39:31.961  6744  6744 D InputMethodManager: showSoftInput() view=com.urujlabs.thumbolt.ui.RaceBox{41d0eac VFED..C.. .F....ID 0,0-996,229 aid=1073742591} flags=0 reason=SHOW_SOFT_INPUT
+12-31 14:39:32.090   514   530 D CoreBackPreview: Window{dbfbfd4 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@47d8f7d, mPriority=0}
+12-31 14:39:32.166   514   514 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073742591@1070595378
+12-31 14:39:32.182   514   530 D AutofillSession: createPendingIntent for request 119
+12-31 14:39:32.182   514   530 D ContentCapturePerUserService: Notified activity assist data for activity: Token{d2ea3b9 ActivityRecord{cd443fe u0 com.urujlabs.thumbolt/.ui.MainActivity} t17}} without a session Id
+12-31 14:39:32.182   514   530 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:39:32.183   514   530 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@35bb5b3, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 14:39:32.224  6270  6270 W AutofillChimeraService: Pending fill request while another request in the same session was triggered. [CONTEXT service_id=177 ]
+12-31 14:39:32.228   514   514 D AutofillSession: clearPendingIntentLocked
+12-31 14:39:32.228   514   514 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsResponseLocked called for:1073742591@1070595378
+12-31 14:39:32.228   514   514 D AutofillInlineSuggestionsRequestSession: maybeNotifyFillUiEventLoked(): hasSuggestionToShow=false, mPreviousHasNonPinSuggestionShow=false
+12-31 14:39:32.228   514   514 D AutofillInlineSuggestionsRequestSession: Send inline response: 0
+12-31 14:39:32.229  1652  1652 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:1070595378
+12-31 14:39:32.234   514   534 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:39:32.448   514  1231 I ActivityTaskManager: START u0 {flg=0x14000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 10174
+12-31 14:39:32.460   514  2659 D CoreBackPreview: Window{dbfbfd4 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@8463896, mPriority=0}
+12-31 14:39:37.157   514   534 D AutofillManagerService: onBackKeyPressed()
+12-31 14:39:37.177  6744  6744 D InputMethodManager: showSoftInput() view=com.urujlabs.thumbolt.ui.RaceBox{358a370 VFED..C.. .F....ID 0,0-996,311 aid=1073742600} flags=0 reason=SHOW_SOFT_INPUT
+12-31 14:39:37.327   514  1231 D CoreBackPreview: Window{dbfbfd4 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@19dd39c, mPriority=0}
+12-31 14:39:37.369   514   514 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073742600@1085033923
+12-31 14:39:37.374   514  1231 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:39:37.375   514  1231 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@35bb5b3, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 14:39:37.409   514   530 D AutofillSession: createPendingIntent for request 120
+12-31 14:39:37.409   514   530 D ContentCapturePerUserService: Notified activity assist data for activity: Token{d2ea3b9 ActivityRecord{cd443fe u0 com.urujlabs.thumbolt/.ui.MainActivity} t17}} without a session Id
+12-31 14:39:37.419  6270  6270 W AutofillChimeraService: Pending fill request while another request in the same session was triggered. [CONTEXT service_id=177 ]
+12-31 14:39:37.423   514   514 D AutofillSession: clearPendingIntentLocked
+12-31 14:39:37.423   514   514 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsResponseLocked called for:1073742600@1085033923
+12-31 14:39:37.423   514   514 D AutofillInlineSuggestionsRequestSession: maybeNotifyFillUiEventLoked(): hasSuggestionToShow=false, mPreviousHasNonPinSuggestionShow=false
+12-31 14:39:37.423   514   514 D AutofillInlineSuggestionsRequestSession: Send inline response: 0
+12-31 14:39:37.424   514   534 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:39:37.424  1652  1652 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:1085033923
+12-31 14:39:37.664   514  2659 I ActivityTaskManager: START u0 {flg=0x14000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 10174
+12-31 14:39:37.676   514  1231 D CoreBackPreview: Window{dbfbfd4 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@a16d559, mPriority=0}
+12-31 14:39:42.695   514   534 D AutofillManagerService: onBackKeyPressed()
+12-31 14:39:42.808  6744  6744 D InputMethodManager: showSoftInput() view=com.urujlabs.thumbolt.ui.RaceBox{8142cb VFED..C.. .F....ID 0,0-996,311 aid=1073742609} flags=0 reason=SHOW_SOFT_INPUT
+12-31 14:39:42.979   514  2659 D CoreBackPreview: Window{dbfbfd4 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@8c74acd, mPriority=0}
+12-31 14:39:43.029   514   514 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073742609@1592176936
+12-31 14:39:43.055   514  2659 D AutofillSession: createPendingIntent for request 121
+12-31 14:39:43.055   514  2659 D ContentCapturePerUserService: Notified activity assist data for activity: Token{d2ea3b9 ActivityRecord{cd443fe u0 com.urujlabs.thumbolt/.ui.MainActivity} t17}} without a session Id
+12-31 14:39:43.056   514  2659 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:39:43.057   514  2659 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@35bb5b3, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 14:39:43.073  6270  6270 W AutofillChimeraService: Pending fill request while another request in the same session was triggered. [CONTEXT service_id=177 ]
+12-31 14:39:43.091   514   514 D AutofillSession: clearPendingIntentLocked
+12-31 14:39:43.091   514   514 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsResponseLocked called for:1073742609@1592176936
+12-31 14:39:43.091   514   514 D AutofillInlineSuggestionsRequestSession: maybeNotifyFillUiEventLoked(): hasSuggestionToShow=false, mPreviousHasNonPinSuggestionShow=false
+12-31 14:39:43.091   514   514 D AutofillInlineSuggestionsRequestSession: Send inline response: 0
+12-31 14:39:43.091  1652  1652 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:1592176936
+12-31 14:39:43.094   514   534 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:39:43.266   514  2659 I ActivityTaskManager: START u0 {flg=0x14000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 10174
+12-31 14:39:43.285   514   817 D CoreBackPreview: Window{dbfbfd4 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@f568ca6, mPriority=0}
+12-31 14:39:47.948   514   534 D AutofillManagerService: onBackKeyPressed()
+12-31 14:39:47.961  6744  6744 D InputMethodManager: showSoftInput() view=com.urujlabs.thumbolt.ui.RaceBox{dae6ef7 VFED..C.. .F....ID 0,0-996,311 aid=1073742618} flags=0 reason=SHOW_SOFT_INPUT
+12-31 14:39:48.128   514   530 D CoreBackPreview: Window{dbfbfd4 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@9f8b02c, mPriority=0}
+12-31 14:39:48.178   514   514 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073742618@1424539327
+12-31 14:39:48.181   514   530 D AutofillSession: createPendingIntent for request 122
+12-31 14:39:48.181   514   530 D ContentCapturePerUserService: Notified activity assist data for activity: Token{d2ea3b9 ActivityRecord{cd443fe u0 com.urujlabs.thumbolt/.ui.MainActivity} t17}} without a session Id
+12-31 14:39:48.181   514   530 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:39:48.181   514   530 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@35bb5b3, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 14:39:48.195  6270  6270 W AutofillChimeraService: Pending fill request while another request in the same session was triggered. [CONTEXT service_id=177 ]
+12-31 14:39:48.209   514   514 D AutofillSession: clearPendingIntentLocked
+12-31 14:39:48.209   514   514 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsResponseLocked called for:1073742618@1424539327
+12-31 14:39:48.209   514   514 D AutofillInlineSuggestionsRequestSession: maybeNotifyFillUiEventLoked(): hasSuggestionToShow=false, mPreviousHasNonPinSuggestionShow=false
+12-31 14:39:48.209   514   514 D AutofillInlineSuggestionsRequestSession: Send inline response: 0
+12-31 14:39:48.210   514   534 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:39:48.211  1652  1652 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:1424539327
+12-31 14:39:48.457   514   914 I ActivityTaskManager: START u0 {flg=0x14000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 10174
+12-31 14:39:48.474   514  2659 D CoreBackPreview: Window{dbfbfd4 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@cbf5da9, mPriority=0}
+12-31 14:39:53.159   514   534 D AutofillManagerService: onBackKeyPressed()
+12-31 14:39:53.178  6744  6744 D InputMethodManager: showSoftInput() view=com.urujlabs.thumbolt.ui.RaceBox{8b9c0cb VFED..C.. .F....ID 0,0-996,311 aid=1073742627} flags=0 reason=SHOW_SOFT_INPUT
+12-31 14:39:53.314   514  2659 D CoreBackPreview: Window{dbfbfd4 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@d4bfaf4, mPriority=0}
+12-31 14:39:53.389   514   514 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073742627@1735203291
+12-31 14:39:53.391   514   530 D AutofillSession: createPendingIntent for request 123
+12-31 14:39:53.391   514   530 D ContentCapturePerUserService: Notified activity assist data for activity: Token{d2ea3b9 ActivityRecord{cd443fe u0 com.urujlabs.thumbolt/.ui.MainActivity} t17}} without a session Id
+12-31 14:39:53.391   514   530 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:39:53.391   514   530 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@35bb5b3, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 14:39:53.397  6270  6270 W AutofillChimeraService: Pending fill request while another request in the same session was triggered. [CONTEXT service_id=177 ]
+12-31 14:39:53.402   514   514 D AutofillSession: clearPendingIntentLocked
+12-31 14:39:53.402   514   514 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsResponseLocked called for:1073742627@1735203291
+12-31 14:39:53.402   514   514 D AutofillInlineSuggestionsRequestSession: maybeNotifyFillUiEventLoked(): hasSuggestionToShow=false, mPreviousHasNonPinSuggestionShow=false
+12-31 14:39:53.403   514   514 D AutofillInlineSuggestionsRequestSession: Send inline response: 0
+12-31 14:39:53.403   514   534 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:39:53.403  1652  1652 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:1735203291
+12-31 14:39:53.664   514  2659 I ActivityTaskManager: START u0 {flg=0x14000000 cmp=com.urujlabs.thumbolt/.ui.MainActivity (has extras)} from uid 10174
+12-31 14:39:53.695   514  1231 D CoreBackPreview: Window{dbfbfd4 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@5f3fc51, mPriority=0}
+12-31 14:39:58.776   514   534 D AutofillManagerService: onBackKeyPressed()
+12-31 14:39:58.924  6744  6744 D InputMethodManager: showSoftInput() view=com.urujlabs.thumbolt.ui.RaceBox{7aa814d VFED..C.. .F....ID 0,0-996,311 aid=1073742636} flags=0 reason=SHOW_SOFT_INPUT
+12-31 14:39:59.270   514  1231 D CoreBackPreview: Window{dbfbfd4 u0 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@eee3caf, mPriority=0}
+12-31 14:39:59.330   514   514 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073742636@46507489
+12-31 14:39:59.333   514   530 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:39:59.334   514   530 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=320] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@35bb5b3, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-31 14:39:59.336   514   530 D AutofillSession: createPendingIntent for request 124
+12-31 14:39:59.336   514   530 D ContentCapturePerUserService: Notified activity assist data for activity: Token{d2ea3b9 ActivityRecord{cd443fe u0 com.urujlabs.thumbolt/.ui.MainActivity} t17}} without a session Id
+12-31 14:39:59.341  6270  6270 W AutofillChimeraService: Pending fill request while another request in the same session was triggered. [CONTEXT service_id=177 ]
+12-31 14:39:59.359   514   514 D AutofillSession: clearPendingIntentLocked
+12-31 14:39:59.359   514   514 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsResponseLocked called for:1073742636@46507489
+12-31 14:39:59.359   514   514 D AutofillInlineSuggestionsRequestSession: maybeNotifyFillUiEventLoked(): hasSuggestionToShow=false, mPreviousHasNonPinSuggestionShow=false
+12-31 14:39:59.359   514   514 D AutofillInlineSuggestionsRequestSession: Send inline response: 0
+12-31 14:39:59.360   514   534 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-31 14:39:59.362  1652  1652 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:46507489
+12-31 14:39:59.408  6744  6762 I E2E     :   ok    pages stand clear of the clock (128 px)
+12-31 14:39:59.536  6744  6762 I E2E     : memory: TOTAL   163842   148336     7032      232   277004   175246   131570    35322
+12-31 14:39:59.536  6744  6762 I E2E     : ALL GOOD
+12-31 14:39:59.621  6715  6715 I AndroidRuntime: VM exiting with result code 0.
+12-31 14:39:59.645   514   530 I ActivityManager: Force stopping com.urujlabs.thumbolt appid=10174 user=0: finished inst
+12-31 14:39:59.646   514   530 I ActivityManager: Killing 6744:com.urujlabs.thumbolt/u0a174 (adj 0): stop com.urujlabs.thumbolt due to finished inst
+12-31 14:39:59.647   514   514 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:39:59.647   514   514 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-31 14:39:59.649   514   530 W ActivityTaskManager: Force removing ActivityRecord{cd443fe u0 com.urujlabs.thumbolt/.ui.MainActivity} t17 f}}: app died, no saved state
+12-31 14:39:59.657   514   530 W InputManager-JNI: Input channel object 'dbfbfd4 com.urujlabs.thumbolt/com.urujlabs.thumbolt.ui.MainActivity (client)' was disposed without first being removed with the input manager!
+12-31 14:39:59.717   514   530 V ActivityManager: Got obituary of 6744:com.urujlabs.thumbolt
+12-31 14:39:59.723   514  2659 I WindowManager: WIN DEATH: Window{7cca722 u0 InputMethod}
+12-31 14:39:59.723   514  2659 W InputManager-JNI: Input channel object '7cca722 InputMethod (client)' was disposed without first being removed with the input manager!
+12-31 14:39:59.724   514  1231 E BiometricService/AuthSession: Binder died, session: State: 9, cancelled: false, isCrypto: false, PreAuthInfo: BiometricRequested: true, StrengthRequested: 15, CredentialRequested: true, Eligible:{}, Ineligible:{ID(0), oemStrength: 15, updatedStrength: 15, modality 2, state: 0, cookie: 0:7 }, CredentialAvailable: true, , requestId: 1
+12-31 14:39:59.725   514   514 W BiometricService: handleClientDied: AuthSession is not current
