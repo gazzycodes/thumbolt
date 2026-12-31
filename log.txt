@@ -1,0 +1,500 @@
+12-31 08:55:11.284   734   734 D AvrcpMediaPlayerList: Name of package changed: com.urujlabs.thumbolt
+12-31 08:55:11.284   519   839 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+12-31 08:55:11.285   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-31 08:55:11.285   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-31 08:55:11.285   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-31 08:55:11.285   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-31 08:55:11.285   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-31 08:55:11.286  1766  1766 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 (has extras) }
+12-31 08:55:11.288  1759  1759 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.urujlabs.thumbolt. Reason: package android.intent.action.PACKAGE_ADDED
+12-31 08:55:11.351  1223  5586 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-31 08:55:11.352  1223  5513 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-31 08:55:11.384  1448  5602 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-31 08:55:11.401  1448  5602 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://hyodnlmDliEgLU_nJBNu_t5hIz0oTV3D4swLy14tjzKZ3d6WWcfs0vMuPOc4ZpJhOXOAmAvDXCCRDRVGCCp0uA==@com.urujlabs.thumbolt/ was not found. Marking affiliation data as stale...
+12-31 08:55:11.404  1448  5597 I FontsPackageChangeOp: Package com.urujlabs.thumbolt has no metadata
+12-31 08:55:11.466   519   581 V BackupManagerService: [UserID:0] restoreAtInstall pkg=com.urujlabs.thumbolt.pairtest token=2 restoreSet=0
+12-31 08:55:11.471  1759  1759 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.urujlabs.thumbolt.pairtest. Reason: package android.intent.action.PACKAGE_ADDED
+12-31 08:55:11.471   519   837 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt.pairtest flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+12-31 08:55:11.473  1766  1766 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt.pairtest flg=0x4000010 (has extras) }
+12-31 08:55:11.474   734   734 D AvrcpMediaPlayerList: Name of package changed: com.urujlabs.thumbolt.pairtest
+12-31 08:55:11.475   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt.pairtest flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-31 08:55:11.475   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt.pairtest flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-31 08:55:11.475   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt.pairtest flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-31 08:55:11.475   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt.pairtest flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-31 08:55:11.475   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt.pairtest flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-31 08:55:11.482  1223  5584 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt.pairtest flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-31 08:55:11.482  1223  5587 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt.pairtest flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-31 08:55:11.483  1448  5607 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.thumbolt.pairtest flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-31 08:55:11.484  1448  5597 I FontsPackageChangeOp: Package com.urujlabs.thumbolt.pairtest has no metadata
+12-31 08:55:11.496  1448  5607 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://vbT4ClI3Xb0-ienHCwvr1grEBBj4JpiKZb1Exwt283QAw6qpGrxKHnZrQdnHf_Abw1DJB7ss6ikNH5Icpp-X5A==@com.urujlabs.thumbolt.pairtest/ was not found. Marking affiliation data as stale...
+12-31 08:55:11.751  5621  5621 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 08:55:11.753  5621  5621 I AndroidRuntime: Using default boot image
+12-31 08:55:11.753  5621  5621 I AndroidRuntime: Leaving lock profiling enabled
+12-31 08:55:11.797  5621  5621 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-31 08:55:11.799   519  2021 I ActivityManager: Force stopping com.urujlabs.thumbolt.pairtest appid=10168 user=0: start instr
+12-31 08:55:11.807   519   566 I ActivityManager: Start proc 5636:com.urujlabs.thumbolt.pairtest/u0a168 for added application com.urujlabs.thumbolt.pairtest
+12-31 08:55:12.032  5636  5658 I E2E     : Android 30, 0.210
+12-31 08:55:12.060   519   566 I ActivityManager: Start proc 5688:com.urujlabs.thumbolt/u0a167 for service {com.urujlabs.thumbolt/com.urujlabs.thumbolt.ime.KeyboardService}
+12-31 08:55:12.206   519  1813 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2274) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.9} unchanged for IME proc com.urujlabs.thumbolt
+12-31 08:55:12.207   519  1813 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2274) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.9} unchanged for IME proc com.urujlabs.thumbolt
+12-31 08:55:12.762  5636  5658 I E2E     : - without LinkWand
+12-31 08:55:12.763   519  2693 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10168
+12-31 08:55:12.777  5636  5636 I E2E     : field made, again=false
+12-31 08:55:13.571   519   564 D ArtManagerInternalImpl: /data/misc/iorapd/com.urujlabs.thumbolt.pairtest/1/com.urujlabs.thumbolt.FieldActivity/compiled_traces/compiled_trace.pb doesn't exist
+12-31 08:55:13.573   519   564 I ActivityTaskManager: Displayed com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity: +806ms
+12-31 08:55:13.736   519   845 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@fcdb8dd, hostDisplayId = 0 }
+12-31 08:55:17.226   519   596 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10168
+12-31 08:55:17.246   519   842 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@fcdb8dd, hostDisplayId = 0 }
+12-31 08:55:19.469  5636  5658 I E2E     :   ok    the menu opens
+12-31 08:55:19.487  5636  5658 I E2E     :   ok    nothing about a PC in it
+12-31 08:55:20.123   519   842 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10168
+12-31 08:55:20.141   519  1817 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@fcdb8dd, hostDisplayId = 0 }
+12-31 08:55:23.268  5636  5658 I E2E     :   ok    copying is just copying
+12-31 08:55:23.268  5636  5658 I E2E     : - LinkWand is there, no PC yet
+12-31 08:55:23.302  1759  5552 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.urujlabs.linkwand. Reason: op android:read_external_storage
+12-31 08:55:23.302  1759  5552 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.urujlabs.linkwand. Reason: op android:read_external_storage
+12-31 08:55:23.304   519   581 I PackageDexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/~~FZHDrDmTdE0S_nZPhJ2x7A==/com.urujlabs.linkwand-QRLuKqNY3htvVQqYFcP99A==/base.apk pkg=com.urujlabs.linkwand isa=x86_64 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/~~FZHDrDmTdE0S_nZPhJ2x7A==/com.urujlabs.linkwand-QRLuKqNY3htvVQqYFcP99A==/oat classLoaderContext=PCL[]{}
+12-31 08:55:23.305   449   534 V installd: DexInv: --- BEGIN '/data/app/~~FZHDrDmTdE0S_nZPhJ2x7A==/com.urujlabs.linkwand-QRLuKqNY3htvVQqYFcP99A==/base.apk' ---
+12-31 08:55:23.321  5789  5789 I dex2oat32: /apex/com.android.art/bin/dex2oat32 --input-vdex-fd=-1 --output-vdex-fd=9 --updatable-bcp-packages-file=/system/etc/updatable-bcp-packages.txt --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=speed-profile --classpath-dir=/data/app/~~FZHDrDmTdE0S_nZPhJ2x7A==/com.urujlabs.linkwand-QRLuKqNY3htvVQqYFcP99A== --class-loader-context=PCL[]{} --generate-mini-debug-info --compact-dex-level=none --compilation-reason=install
+12-31 08:55:23.430   449   534 V installd: DexInv: --- END '/data/app/~~FZHDrDmTdE0S_nZPhJ2x7A==/com.urujlabs.linkwand-QRLuKqNY3htvVQqYFcP99A==/base.apk' (success) ---
+12-31 08:55:23.435  1759  1759 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.urujlabs.linkwand. Reason: package android.intent.action.PACKAGE_ADDED
+12-31 08:55:23.436  1766  1766 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) }
+12-31 08:55:23.437   734   734 D AvrcpMediaPlayerList: Name of package changed: com.urujlabs.linkwand
+12-31 08:55:23.440   519  1817 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+12-31 08:55:23.447   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-31 08:55:23.447   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-31 08:55:23.452   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-31 08:55:23.452   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-31 08:55:23.452   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-31 08:55:23.458  5636  5658 I E2E     :         Success, LinkWand 0.247
+12-31 08:55:23.474  1223  5584 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.linkwand flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-31 08:55:23.475  1223  5584 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.linkwand flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-31 08:55:23.476  1448  5816 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.linkwand flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-31 08:55:23.476  1448  5804 I FontsPackageChangeOp: Package com.urujlabs.linkwand has no metadata
+12-31 08:55:23.497  1448  5816 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://a2bRMNdWLQC3sPRHBBGsv5N4XkyCpeaaUYWUNKKhoatvV4IxyHjvOHCXpAuUSlqx7HcKoYCN3dXbjjNDwZAIyA==@com.urujlabs.linkwand/ was not found. Marking affiliation data as stale...
+12-31 08:55:23.994   519  1817 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10168
+12-31 08:55:24.006   519  1843 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@fcdb8dd, hostDisplayId = 0 }
+12-31 08:55:25.607   519   566 I ActivityManager: Start proc 5836:com.urujlabs.linkwand/u0a169 for content provider {com.urujlabs.linkwand/com.urujlabs.linkwand.app.Bridge}
+12-31 08:55:30.227   519  5861 I PackageDexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/~~tkkLkwn56Jkq-hE3royCUA==/com.urujlabs.thumbolt.pairtest-qnVDVNwdCzallPhW0saDyQ==/base.apk pkg=com.urujlabs.thumbolt.pairtest isa=x86_64 dexoptFlags=boot_complete,debuggable,public,enable_hidden_api_checks targetFilter=verify oatDir=/data/app/~~tkkLkwn56Jkq-hE3royCUA==/com.urujlabs.thumbolt.pairtest-qnVDVNwdCzallPhW0saDyQ==/oat classLoaderContext=PCL[]{}
+12-31 08:55:30.227   449   534 V installd: DexInv: --- BEGIN '/data/app/~~tkkLkwn56Jkq-hE3royCUA==/com.urujlabs.thumbolt.pairtest-qnVDVNwdCzallPhW0saDyQ==/base.apk' ---
+12-31 08:55:30.237  5900  5900 I dex2oat32: /apex/com.android.art/bin/dex2oat32 --input-vdex-fd=-1 --output-vdex-fd=9 --updatable-bcp-packages-file=/system/etc/updatable-bcp-packages.txt --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=verify --debuggable --classpath-dir=/data/app/~~tkkLkwn56Jkq-hE3royCUA==/com.urujlabs.thumbolt.pairtest-qnVDVNwdCzallPhW0saDyQ== --class-loader-context=PCL[]{} --generate-mini-debug-info --compact-dex-level=none --compilation-reason=boot
+12-31 08:55:30.275   449   534 V installd: DexInv: --- END '/data/app/~~tkkLkwn56Jkq-hE3royCUA==/com.urujlabs.thumbolt.pairtest-qnVDVNwdCzallPhW0saDyQ==/base.apk' (success) ---
+12-31 08:55:30.343   519  5861 I BackgroundDexOptService: Pinning optimized code {android, com.urujlabs.thumbolt.pairtest}
+12-31 08:55:30.343   519  5861 D IorapForwardingService: onPackagesUpdated: com.urujlabs.thumbolt.pairtest
+12-31 08:55:30.407  5636  5658 I E2E     :   ok    nothing goes anywhere
+12-31 08:55:30.428  5636  5658 I E2E     :   ok    the keyboard doesn't mind
+12-31 08:55:30.429   519  1817 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10168
+12-31 08:55:30.442   519  1817 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@fcdb8dd, hostDisplayId = 0 }
+12-31 08:55:31.433   519   581 I AppsFilter: interaction: PackageSetting{dba9708 com.urujlabs.thumbolt.pairtest/10168} -> PackageSetting{aa6eea1 com.google.android.gm/10134} BLOCKED
+12-31 08:55:32.671  5636  5658 I E2E     :   ok    its switch is in the menu now, and on
+12-31 08:55:33.105  5636  5658 I E2E     : - a PC
+12-31 08:55:34.612   519  1814 I ActivityTaskManager: START u0 {act=android.intent.action.VIEW dat=linkwand://pair?v=1&s=_hJI4osXbzfiAhLv19QN6w&f=zStfcX-wS8IMb61F_0Ev1khC4ttEvzQOwcuP5HUUea8&n=Test PC flg=0x10000000 pkg=com.urujlabs.linkwand cmp=com.urujlabs.linkwand/.ui.MainActivity} from uid 10168
+12-31 08:55:34.664   519  2951 E ClipboardService: Denying clipboard access to com.urujlabs.thumbolt.pairtest, application is not in focus nor is it a system service for user 0
+12-31 08:55:35.906   519   564 D ArtManagerInternalImpl: /data/misc/iorapd/com.urujlabs.linkwand/247/com.urujlabs.linkwand.ui.MainActivity/compiled_traces/compiled_trace.pb doesn't exist
+12-31 08:55:35.916   519   564 I ActivityTaskManager: Displayed com.urujlabs.linkwand/.ui.MainActivity: +1s293ms
+12-31 08:55:38.769   454   454 I keystore: del USRPKEY_linkwand 10169
+12-31 08:55:38.769   454   454 I keystore: del USRSKEY_linkwand 10169
+12-31 08:55:38.769   454   454 I keystore: del USRCERT_linkwand 10169
+12-31 08:55:38.770   454   454 I keystore: del CACERT_linkwand 10169
+12-31 08:55:39.636  5836  5836 I TetheringManager: registerTetheringEventCallback:com.urujlabs.linkwand
+12-31 08:55:39.644   753   753 D TileServices: Couldn't find tile for ComponentInfo{com.urujlabs.linkwand/com.urujlabs.linkwand.app.ToPcTile}
+12-31 08:55:39.644   753   753 D TileServices: Couldn't find tile for ComponentInfo{com.urujlabs.linkwand/com.urujlabs.linkwand.app.FromPcTile}
+12-31 08:55:39.645   753   753 D TileServices: Couldn't find tile for ComponentInfo{com.urujlabs.linkwand/com.urujlabs.linkwand.app.ClipTile}
+12-31 08:55:39.890   753   753 D InterruptionStateProvider: No bubble up: not allowed to bubble: 0|com.urujlabs.linkwand|1|null|10169
+12-31 08:55:39.890   753   753 D InterruptionStateProvider: No heads up: unimportant notification: 0|com.urujlabs.linkwand|1|null|10169
+12-31 08:55:39.899   753   753 D InterruptionStateProvider: No bubble up: not allowed to bubble: 0|com.urujlabs.linkwand|1|null|10169
+12-31 08:55:39.899   753   753 D InterruptionStateProvider: No heads up: unimportant notification: 0|com.urujlabs.linkwand|1|null|10169
+12-31 08:55:40.550   753   753 D TileServices: Couldn't find tile for ComponentInfo{com.urujlabs.linkwand/com.urujlabs.linkwand.app.ToPcTile}
+12-31 08:55:40.550   753   753 D TileServices: Couldn't find tile for ComponentInfo{com.urujlabs.linkwand/com.urujlabs.linkwand.app.FromPcTile}
+12-31 08:55:40.551   753   753 D TileServices: Couldn't find tile for ComponentInfo{com.urujlabs.linkwand/com.urujlabs.linkwand.app.ClipTile}
+12-31 08:55:40.755   753   753 D InterruptionStateProvider: No bubble up: not allowed to bubble: 0|com.urujlabs.linkwand|1|null|10169
+12-31 08:55:40.755   753   753 D InterruptionStateProvider: No heads up: unimportant notification: 0|com.urujlabs.linkwand|1|null|10169
+12-31 08:55:41.190  5636  5658 I E2E     :   ok    phone and PC are paired
+12-31 08:55:46.196  5636  5658 I E2E     : - copy here, paste there
+12-31 08:55:46.708   519  2021 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10168
+12-31 08:55:49.789   519   564 D ArtManagerInternalImpl: /data/misc/iorapd/com.urujlabs.thumbolt.pairtest/1/com.urujlabs.thumbolt.FieldActivity/compiled_traces/compiled_trace.pb doesn't exist
+12-31 08:55:49.863   519   554 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@fcdb8dd, hostDisplayId = 0 }
+12-31 08:55:51.879  5636  5658 I E2E     :   ok    it is on the PC, 511 ms after copying
+12-31 08:55:52.760   519   581 I AppsFilter: interaction: PackageSetting{dba9708 com.urujlabs.thumbolt.pairtest/10168} -> PackageSetting{af5c61 com.google.android.googlequicksearchbox/10123} BLOCKED
+12-31 08:55:54.877  5636  5658 I E2E     :   ok    once: [Hello from the phone]
+12-31 08:55:54.896   519  1813 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.OtherActivity (has extras)} from uid 10168
+12-31 08:55:55.130   519   564 I ActivityTaskManager: Displayed com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.OtherActivity: +233ms
+12-31 08:55:59.597  5636  5658 I E2E     :   ok    also with the keyboard closed: [Copied with no keyboard on screen]
+12-31 08:56:00.100   519  2694 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10168
+12-31 08:56:00.233   519   553 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@fcdb8dd, hostDisplayId = 0 }
+12-31 08:56:04.814  5636  5658 I E2E     :   ok    every script, emoji and line break arrives whole
+12-31 08:56:05.316   519  2694 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10168
+12-31 08:56:05.349   519  2694 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@fcdb8dd, hostDisplayId = 0 }
+12-31 08:56:12.462  5636  5658 I E2E     :   ok    150,000 letters in one piece: 150000
+12-31 08:56:12.981   519  2694 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10168
+12-31 08:56:13.015   519   553 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@fcdb8dd, hostDisplayId = 0 }
+12-31 08:56:20.642  5636  5658 I E2E     :   ok    twelve copies in one second: in order, none twice, the last one there: 12
+12-31 08:56:21.145   519  4341 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10168
+12-31 08:56:21.166   519  4341 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@fcdb8dd, hostDisplayId = 0 }
+12-31 08:56:31.285  5636  5658 I E2E     :   ok    six copies, one every 600 ms: all of them
+12-31 08:56:31.787   519  1892 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10168
+12-31 08:56:31.805   519   554 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@fcdb8dd, hostDisplayId = 0 }
+12-31 08:56:36.607  5636  5658 I E2E     :   ok    one copy reported three times goes once: [the same]
+12-31 08:56:36.608  5636  5658 I E2E     : - the other way, without an echo
+12-31 08:56:39.652   519  1892 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10168
+12-31 08:56:39.674   519   554 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@fcdb8dd, hostDisplayId = 0 }
+12-31 08:56:40.559  5636  5658 I E2E     :   ok    it came to the phone: From the PC to the phone
+12-31 08:56:45.063  5636  5658 I E2E     :   ok    and is not sent back: []
+12-31 08:56:45.565   519  1892 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10168
+12-31 08:56:45.588   519  2693 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@fcdb8dd, hostDisplayId = 0 }
+12-31 08:56:50.204  5636  5658 I E2E     :   ok    the next copy goes as before
+12-31 08:56:50.205  5636  5658 I E2E     : - private things stay here
+12-31 08:56:50.707   519  2693 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10168
+12-31 08:56:50.721   519  2693 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@fcdb8dd, hostDisplayId = 0 }
+12-31 08:56:56.338  5636  5658 I E2E     :   ok    marked as secret: []
+12-31 08:56:56.840   519  4341 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10168
+12-31 08:56:56.853   519  2693 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@fcdb8dd, hostDisplayId = 0 }
+12-31 08:57:02.468  5636  5658 I E2E     :   ok    in a password box: []
+12-31 08:57:02.971   519   554 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10168
+12-31 08:57:02.987   519  2693 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@fcdb8dd, hostDisplayId = 0 }
+12-31 08:57:08.600  5636  5658 I E2E     :   ok    in a private box: []
+12-31 08:57:09.102   519  1892 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10168
+12-31 08:57:09.130   519  2693 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@fcdb8dd, hostDisplayId = 0 }
+12-31 08:57:13.733  5636  5658 I E2E     :   ok    looks private, 19 letters: []
+12-31 08:57:14.236   519   554 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10168
+12-31 08:57:14.254   519   554 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@fcdb8dd, hostDisplayId = 0 }
+12-31 08:57:18.868  5636  5658 I E2E     :   ok    looks private, 18 letters: []
+12-31 08:57:19.371   519  1892 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10168
+12-31 08:57:19.386   519   554 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@fcdb8dd, hostDisplayId = 0 }
+12-31 08:57:23.998  5636  5658 I E2E     :   ok    looks private, 24 letters: []
+12-31 08:57:24.501   519  1892 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10168
+12-31 08:57:24.526   519  4761 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@fcdb8dd, hostDisplayId = 0 }
+12-31 08:57:29.131  5636  5658 I E2E     :   ok    looks private, 11 letters: []
+12-31 08:57:29.634   519  4761 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10168
+12-31 08:57:29.657   519  1892 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@fcdb8dd, hostDisplayId = 0 }
+12-31 08:57:34.262  5636  5658 I E2E     :   ok    looks private, 6 letters: []
+12-31 08:57:34.262  5636  5658 I E2E     : - unless the person says so
+12-31 08:57:34.263   519   846 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10168
+12-31 08:57:34.282   519   553 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@fcdb8dd, hostDisplayId = 0 }
+12-31 08:57:35.988   519   553 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10168
+12-31 08:57:36.009   519  4761 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@fcdb8dd, hostDisplayId = 0 }
+12-31 08:57:38.214   519   554 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10168
+12-31 08:57:38.238   519  2694 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@fcdb8dd, hostDisplayId = 0 }
+12-31 08:57:46.466  5636  5658 I E2E     :   ok    one tap on Send, and it is there: [482193]
+12-31 08:57:46.924  5636  5658 I E2E     : - switched off
+12-31 08:57:46.925   519  4761 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10168
+12-31 08:57:46.938   519  1892 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@fcdb8dd, hostDisplayId = 0 }
+12-31 08:57:49.663  5636  5658 I E2E     :   ok    one tap in the menu
+12-31 08:57:49.847  5636  5658 I E2E     :   ok    it says off
+12-31 08:57:50.974   519  2694 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10168
+12-31 08:57:50.999   519  1892 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@fcdb8dd, hostDisplayId = 0 }
+12-31 08:57:57.609  5636  5658 I E2E     :   ok    nothing leaves the phone: []
+12-31 08:57:57.609   519  2694 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10168
+12-31 08:57:57.636   519   554 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@fcdb8dd, hostDisplayId = 0 }
+12-31 08:58:00.385  5636  5658 I E2E     :   ok    the list of copies says so too
+12-31 08:58:01.313  5636  5658 I E2E     :   ok    and has the same switch
+12-31 08:58:01.322  5636  5658 I E2E     :   ok    on again
+12-31 08:58:03.167   519   553 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10168
+12-31 08:58:03.195   519  2694 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@fcdb8dd, hostDisplayId = 0 }
+12-31 08:58:07.798  5636  5658 I E2E     :   ok    and copies go again: [for the PC again]
+12-31 08:58:07.798  5636  5658 I E2E     : - switched off in LinkWand
+12-31 08:58:07.799   519   553 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 pkg=com.urujlabs.linkwand cmp=com.urujlabs.linkwand/.ui.MainActivity} from uid 10168
+12-31 08:58:07.964   519   564 D ArtManagerInternalImpl: /data/misc/iorapd/com.urujlabs.linkwand/247/com.urujlabs.linkwand.ui.MainActivity/compiled_traces/compiled_trace.pb doesn't exist
+12-31 08:58:08.330   753   753 D InterruptionStateProvider: No bubble up: not allowed to bubble: 0|com.urujlabs.linkwand|1|null|10169
+12-31 08:58:08.333   753   753 D InterruptionStateProvider: No heads up: unimportant notification: 0|com.urujlabs.linkwand|1|null|10169
+12-31 08:58:15.526  6549  6549 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 08:58:15.527  6549  6549 I AndroidRuntime: Using default boot image
+12-31 08:58:15.527  6549  6549 I AndroidRuntime: Leaving lock profiling enabled
+12-31 08:58:15.571  6549  6549 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 08:58:16.063  6549  6549 D AndroidRuntime: Shutting down VM
+12-31 08:58:17.260  6566  6566 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 08:58:17.261  6566  6566 I AndroidRuntime: Using default boot image
+12-31 08:58:17.261  6566  6566 I AndroidRuntime: Leaving lock profiling enabled
+12-31 08:58:17.310  6566  6566 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 08:58:17.731  6566  6566 D AndroidRuntime: Shutting down VM
+12-31 08:58:18.929  6582  6582 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 08:58:18.930  6582  6582 I AndroidRuntime: Using default boot image
+12-31 08:58:18.930  6582  6582 I AndroidRuntime: Leaving lock profiling enabled
+12-31 08:58:18.973  6582  6582 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 08:58:19.404  6582  6582 D AndroidRuntime: Shutting down VM
+12-31 08:58:20.592  6598  6598 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 08:58:20.593  6598  6598 I AndroidRuntime: Using default boot image
+12-31 08:58:20.593  6598  6598 I AndroidRuntime: Leaving lock profiling enabled
+12-31 08:58:20.641  6598  6598 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 08:58:21.115  6598  6598 D AndroidRuntime: Shutting down VM
+12-31 08:58:22.343  6614  6614 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 08:58:22.344  6614  6614 I AndroidRuntime: Using default boot image
+12-31 08:58:22.344  6614  6614 I AndroidRuntime: Leaving lock profiling enabled
+12-31 08:58:22.388  6614  6614 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 08:58:22.854  6614  6614 D AndroidRuntime: Shutting down VM
+12-31 08:58:24.079  6630  6630 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 08:58:24.080  6630  6630 I AndroidRuntime: Using default boot image
+12-31 08:58:24.080  6630  6630 I AndroidRuntime: Leaving lock profiling enabled
+12-31 08:58:24.125  6630  6630 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 08:58:24.567  6630  6630 D AndroidRuntime: Shutting down VM
+12-31 08:58:25.782  6646  6646 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 08:58:25.783  6646  6646 I AndroidRuntime: Using default boot image
+12-31 08:58:25.783  6646  6646 I AndroidRuntime: Leaving lock profiling enabled
+12-31 08:58:25.827  6646  6646 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 08:58:26.275  6646  6646 D AndroidRuntime: Shutting down VM
+12-31 08:58:27.456  6662  6662 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 08:58:27.457  6662  6662 I AndroidRuntime: Using default boot image
+12-31 08:58:27.457  6662  6662 I AndroidRuntime: Leaving lock profiling enabled
+12-31 08:58:27.501  6662  6662 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 08:58:27.967  6662  6662 D AndroidRuntime: Shutting down VM
+12-31 08:58:29.166  6678  6678 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 08:58:29.167  6678  6678 I AndroidRuntime: Using default boot image
+12-31 08:58:29.167  6678  6678 I AndroidRuntime: Leaving lock profiling enabled
+12-31 08:58:29.219  6678  6678 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 08:58:29.707  6678  6678 D AndroidRuntime: Shutting down VM
+12-31 08:58:33.500  5636  5658 I E2E     :   ok    LinkWand's own switch found
+12-31 08:58:34.003   519  4341 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10168
+12-31 08:58:37.415   519   564 D ArtManagerInternalImpl: /data/misc/iorapd/com.urujlabs.thumbolt.pairtest/1/com.urujlabs.thumbolt.FieldActivity/compiled_traces/compiled_trace.pb doesn't exist
+12-31 08:58:37.424   519   846 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@fcdb8dd, hostDisplayId = 0 }
+12-31 08:58:38.944  5836  5854 E DatabaseUtils: 	at com.urujlabs.linkwand.app.Bridge.call(Unknown Source:203)
+12-31 08:58:43.961  5636  5658 I E2E     :   ok    nothing goes: []
+12-31 08:58:43.962   519  2694 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10168
+12-31 08:58:44.000   519   554 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@fcdb8dd, hostDisplayId = 0 }
+12-31 08:58:46.392  5836  5854 E DatabaseUtils: 	at com.urujlabs.linkwand.app.Bridge.call(Unknown Source:203)
+12-31 08:58:46.770  5636  5658 I E2E     :   ok    the list of copies says why
+12-31 08:58:47.193   519   846 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 pkg=com.urujlabs.linkwand cmp=com.urujlabs.linkwand/.ui.MainActivity} from uid 10168
+12-31 08:58:47.372   519   564 D ArtManagerInternalImpl: /data/misc/iorapd/com.urujlabs.linkwand/247/com.urujlabs.linkwand.ui.MainActivity/compiled_traces/compiled_trace.pb doesn't exist
+12-31 08:58:47.779   753   753 D InterruptionStateProvider: No bubble up: not allowed to bubble: 0|com.urujlabs.linkwand|1|null|10169
+12-31 08:58:47.782   753   753 D InterruptionStateProvider: No heads up: unimportant notification: 0|com.urujlabs.linkwand|1|null|10169
+12-31 08:58:56.208   519  1817 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10168
+12-31 08:58:57.707   519   564 D ArtManagerInternalImpl: /data/misc/iorapd/com.urujlabs.thumbolt.pairtest/1/com.urujlabs.thumbolt.FieldActivity/compiled_traces/compiled_trace.pb doesn't exist
+12-31 08:58:57.727   519   846 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@fcdb8dd, hostDisplayId = 0 }
+12-31 08:59:02.730  5636  5658 I E2E     :   ok    on again: [LinkWand says yes]
+12-31 08:59:02.730  5636  5658 I E2E     : - switched off on the PC
+12-31 08:59:02.735   753   753 D TileServices: Couldn't find tile for ComponentInfo{com.urujlabs.linkwand/com.urujlabs.linkwand.app.ToPcTile}
+12-31 08:59:02.735   753   753 D TileServices: Couldn't find tile for ComponentInfo{com.urujlabs.linkwand/com.urujlabs.linkwand.app.FromPcTile}
+12-31 08:59:02.735   753   753 D TileServices: Couldn't find tile for ComponentInfo{com.urujlabs.linkwand/com.urujlabs.linkwand.app.ClipTile}
+12-31 08:59:02.939   753   753 D InterruptionStateProvider: No bubble up: not allowed to bubble: 0|com.urujlabs.linkwand|1|null|10169
+12-31 08:59:02.939   753   753 D InterruptionStateProvider: No heads up: unimportant notification: 0|com.urujlabs.linkwand|1|null|10169
+12-31 08:59:05.234   519   845 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10168
+12-31 08:59:05.257   519  4341 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@fcdb8dd, hostDisplayId = 0 }
+12-31 08:59:11.863  5636  5658 I E2E     :   ok    nothing goes: []
+12-31 08:59:11.864   519   845 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10168
+12-31 08:59:11.891   519  2694 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@fcdb8dd, hostDisplayId = 0 }
+12-31 08:59:14.620  5636  5658 I E2E     :   ok    the list of copies says so
+12-31 08:59:15.051   753   753 D TileServices: Couldn't find tile for ComponentInfo{com.urujlabs.linkwand/com.urujlabs.linkwand.app.ToPcTile}
+12-31 08:59:15.052   753   753 D TileServices: Couldn't find tile for ComponentInfo{com.urujlabs.linkwand/com.urujlabs.linkwand.app.FromPcTile}
+12-31 08:59:15.052   753   753 D TileServices: Couldn't find tile for ComponentInfo{com.urujlabs.linkwand/com.urujlabs.linkwand.app.ClipTile}
+12-31 08:59:15.255   753   753 D InterruptionStateProvider: No bubble up: not allowed to bubble: 0|com.urujlabs.linkwand|1|null|10169
+12-31 08:59:15.255   753   753 D InterruptionStateProvider: No heads up: unimportant notification: 0|com.urujlabs.linkwand|1|null|10169
+12-31 08:59:17.551   519  2694 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10168
+12-31 08:59:17.570   519   845 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@fcdb8dd, hostDisplayId = 0 }
+12-31 08:59:22.684  5636  5658 I E2E     :   ok    on again: [the PC says yes]
+12-31 08:59:22.684  5636  5658 I E2E     : - its earlier version beside it
+12-31 08:59:22.719  1759  5552 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.uruj.sidekick. Reason: op android:read_external_storage
+12-31 08:59:22.719  1759  5552 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.uruj.sidekick. Reason: op android:read_external_storage
+12-31 08:59:22.721   519   581 I PackageDexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/~~m0OG-iF8Joqi2f5aH8OF1A==/com.uruj.sidekick-9QjEDWwgcLRDed4g-vT1VQ==/base.apk pkg=com.uruj.sidekick isa=x86_64 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/~~m0OG-iF8Joqi2f5aH8OF1A==/com.uruj.sidekick-9QjEDWwgcLRDed4g-vT1VQ==/oat classLoaderContext=PCL[]{}
+12-31 08:59:22.721   449   534 V installd: DexInv: --- BEGIN '/data/app/~~m0OG-iF8Joqi2f5aH8OF1A==/com.uruj.sidekick-9QjEDWwgcLRDed4g-vT1VQ==/base.apk' ---
+12-31 08:59:22.729  6789  6789 I dex2oat32: /apex/com.android.art/bin/dex2oat32 --input-vdex-fd=-1 --output-vdex-fd=9 --updatable-bcp-packages-file=/system/etc/updatable-bcp-packages.txt --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=speed-profile --classpath-dir=/data/app/~~m0OG-iF8Joqi2f5aH8OF1A==/com.uruj.sidekick-9QjEDWwgcLRDed4g-vT1VQ== --class-loader-context=PCL[]{} --generate-mini-debug-info --compact-dex-level=none --compilation-reason=install
+12-31 08:59:22.829   449   534 V installd: DexInv: --- END '/data/app/~~m0OG-iF8Joqi2f5aH8OF1A==/com.uruj.sidekick-9QjEDWwgcLRDed4g-vT1VQ==/base.apk' (success) ---
+12-31 08:59:22.830   519   581 I AppsFilter: interaction: PackageSetting{dba9708 com.urujlabs.thumbolt.pairtest/10168} -> PackageSetting{55e78a com.uruj.sidekick/10170} BLOCKED
+12-31 08:59:22.833  1759  1759 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.uruj.sidekick. Reason: package android.intent.action.PACKAGE_ADDED
+12-31 08:59:22.835  5636  5658 I E2E     :         Success
+12-31 08:59:22.839  1766  1766 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.uruj.sidekick flg=0x4000010 (has extras) }
+12-31 08:59:22.842   734   734 D AvrcpMediaPlayerList: Name of package changed: com.uruj.sidekick
+12-31 08:59:22.842   519   554 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.uruj.sidekick flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+12-31 08:59:22.847   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.uruj.sidekick flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-31 08:59:22.847   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.uruj.sidekick flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-31 08:59:22.847   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.uruj.sidekick flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-31 08:59:22.847   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.uruj.sidekick flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-31 08:59:22.847   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.uruj.sidekick flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-31 08:59:22.903  1223  6800 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.uruj.sidekick flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-31 08:59:22.904  1223  6800 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.uruj.sidekick flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-31 08:59:22.911  1448  6807 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.uruj.sidekick flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-31 08:59:22.912  1448  6809 I FontsPackageChangeOp: Package com.uruj.sidekick has no metadata
+12-31 08:59:22.955  1448  6807 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://a2bRMNdWLQC3sPRHBBGsv5N4XkyCpeaaUYWUNKKhoatvV4IxyHjvOHCXpAuUSlqx7HcKoYCN3dXbjjNDwZAIyA==@com.uruj.sidekick/ was not found. Marking affiliation data as stale...
+12-31 08:59:23.337   519   845 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10168
+12-31 08:59:23.354   519   845 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@fcdb8dd, hostDisplayId = 0 }
+12-31 08:59:27.966  5636  5658 I E2E     :   ok    copies go on, once: [with both of them here]
+12-31 08:59:27.973   519   565 I ActivityManager: Force stopping com.uruj.sidekick appid=10170 user=-1: deletePackageX
+12-31 08:59:28.019   519   581 I ActivityManager: Force stopping com.uruj.sidekick appid=10170 user=0: pkg removed
+12-31 08:59:28.022   519   630 V StorageManagerService: Package com.uruj.sidekick does not have legacy storage
+12-31 08:59:28.024  1759  1759 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.uruj.sidekick. Reason: package android.intent.action.PACKAGE_REMOVED
+12-31 08:59:28.025   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.uruj.sidekick flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-31 08:59:28.025   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.uruj.sidekick flg=0x4000010 (has extras) } to com.google.android.apps.maps/com.google.android.libraries.social.peoplekit.thirdparty.viewcontrollers.ThirdPartyReceiver
+12-31 08:59:28.025   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.uruj.sidekick flg=0x4000010 (has extras) } to com.google.android.apps.photos/com.google.android.libraries.social.peoplekit.thirdparty.viewcontrollers.ThirdPartyReceiver
+12-31 08:59:28.025   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.uruj.sidekick flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-31 08:59:28.025   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.uruj.sidekick flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-31 08:59:28.025   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.uruj.sidekick flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-31 08:59:28.028  1766  1766 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.uruj.sidekick flg=0x4000010 (has extras) }
+12-31 08:59:28.036  1223  1223 I GeofencerStateMachine: removeGeofences: removeRequest=RemoveGeofencingRequest[REMOVE_ALL packageName=com.uruj.sidekick]
+12-31 08:59:28.042   519   614 I RollbackManager: broadcast=ACTION_PACKAGE_FULLY_REMOVED pkg=com.uruj.sidekick
+12-31 08:59:28.057   519   519 W WifiService: Couldn't get PackageInfo for package:com.uruj.sidekick
+12-31 08:59:28.057   519   519 D WifiService: Remove settings for package:com.uruj.sidekick
+12-31 08:59:28.057   519   685 D WifiConfigManager: Remove all networks for app ApplicationInfo{bccf87c com.uruj.sidekick}
+12-31 08:59:28.063   519   685 I PasspointManager: No app ops listener found for com.uruj.sidekick
+12-31 08:59:28.067   519   519 W WifiService: Couldn't get PackageInfo for package:com.uruj.sidekick
+12-31 08:59:28.067   519   519 D WifiService: Remove settings for package:com.uruj.sidekick
+12-31 08:59:28.068   519   685 D WifiConfigManager: Remove all networks for app ApplicationInfo{42664dc com.uruj.sidekick}
+12-31 08:59:28.068   519   519 I ConditionProviders: Disallowing condition provider com.uruj.sidekick
+12-31 08:59:28.074   519   685 I PasspointManager: No app ops listener found for com.uruj.sidekick
+12-31 08:59:28.110   975   975 D Launcher.Model: package removed received com.uruj.sidekick
+12-31 08:59:28.111   975  1034 D PackageUpdatedTask: Removing app iconcom.uruj.sidekick
+12-31 08:59:28.132  1448  2728 I Icing   : doRemovePackageData com.uruj.sidekick [CONTEXT service_id=21 ]
+12-31 08:59:28.199  1448  6885 W SQLiteLog: (28) double-quoted string literal: "com.uruj.sidekick"
+12-31 08:59:28.326   519  1817 W PackageManager: Could not find package setting for package: com.uruj.sidekick
+12-31 08:59:28.527   519  1875 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10168
+12-31 08:59:28.546   519  2952 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@fcdb8dd, hostDisplayId = 0 }
+12-31 08:59:28.755  1759  2900 I MediaProvider: Begin Intent { act=android.intent.action.PACKAGE_FULLY_REMOVED dat=package:com.uruj.sidekick flg=0x5000010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService (has extras) }
+12-31 08:59:28.756  1759  2900 I MediaProvider: End Intent { act=android.intent.action.PACKAGE_FULLY_REMOVED dat=package:com.uruj.sidekick flg=0x5000010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService (has extras) }
+12-31 08:59:34.159  5636  5658 I E2E     :   ok    what the earlier one brought from the PC doesn't go back: []
+12-31 08:59:34.160  5636  5658 I E2E     : - LinkWand goes away in the middle
+12-31 08:59:34.173   519  2952 I ActivityManager: Force stopping com.urujlabs.linkwand appid=10169 user=0: from pid 7155
+12-31 08:59:34.173   519  2952 I ActivityManager: Killing 5836:com.urujlabs.linkwand/u0a169 (adj 200): stop com.urujlabs.linkwand due to from pid 7155
+12-31 08:59:34.173   519  2952 W ActivityTaskManager: Force removing ActivityRecord{c5bfd4f u0 com.urujlabs.linkwand/.ui.MainActivity t10 f}}: app died, no saved state
+12-31 08:59:34.181   519  2952 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.OtherActivity (has extras)} from uid 10168
+12-31 08:59:34.183   519  3928 D ConnectivityService: ConnectivityService NetworkRequestInfo binderDied(NetworkRequest [ LISTEN id=40, [ Transports: WIFI Capabilities: NOT_RESTRICTED&TRUSTED&NOT_VPN Uid: 10169 AdministratorUids: [] RequestorUid: 10169 RequestorPackageName: com.urujlabs.linkwand] ], android.os.BinderProxy@a24c73c)
+12-31 08:59:34.289   519   564 I ActivityTaskManager: Displayed com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.OtherActivity: +106ms
+12-31 08:59:35.825   519   566 I ActivityManager: Start proc 7171:com.urujlabs.linkwand/u0a169 for content provider {com.urujlabs.linkwand/com.urujlabs.linkwand.app.Bridge}
+12-31 08:59:35.972   519   596 I ActivityManager: Force stopping com.urujlabs.linkwand appid=10169 user=0: from pid 7197
+12-31 08:59:35.972   519   596 I ActivityManager: Killing 7171:com.urujlabs.linkwand/u0a169 (adj 200): stop com.urujlabs.linkwand due to from pid 7197
+12-31 08:59:35.979   519   596 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.OtherActivity (has extras)} from uid 10168
+12-31 08:59:37.590   519   566 I ActivityManager: Start proc 7205:com.urujlabs.linkwand/u0a169 for content provider {com.urujlabs.linkwand/com.urujlabs.linkwand.app.Bridge}
+12-31 08:59:37.732   519   839 I ActivityManager: Force stopping com.urujlabs.linkwand appid=10169 user=0: from pid 7231
+12-31 08:59:37.732   519   839 I ActivityManager: Killing 7205:com.urujlabs.linkwand/u0a169 (adj 200): stop com.urujlabs.linkwand due to from pid 7231
+12-31 08:59:37.735   519   839 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.OtherActivity (has extras)} from uid 10168
+12-31 08:59:39.344   519   566 I ActivityManager: Start proc 7239:com.urujlabs.linkwand/u0a169 for content provider {com.urujlabs.linkwand/com.urujlabs.linkwand.app.Bridge}
+12-31 08:59:39.487   519   839 I ActivityManager: Force stopping com.urujlabs.linkwand appid=10169 user=0: from pid 7265
+12-31 08:59:39.487   519   839 I ActivityManager: Killing 7239:com.urujlabs.linkwand/u0a169 (adj 200): stop com.urujlabs.linkwand due to from pid 7265
+12-31 08:59:39.491   519   839 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.OtherActivity (has extras)} from uid 10168
+12-31 08:59:41.102   519   566 I ActivityManager: Start proc 7278:com.urujlabs.linkwand/u0a169 for content provider {com.urujlabs.linkwand/com.urujlabs.linkwand.app.Bridge}
+12-31 08:59:41.242   519   839 I ActivityManager: Force stopping com.urujlabs.linkwand appid=10169 user=0: from pid 7304
+12-31 08:59:41.242   519   839 I ActivityManager: Killing 7278:com.urujlabs.linkwand/u0a169 (adj 200): stop com.urujlabs.linkwand due to from pid 7304
+12-31 08:59:44.204   519   566 I ActivityManager: Start proc 7307:com.urujlabs.linkwand/u0a169 for content provider {com.urujlabs.linkwand/com.urujlabs.linkwand.app.Bridge}
+12-31 08:59:45.263  5636  5658 I E2E     :   ok    the keyboard keeps running
+12-31 08:59:45.288   519   565 I ActivityManager: Force stopping com.urujlabs.linkwand appid=10169 user=-1: installPackageLI
+12-31 08:59:45.288   519   565 I ActivityManager: Killing 7307:com.urujlabs.linkwand/u0a169 (adj 700): stop com.urujlabs.linkwand due to installPackageLI
+12-31 08:59:45.288   519   581 I PackageManager: Update package com.urujlabs.linkwand code path from /data/app/~~FZHDrDmTdE0S_nZPhJ2x7A==/com.urujlabs.linkwand-QRLuKqNY3htvVQqYFcP99A== to /data/app/~~ysvw7HIUlIejjuiMeygrCQ==/com.urujlabs.linkwand-1Byw3StqyehKkAso7hbAyw==; Retain data and using new
+12-31 08:59:45.288   519   581 I PackageManager: Update package com.urujlabs.linkwand resource path from /data/app/~~FZHDrDmTdE0S_nZPhJ2x7A==/com.urujlabs.linkwand-QRLuKqNY3htvVQqYFcP99A== to /data/app/~~ysvw7HIUlIejjuiMeygrCQ==/com.urujlabs.linkwand-1Byw3StqyehKkAso7hbAyw==; Retain data and using new
+12-31 08:59:45.302   519   581 I PackageDexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/~~ysvw7HIUlIejjuiMeygrCQ==/com.urujlabs.linkwand-1Byw3StqyehKkAso7hbAyw==/base.apk pkg=com.urujlabs.linkwand isa=x86_64 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/~~ysvw7HIUlIejjuiMeygrCQ==/com.urujlabs.linkwand-1Byw3StqyehKkAso7hbAyw==/oat classLoaderContext=PCL[]{}
+12-31 08:59:45.302   449   534 V installd: DexInv: --- BEGIN '/data/app/~~ysvw7HIUlIejjuiMeygrCQ==/com.urujlabs.linkwand-1Byw3StqyehKkAso7hbAyw==/base.apk' ---
+12-31 08:59:45.310  7348  7348 I dex2oat32: /apex/com.android.art/bin/dex2oat32 --input-vdex-fd=-1 --output-vdex-fd=9 --updatable-bcp-packages-file=/system/etc/updatable-bcp-packages.txt --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=speed-profile --classpath-dir=/data/app/~~ysvw7HIUlIejjuiMeygrCQ==/com.urujlabs.linkwand-1Byw3StqyehKkAso7hbAyw== --class-loader-context=PCL[]{} --generate-mini-debug-info --compact-dex-level=none --compilation-reason=install
+12-31 08:59:45.408   449   534 V installd: DexInv: --- END '/data/app/~~ysvw7HIUlIejjuiMeygrCQ==/com.urujlabs.linkwand-1Byw3StqyehKkAso7hbAyw==/base.apk' (success) ---
+12-31 08:59:45.411   519   581 I ActivityManager: Force stopping com.urujlabs.linkwand appid=10169 user=0: pkg removed
+12-31 08:59:45.415  1759  1759 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.urujlabs.linkwand. Reason: package android.intent.action.PACKAGE_REMOVED
+12-31 08:59:45.415   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.google.android.apps.photos/com.google.android.libraries.social.peoplekit.thirdparty.viewcontrollers.ThirdPartyReceiver
+12-31 08:59:45.415   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-31 08:59:45.415   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-31 08:59:45.415   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-31 08:59:45.418  1766  1766 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) }
+12-31 08:59:45.427  5636  5658 I E2E     :         Success
+12-31 08:59:45.428   519  1875 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.OtherActivity (has extras)} from uid 10168
+12-31 08:59:45.434  1759  1759 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.urujlabs.linkwand. Reason: package android.intent.action.PACKAGE_ADDED
+12-31 08:59:45.444   734   734 D AvrcpMediaPlayerList: Name of package changed: com.urujlabs.linkwand
+12-31 08:59:45.444  1766  1766 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) }
+12-31 08:59:45.446   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+12-31 08:59:45.446   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-31 08:59:45.447   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-31 08:59:45.447   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-31 08:59:45.447   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-31 08:59:45.447   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-31 08:59:45.459   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.google.android.apps.photos/.account.full.FetchAccountPropertiesAppUpgradeBroadcastReceiver
+12-31 08:59:45.459   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.google.android.apps.photos/.account.full.SyncAccountsForLoginBroadcastReceiver
+12-31 08:59:45.459   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.google.android.apps.photos/.notificationchannels.AppUpdateBroadcastReceiver
+12-31 08:59:45.459   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-31 08:59:45.459   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-31 08:59:45.459   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-31 08:59:45.459   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-31 08:59:45.465  1766  1766 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) }
+12-31 08:59:45.493   519   566 I ActivityManager: Start proc 7357:com.urujlabs.linkwand/u0a169 for broadcast {com.urujlabs.linkwand/com.urujlabs.linkwand.app.Boot}
+12-31 08:59:45.522  7357  7357 I TetheringManager: registerTetheringEventCallback:com.urujlabs.linkwand
+12-31 08:59:45.533   519  1817 W ActivityManager: Foreground service started from background can not have location/camera/microphone access: service com.urujlabs.linkwand/.app.LinkService
+12-31 08:59:45.538  1448  7398 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.linkwand flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-31 08:59:45.542  1448  7397 I FontsPackageChangeOp: Package com.urujlabs.linkwand has no metadata
+12-31 08:59:45.548  1448  7275 W SQLiteLog: (28) double-quoted string literal: "com.urujlabs.linkwand"
+12-31 08:59:45.555  1448  7398 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://a2bRMNdWLQC3sPRHBBGsv5N4XkyCpeaaUYWUNKKhoatvV4IxyHjvOHCXpAuUSlqx7HcKoYCN3dXbjjNDwZAIyA==@com.urujlabs.linkwand/ was not found. Marking affiliation data as stale...
+12-31 08:59:45.739   753   753 D InterruptionStateProvider: No bubble up: not allowed to bubble: 0|com.urujlabs.linkwand|1|null|10169
+12-31 08:59:45.739   753   753 D InterruptionStateProvider: No heads up: unimportant notification: 0|com.urujlabs.linkwand|1|null|10169
+12-31 08:59:46.946   753   753 D TileServices: Couldn't find tile for ComponentInfo{com.urujlabs.linkwand/com.urujlabs.linkwand.app.ToPcTile}
+12-31 08:59:46.946   753   753 D TileServices: Couldn't find tile for ComponentInfo{com.urujlabs.linkwand/com.urujlabs.linkwand.app.FromPcTile}
+12-31 08:59:46.946   753   753 D TileServices: Couldn't find tile for ComponentInfo{com.urujlabs.linkwand/com.urujlabs.linkwand.app.ClipTile}
+12-31 08:59:47.056   519  1813 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.OtherActivity (has extras)} from uid 10168
+12-31 08:59:47.151   753   753 D InterruptionStateProvider: No bubble up: not allowed to bubble: 0|com.urujlabs.linkwand|1|null|10169
+12-31 08:59:47.151   753   753 D InterruptionStateProvider: No heads up: unimportant notification: 0|com.urujlabs.linkwand|1|null|10169
+12-31 08:59:48.682   519   841 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.OtherActivity (has extras)} from uid 10168
+12-31 08:59:53.327  5636  5658 I E2E     :   ok    also while it is updated
+12-31 08:59:53.328   519   841 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 pkg=com.urujlabs.linkwand cmp=com.urujlabs.linkwand/.ui.MainActivity} from uid 10168
+12-31 08:59:53.804   753   753 D InterruptionStateProvider: No bubble up: not allowed to bubble: 0|com.urujlabs.linkwand|1|null|10169
+12-31 08:59:53.805   753   753 D InterruptionStateProvider: No heads up: unimportant notification: 0|com.urujlabs.linkwand|1|null|10169
+12-31 08:59:53.808   753   753 D InterruptionStateProvider: No bubble up: not allowed to bubble: 0|com.urujlabs.linkwand|1|null|10169
+12-31 08:59:53.808   753   753 D InterruptionStateProvider: No heads up: unimportant notification: 0|com.urujlabs.linkwand|1|null|10169
+12-31 08:59:53.923  5636  5658 I E2E     :   ok    LinkWand finds the PC again
+12-31 08:59:54.445   519   559 W ActivityTaskManager: Activity top resumed state loss timeout for ActivityRecord{705840 u0 com.urujlabs.linkwand/.ui.MainActivity t11}
+12-31 08:59:55.556   519   841 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10168
+12-31 08:59:58.942   519   560 W WindowManager: Attempted to add application window with unknown token Token{aa4670e ActivityRecord{23a552f u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.OtherActivity t-1 f}}}.  Aborting.
+12-31 08:59:58.942   519   560 W WindowManager: Token{aa4670e ActivityRecord{23a552f u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.OtherActivity t-1 f}}} already running, starting window not displayed. Unable to add window -- token Token{aa4670e ActivityRecord{23a552f u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.OtherActivity t-1 f}}} is not valid; is your activity running?
+12-31 08:59:59.016   519   564 D ArtManagerInternalImpl: /data/misc/iorapd/com.urujlabs.thumbolt.pairtest/1/com.urujlabs.thumbolt.FieldActivity/compiled_traces/compiled_trace.pb doesn't exist
+12-31 08:59:59.040   519   841 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@fcdb8dd, hostDisplayId = 0 }
+12-31 09:00:04.085  5636  5658 I E2E     :   ok    and copies go: [back in business]
+12-31 09:00:04.086  5636  5658 I E2E     : - removed
+12-31 09:00:04.093   519   565 I ActivityManager: Force stopping com.urujlabs.linkwand appid=10169 user=-1: deletePackageX
+12-31 09:00:04.093   519   565 I ActivityManager: Killing 7357:com.urujlabs.linkwand/u0a169 (adj 50): stop com.urujlabs.linkwand due to deletePackageX
+12-31 09:00:04.094   519   565 W ActivityTaskManager: Force removing ActivityRecord{705840 u0 com.urujlabs.linkwand/.ui.MainActivity t11 f}}: app died, no saved state
+12-31 09:00:04.111   519  3815 D ConnectivityService: ConnectivityService NetworkRequestInfo binderDied(NetworkRequest [ LISTEN id=42, [ Transports: WIFI Capabilities: NOT_RESTRICTED&TRUSTED&NOT_VPN Uid: 10169 AdministratorUids: [] RequestorUid: 10169 RequestorPackageName: com.urujlabs.linkwand] ], android.os.BinderProxy@88c6879)
+12-31 09:00:04.145   519   565 W ActivityManager: java.lang.SecurityException: Caller com.urujlabs.linkwand:10169 cannot post for pkg com.urujlabs.linkwand in user 0
+12-31 09:00:04.175   519   581 I ActivityManager: Force stopping com.urujlabs.linkwand appid=10169 user=0: pkg removed
+12-31 09:00:04.178   519  1831 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10168
+12-31 09:00:04.183  1759  1759 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.urujlabs.linkwand. Reason: package android.intent.action.PACKAGE_REMOVED
+12-31 09:00:04.183   519   630 V StorageManagerService: Package com.urujlabs.linkwand does not have legacy storage
+12-31 09:00:04.194   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-31 09:00:04.194   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.google.android.apps.maps/com.google.android.libraries.social.peoplekit.thirdparty.viewcontrollers.ThirdPartyReceiver
+12-31 09:00:04.194  1766  1766 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) }
+12-31 09:00:04.194   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.google.android.apps.photos/com.google.android.libraries.social.peoplekit.thirdparty.viewcontrollers.ThirdPartyReceiver
+12-31 09:00:04.194   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-31 09:00:04.194   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-31 09:00:04.194   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-31 09:00:04.234   519   519 W WifiService: Couldn't get PackageInfo for package:com.urujlabs.linkwand
+12-31 09:00:04.234   519   519 D WifiService: Remove settings for package:com.urujlabs.linkwand
+12-31 09:00:04.234   519   685 D WifiConfigManager: Remove all networks for app ApplicationInfo{d5dde00 com.urujlabs.linkwand}
+12-31 09:00:04.257   519   519 I ConditionProviders: Disallowing condition provider com.urujlabs.linkwand
+12-31 09:00:04.286   519   685 I PasspointManager: No app ops listener found for com.urujlabs.linkwand
+12-31 09:00:04.290   519   614 I RollbackManager: broadcast=ACTION_PACKAGE_FULLY_REMOVED pkg=com.urujlabs.linkwand
+12-31 09:00:04.295  1223  1223 I GeofencerStateMachine: removeGeofences: removeRequest=RemoveGeofencingRequest[REMOVE_ALL packageName=com.urujlabs.linkwand]
+12-31 09:00:04.305   975   975 D Launcher.Model: package removed received com.urujlabs.linkwand
+12-31 09:00:04.306   975  1034 D PackageUpdatedTask: Removing app iconcom.urujlabs.linkwand
+12-31 09:00:04.323   519   519 W WifiService: Couldn't get PackageInfo for package:com.urujlabs.linkwand
+12-31 09:00:04.323   519   519 D WifiService: Remove settings for package:com.urujlabs.linkwand
+12-31 09:00:04.323   519   685 D WifiConfigManager: Remove all networks for app ApplicationInfo{1a2bbf3 com.urujlabs.linkwand}
+12-31 09:00:04.333   519  3928 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@fcdb8dd, hostDisplayId = 0 }
+12-31 09:00:04.376   519   685 I PasspointManager: No app ops listener found for com.urujlabs.linkwand
+12-31 09:00:04.411  1448  7489 W SQLiteLog: (28) double-quoted string literal: "com.urujlabs.linkwand"
+12-31 09:00:04.415  1448  7482 I Icing   : doRemovePackageData com.urujlabs.linkwand [CONTEXT service_id=21 ]
+12-31 09:00:04.725  1759  2900 I MediaProvider: Begin Intent { act=android.intent.action.PACKAGE_FULLY_REMOVED dat=package:com.urujlabs.linkwand flg=0x5000010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService (has extras) }
+12-31 09:00:04.725  1759  2900 I MediaProvider: End Intent { act=android.intent.action.PACKAGE_FULLY_REMOVED dat=package:com.urujlabs.linkwand flg=0x5000010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService (has extras) }
+12-31 09:00:07.338  5636  5658 I E2E     :   ok    copying is just copying
+12-31 09:00:07.339   519   841 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10168
+12-31 09:00:07.356   519   841 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@fcdb8dd, hostDisplayId = 0 }
+12-31 09:00:10.199  5636  5658 I E2E     :   ok    and its switch is gone from the menu
+12-31 09:00:10.624  5636  5658 I E2E     : - a false one
+12-31 09:00:10.659  1759  1844 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.urujlabs.linkwand. Reason: op android:read_external_storage
+12-31 09:00:10.659  1759  1844 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.urujlabs.linkwand. Reason: op android:read_external_storage
+12-31 09:00:10.661   519   581 I PackageDexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/~~C5LQdRkHs6mJfWNnfRJ4Hw==/com.urujlabs.linkwand-VmSx9YTHSvI8oIMmkZEduw==/base.apk pkg=com.urujlabs.linkwand isa=x86_64 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/~~C5LQdRkHs6mJfWNnfRJ4Hw==/com.urujlabs.linkwand-VmSx9YTHSvI8oIMmkZEduw==/oat classLoaderContext=PCL[]{}
+12-31 09:00:10.661   449   534 V installd: DexInv: --- BEGIN '/data/app/~~C5LQdRkHs6mJfWNnfRJ4Hw==/com.urujlabs.linkwand-VmSx9YTHSvI8oIMmkZEduw==/base.apk' ---
+12-31 09:00:10.669  7557  7557 I dex2oat32: /apex/com.android.art/bin/dex2oat32 --input-vdex-fd=-1 --output-vdex-fd=9 --updatable-bcp-packages-file=/system/etc/updatable-bcp-packages.txt --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=speed-profile --classpath-dir=/data/app/~~C5LQdRkHs6mJfWNnfRJ4Hw==/com.urujlabs.linkwand-VmSx9YTHSvI8oIMmkZEduw== --class-loader-context=PCL[]{} --generate-mini-debug-info --compact-dex-level=none --compilation-reason=install
+12-31 09:00:10.806   449   534 V installd: DexInv: --- END '/data/app/~~C5LQdRkHs6mJfWNnfRJ4Hw==/com.urujlabs.linkwand-VmSx9YTHSvI8oIMmkZEduw==/base.apk' (success) ---
+12-31 09:00:10.811  5636  5658 I E2E     :         Success
+12-31 09:00:10.813  1759  1759 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.urujlabs.linkwand. Reason: package android.intent.action.PACKAGE_ADDED
+12-31 09:00:10.817   519  3928 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10168
+12-31 09:00:10.818  1766  1766 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) }
+12-31 09:00:10.821   734   734 D AvrcpMediaPlayerList: Name of package changed: com.urujlabs.linkwand
+12-31 09:00:10.823   519   841 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+12-31 09:00:10.824   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-31 09:00:10.824   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-31 09:00:10.824   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-31 09:00:10.824   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-31 09:00:10.826   519   565 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.linkwand flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-31 09:00:10.862  1223  7571 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.linkwand flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-31 09:00:10.908  1223  7571 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.linkwand flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-31 09:00:10.944  1448  7579 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.urujlabs.linkwand flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-31 09:00:10.969   519  1875 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@fcdb8dd, hostDisplayId = 0 }
+12-31 09:00:10.972  1448  7581 I FontsPackageChangeOp: Package com.urujlabs.linkwand has no metadata
+12-31 09:00:10.990  1448  7579 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://95a5d96d7Q79jQV-PJzaIPPq4-ZQpr7qcavZuhsk-TnUHeKU0fzJNQYdQqK18GUjJGoHSAiJDW4jeHhde5EDoA==@com.urujlabs.linkwand/ was not found. Marking affiliation data as stale...
+12-31 09:00:13.951   519   839 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity (has extras)} from uid 10168
+12-31 09:00:13.970   519  3928 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 6, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 157x84, maxSize = 735x105, style = Bundle[mParcelledData.dataSize=316] }], hostPackageName = com.urujlabs.thumbolt, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@fcdb8dd, hostDisplayId = 0 }
+12-31 09:00:16.795  5636  5658 I E2E     :   ok    an app with LinkWand's name but another signature gets no switch
+12-31 09:00:16.802  5636  5658 I E2E     :   ok    and is not even woken up
+12-31 09:00:16.803  5636  5658 I E2E     : ALL GOOD
+12-31 09:00:16.806   519   839 I ActivityManager: Force stopping com.urujlabs.thumbolt.pairtest appid=10168 user=0: finished inst
+12-31 09:00:16.806  5621  5621 I AndroidRuntime: VM exiting with result code 0.
+12-31 09:00:16.811   519   839 I ActivityManager: Killing 5636:com.urujlabs.thumbolt.pairtest/u0a168 (adj 0): stop com.urujlabs.thumbolt.pairtest due to finished inst
+12-31 09:00:16.811   519   839 W ActivityTaskManager: Force removing ActivityRecord{87d2b66 u0 com.urujlabs.thumbolt.pairtest/com.urujlabs.thumbolt.FieldActivity t9 f}}: app died, no saved state
